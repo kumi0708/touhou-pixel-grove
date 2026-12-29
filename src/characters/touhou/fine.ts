@@ -3,8 +3,9 @@ import type { Point } from '../../engine/types.ts';
 import { grid, layer, type Body, type Legend } from './kit.ts';
 
 /**
- * 3px角の細かい粒で組む人形の部品。4px角の kit.ts より粒が多く、丸みと濃淡を付けられる。
+ * 3px角の立方体を積んで、東方の8人を組む部品。
  * 立体感は、厚みを描くのではなく、同じ色の明るい粒と暗い粒の置き分けで出す。
+ * 粒の並びは、すべてこのリポジトリのために新しく組んでいる。
  */
 
 /** 1粒の大きさ（px） */
@@ -25,7 +26,7 @@ export function family(name: string, hex: string, light = 0.2, shade = 0.84): Re
 }
 
 /** 文字の並びで細かい粒を積む。(x, y) は上端の中央。 */
-export const fine = (p: LayerPainter, rows: readonly string[], legend: Legend, x: number, y: number): void => grid(p, rows, legend, x, y, false, G);
+export const fine = (p: LayerPainter, rows: readonly string[], legend: Legend, x: number, y: number): void => grid(p, rows, legend, x, y, G);
 
 /** 垂れる髪や布。下の行ほど遅れて揺れ、隣の行とは2pxまでしかずれない。 */
 export function tress(p: LayerPainter, rows: readonly string[], legend: Legend, x: number, y: number, lag: readonly Point[]): void {
@@ -58,8 +59,9 @@ export function chain(points: readonly Point[]): Point[] {
   return out;
 }
 
-/** 進む向きへ、顔の粒を1つずらす。rows は上から HAIR_ROWS 行が髪だけの段。 */
+/** 頭のうち、上から数えて髪だけの段 */
 const HAIR_ROWS = 5;
+/** 進む向きへ、顔の粒を1つずらす。 */
 const turned = (row: string): string => row.slice(0, 2) + row[1]! + row.slice(2, -3) + row.slice(-2);
 
 /** 頭と、首と、顔。 */
@@ -105,4 +107,37 @@ function fineFace(p: LayerPainter, k: Body): void {
   else if (face === 'talk') mouth(4, 4);
   else if (face === 'surprise') mouth(3, 2, 10);
   else mouth(1, 2, 10);
+}
+
+/** 胴が細いぶん、腕を内側へ寄せる。肩より上げた手は、顔にかからないように push だけ外へ逃がす。 */
+export const fit = (k: Body, q: Point, side: -1 | 1, push = 8): Point =>
+  ({ x: q.x + side * (Math.max(0, Math.min(1, (k.c.y + 5 - q.y) / 8)) * push - 3), y: q.y });
+
+/** 肩から手先までの骨。 */
+export const armPath = (k: Body, side: -1 | 1, push?: number): Point[] =>
+  chain((side < 0 ? k.armN : k.armF).map((q, i) => (i === 0 ? { x: q.x - side * 3, y: q.y } : fit(k, q, side, push))));
+
+/** ふくらんだ袖と、細い腕。mats は肩から順の粒で、足りない先は最後の粒を続ける。 */
+export function slimArms(k: Body, mats: string, puff: readonly string[], legend: Legend): Layer[] {
+  return ([1, -1] as const).map((side) => layer(side > 0 ? 'arm-far' : 'arm-near', Z.limbNear - (side > 0 ? 2 : 0), (p) => {
+    const at = armPath(k, side, 5);
+    at.forEach((q, i) => fine(p, [mats[Math.min(i, mats.length - 1)]!], legend, q.x, q.y - 1));
+    fine(p, puff, legend, at[0]!.x + side, at[0]!.y - 2);
+  }));
+}
+
+/** 左右の足。rows は上が靴下、下が靴。 */
+export const shoes = (k: Body, rows: readonly string[], legend: Legend): Layer => layer('legs', Z.limbFar, (p) => {
+  for (const [at, s] of [[k.footF, 1], [k.footN, -1]] as const) fine(p, rows, legend, at.x + s, at.y - 3);
+});
+
+/** 左右に開く翼。art は右の翼で、左端の列が付け根。外側の列ほど大きく羽ばたく。 */
+export function fineWings(k: Body, art: readonly string[], legend: Legend, inner: number, rise: number, beat = 1.6): Layer {
+  const lift = Math.max(-3, Math.min(3, k.pose.flap * beat + k.hem.y * 0.2));
+  return layer('wings', Z.accessoryBack, (p) => {
+    for (const side of [-1, 1] as const) for (let i = 0; i < art[0]!.length; i++) {
+      const x = k.c.x + side * (inner + i * G), y = k.c.y - rise + lift * (i + 1) * 0.3;
+      art.forEach((row, r) => { if (row[i] !== '.') fine(p, [row[i]!], legend, x, y + r * G); });
+    }
+  });
 }

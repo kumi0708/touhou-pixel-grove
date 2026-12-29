@@ -2,42 +2,74 @@ import { BIPED_CLIPS } from '../../engine/clips/biped.ts';
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, body, contacts, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, layer, legs, lowered, mobCap, PROPORTIONS, SKIN, small, strand, tones, wings, type WingColumn } from './kit.ts';
+import { family, fine, FINE_PROPORTIONS, fineHead, fineWings, G, gown, shoes, slimArms, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, FLY_FEET, layer, lowered, small } from './kit.ts';
 
 /** フランドール・スカーレット（二次創作）: 枝と結晶の翼、横で結んだ髪、帽子。 */
 
-const L = { H: 'hair', S: 'skin', R: 'red', W: 'cloth', Y: 'gemY', B: 'bear', K: 'branch' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', C: 'cloth', c: 'clothL', q: 'clothD', W: 'cloth', w: 'clothD', R: 'red', r: 'redD', Y: 'gemY', B: 'bear', K: 'branch', 1: 'gemR', 3: 'gemG', 4: 'gemB', 5: 'gemV' };
+// 帽子の中の髪は積まない
 const HEAD = [
-  '..HHHHHHH..',
-  '.HHHHHHHHH.',
-  'HHHHHHHHHHH',
-  'HHHSHHHSHHH',
-  'HHSSSHSSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  '.HHSSSSSHH.',
+  '..............',
+  '..............',
+  '...HHHHHHHH...',
+  '.HHHHHHHHHHDD.',
+  'HHHhHHHHHHHHDD',
+  'HHHHHHHHHHHHDD',
+  'HHHHsHHHsHHsDD',
+  'HHsSSHHsSHSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHSSSSSSSSSSDD',
+  '.HsSSSSSSSSsD.',
 ];
-const CAP = ['...WWWWWWW...', '..WWWWWWWWW..', '.WWWWWWWWWWW.', '.RRRRRRRRRRR.', 'WWWWWWWWWWWWW'];
-const DRESS = ['WWYWW', 'RWYWR', 'RWYWR', 'RRRRRRR', 'RRRRRRRRR', 'WWWWWWWWW'];
-const K = 'branch';
-/** 枝に、色の違う結晶が下がる */
-const WINGS: readonly WingColumn[] = [[3, K, K], [4, K, K], [6, K, K, K, 'gemV'], [8, K, K, K, 'gemB', 'gemB'], [9, K, K, 'gemG', 'gemG'], [9, K, 'gemY', 'gemY', 'gemY'], [8, K, K, 'gemR', 'gemR']];
-const PLUSH = ['B.B', 'BBB', 'BBB', 'BBB', 'B.B'];
+const CAP = [
+  '.....CCCCCC.....',
+  '...CCccCCCCCq...',
+  '..CCcCCCCCCCCq..',
+  '..CCCCCCCCCCqq..',
+  '.RRRRRRRRRRRRrr.',
+  'CWCWCWCWCWCWCWCw',
+];
+const DRESS = [
+  '..WWYYWw..',
+  '..RWYYWr..',
+  '..RRYYRr..',
+  '..RRRRRr..',
+  '.RRRRRRrr.',
+  '.RRrRRrRr.',
+  'RRrRRRrRrr',
+  'WWWWWWWWww',
+];
+const BACK_HAIR = ['HHDHHHHHHDHD', 'HHDDHHHHDDHD', 'HD.DH..HD.HD'];
+const SIDE_TAIL = ['RR', 'hH', 'HH', 'HD', 'HD', 'HD', '.D'];
+/** 右の翼。枝に、色の違う結晶が下がる */
+const WING = [
+  '......KKK',
+  '....KKK11',
+  '..KKKYY11',
+  '.KK44YY11',
+  'KK344YY..',
+  'K5344....',
+  '.53......',
+  '.5.......',
+];
+const PLUSH = ['B..B', 'BBBB', 'BBBB', '.BB.', 'BBBB', '.BB.', 'B..B'];
+/** 結晶は、明るい面と影の2色だけにして色数を抑える */
+const gem = (shade: string, face: string): string[] => [shade, shade, face, face];
 
 export const flandre: CharacterPack = {
-  assetId: 'fanart-flandre', version: '2.0.0',
+  assetId: 'fanart-flandre', version: '3.0.0',
   name: { ja: 'フランドール・スカーレット', en: 'Flandre Scarlet' },
   concept: { ja: '紅い館の妹', en: 'The younger sister of the scarlet manor' },
   structure: { ja: '人型・枝と結晶の翼・横結びの髪・帽子', en: 'Biped, branch-and-crystal wings, side ponytail, cap' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#f8d058'), red: tones('#d82c36'), cloth: tones('#f4f0f5'), branch: small('#66506e'), bear: small('#b87c48'), eye: small('#c0202c'),
-      // 結晶は色数を抑えるため、影と明るい面だけを使う
-      gemR: ['#c23a3a', '#c23a3a', '#ff5a5a', '#ff5a5a', '#ffffff'], gemY: ['#d8a820', '#d8a820', '#ffe04a', '#ffe04a', '#ffffff'], gemG: ['#3ca854', '#3ca854', '#6ee07a', '#6ee07a', '#ffffff'],
-      gemB: ['#3484d0', '#3484d0', '#5ab8ff', '#5ab8ff', '#ffffff'], gemV: ['#8458c8', '#8458c8', '#b888ff', '#b888ff', '#ffffff'],
+      ...family('hair', '#f9d45e', 0.28, 0.87), ...family('red', '#da2e38', 0.18), ...family('cloth', '#f5f1f7', 0.5, 0.9), ...family('skin', '#fde0c6', 0.3, 0.93),
+      branch: gem('#4e3c54', '#6c5674'), bear: small('#b87c48'), eye: small('#da2e38'),
+      gemR: gem('#c23a3a', '#ff5a5a'), gemY: gem('#d8a820', '#ffe04a'), gemG: gem('#3ca854', '#6ee07a'), gemB: gem('#3484d0', '#5ab8ff'), gemV: gem('#8458c8', '#b888ff'),
       fx: ['#a01f36', '#d8343f', '#f2685a', '#fff6c4'],
     },
-    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f6b49c', fxA: '#fff6c4', fxB: '#ffa23c', fxC: '#f2685a' },
+    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f8b4a0', fxA: '#fff6c4', fxB: '#ffa23c', fxC: '#f2685a' },
   },
   directions: DIRECTIONS,
   clips: lowered({
@@ -61,31 +93,27 @@ export const flandre: CharacterPack = {
       events: { 13: ['takeoff'], 15: ['apex'], 17: ['land'] },
       fx: [{ kind: 'spark', start: 14, life: 5, x: 74, y: 44, size: 12, back: true }],
     },
-  }),
+  }, 7),
   customNames: { 'custom:plush': { ja: 'ぬいぐるみを抱きしめる', en: 'Hug a plush bear' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
-    const { pose } = ctx, k = body(ctx), { hx, hy } = k, plush = pose.extra > 0.5;
+    const { pose } = ctx, k = body(ctx), { hx } = k, top = topOf(k), plush = pose.extra > 0.5;
     return [
-      wings(k, WINGS),
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-14, -10, 10, 14]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair'], k.hair);
-      }),
-      ...legs(k, 'red', 'cloth'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      layer('side-tail', Z.face + 1, (p) => {
-        strand(p, { x: hx - 24, y: hy + 4 }, ['red', 'hair', 'hair', 'hair', 'hair'], k.hair);
-      }),
-      mobCap(k, CAP, L),
-      layer('cap-bow', Z.head + 4, (p) => grid(p, ['RR.RR', 'RRRRR', 'RR.RR'], L, hx + 14, headTop(k) + 2)),
+      fineWings(k, WING, L, 12, 25),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      shoes(k, ['WW', 'Rr'], L),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('side-tail', Z.face + 1, (p) => tress(p, SIDE_TAIL, L, hx - 23, top + 6 * G, k.hair)),
+      layer('cap', Z.head + 2, (p) => fine(p, CAP, L, hx, top - 2 * G)),
+      layer('cap-bow', Z.head + 4, (p) => fine(p, ['RR..RR', 'RRrrRr', 'RR..rr'], L, hx + 14, top + G)),
       ...(plush ? [layer('plush', Z.limbNear - 3, (p) => {
-        const x = k.c.x + 1, y = Math.min(k.handN.y, k.c.y + 10) - 9;
-        grid(p, PLUSH, L, x, y);
-        p.px(x - 3, y + 6, 'line'); p.px(x + 2, y + 6, 'line');
+        const x = Math.round(k.c.x), y = Math.round(Math.min(k.handN.y, k.c.y + 10)) - 7;
+        fine(p, PLUSH, L, x, y);
+        p.px(x - 3, y + 5, 'line'); p.px(x + 2, y + 5, 'line');
       })] : []),
-      ...arms(k, ['cloth', 'skin', 'skin']),
+      ...slimArms(k, 'WS', ['WW', 'Ww'], L),
     ];
   },
 };

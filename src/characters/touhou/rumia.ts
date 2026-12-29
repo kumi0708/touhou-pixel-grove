@@ -2,34 +2,50 @@ import { BIPED_CLIPS } from '../../engine/clips/biped.ts';
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, body, contacts, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, layer, legs, lowered, PROPORTIONS, SKIN, small, strand, tones } from './kit.ts';
+import { family, fine, FINE_PROPORTIONS, fineHead, G, gown, shoes, slimArms, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, FLY_FEET, layer, lowered, small } from './kit.ts';
 
 /** ルーミア（二次創作）: 短い髪の赤いリボン、白い袖、黒い服。 */
 
-const L = { H: 'hair', S: 'skin', K: 'black', W: 'cloth', R: 'red' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', K: 'black', X: 'blackD', W: 'cloth', w: 'clothD', R: 'red', r: 'redD', P: 'redL' };
 const HEAD = [
-  '..HHHHHHH..',
-  '.HHHHHHHHH.',
-  'HHHHHHHHHHH',
-  'HHHHSHHHSHH',
-  'HHSSSHSSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  'HHHSSSSSHHH',
+  '....HHHHHH....',
+  '..HHHHHHHHHD..',
+  '.HHHhhHHHHHHD.',
+  '.HHhhHHHHHHDD.',
+  'HHHhHHHHHHHHDD',
+  'HHHHHHHHHHHHDD',
+  'HHHHsHHHsHHsDD',
+  'HHsSSHHsSHSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHsSSSSSSSSsDD',
 ];
-const DRESS = ['WWRWW', 'KKRKK', 'KKRKK', 'KKKKKKK', 'KKKKKKKKK', 'KWKWKWKWK'];
+const DRESS = [
+  '..WWRRWw..',
+  '..KWRRWX..',
+  '..KKRRKX..',
+  '..KKKKKX..',
+  '.KKKKKKXX.',
+  '.KKXKKXKX.',
+  'KKXKKKXKXX',
+  'WKWKWKWKWK',
+];
+const BACK_HAIR = ['HHDHHHHHHDHD', 'HHDDHHHHDDHD', 'HD.DH..HD.HD'];
+const RIBBON = ['RP..RR', 'PRRrRR', 'RRrrRr', 'Rr..rr'];
 
 export const rumia: CharacterPack = {
-  assetId: 'fanart-rumia', version: '2.0.0',
+  assetId: 'fanart-rumia', version: '3.0.0',
   name: { ja: 'ルーミア', en: 'Rumia' },
   concept: { ja: '宵闇の妖怪', en: 'The youkai of dusk' },
   structure: { ja: '人型・短い髪・広げた両腕', en: 'Biped, short hair, outstretched arms' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#f8cf52'), black: tones('#454056', 0.18), cloth: tones('#ecebf2'), red: tones('#dc2f38'), eye: small('#b8242c'),
+      ...family('hair', '#f9d25a', 0.28, 0.87), ...family('black', '#484360', 0.14), ...family('cloth', '#f0eef6', 0.5, 0.9), ...family('red', '#dc2f38', 0.18), ...family('skin', '#fde0c6', 0.3, 0.93),
+      eye: small('#c4262e'),
       fx: ['#24202f', '#4a3a66', '#7a5ca0', '#c8a8e8'],
     },
-    colors: { line: '#3a2226', white: '#ffffff', mouth: '#b02c38', blush: '#f6b49c', fxA: '#e8d4ff', fxB: '#a87ed0', fxC: '#5a4080' },
+    colors: { line: '#3a2226', white: '#ffffff', mouth: '#b02c38', blush: '#f8b4a0', fxA: '#e8d4ff', fxB: '#a87ed0', fxC: '#5a4080' },
   },
   directions: DIRECTIONS,
   clips: lowered({
@@ -50,21 +66,19 @@ export const rumia: CharacterPack = {
       events: { 22: ['land'] },
       fx: [{ kind: 'dust', start: 22, life: 3, x: 48, y: 79, size: 13, back: true }],
     },
-  }),
+  }, 7),
   customNames: { 'custom:balance': { ja: '両手を広げてふらふら', en: 'Wobbly balance' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
-    const k = body(ctx), { hx, hy } = k, lag = k.hair[0]!;
+    const k = body(ctx), { hx } = k, top = topOf(k), lag = k.hair[0]!;
     return [
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-14, -10, 10, 14]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair'], k.hair);
-      }),
-      ...legs(k, 'red', 'cloth'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      layer('ribbon', Z.head + 3, (p) => grid(p, ['RR.RR', 'RRRRR', 'RR.RR'], L, hx - 14 + lag.x * 0.8, headTop(k) - 2 + lag.y * 0.8)),
-      ...arms(k, ['cloth', 'cloth', 'skin']),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      shoes(k, ['WW', 'Rr'], L),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('ribbon', Z.head + 3, (p) => fine(p, RIBBON, L, hx - 14 + lag.x * 0.8, top - 1 + lag.y * 0.8)),
+      ...slimArms(k, 'WWWS', ['WW', 'Ww'], L),
     ];
   },
 };

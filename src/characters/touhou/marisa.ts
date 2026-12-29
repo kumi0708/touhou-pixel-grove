@@ -1,48 +1,65 @@
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, B, body, contacts, cube, DIRECTIONS, dress, grid, head, headTop, HOLDING, layer, legs, lowered, PROPORTIONS, shaft, SKIN, small, strand, tones } from './kit.ts';
+import { family, fine, FINE_PROPORTIONS, fineHead, fit, G, gown, shoes, slimArms, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, HOLDING, layer, lowered, shaft, small } from './kit.ts';
 
 /** 霧雨魔理沙（二次創作）: つばの広いとんがり帽子、前掛け、箒。 */
 
-const L = { H: 'hair', S: 'skin', K: 'black', W: 'cloth', C: 'cap' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', K: 'black', k: 'blackL', X: 'blackD', W: 'cloth', w: 'clothD', C: 'cap', T: 'straw', O: 'wood' };
+// 帽子の中の髪は積まない
 const HEAD = [
-  '...........',
-  '...........',
-  'HHHHHHHHHHH',
-  'HHHSHHHSHHH',
-  'HHSSSHSSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  'HHHSSSSSHHH',
+  '..............',
+  '..............',
+  '...HHHHHHHH...',
+  '.HHHHHHHHHHDD.',
+  'HHHhHHHHHHHHDD',
+  'HHHHHHHHHHHHDD',
+  'HHHsHHHHsHHsDD',
+  'HHSSSHHsSHSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHsSSSSSSSSsDD',
 ];
 const HAT = [
-  '..KKK..........',
-  '...KKKKK.......',
-  '....KKKKKKK....',
-  '...WWWWWWWWW...',
-  '.KKKKKKKKKKKKK.',
-  'KKKKKKKKKKKKKKK',
+  '..KK..............',
+  '...kKKX...........',
+  '....KKkKKX........',
+  '.....KKkKKKKX.....',
+  '....KKkKKKKKKX....',
+  '....WWWWWWWWWw....',
+  '..KKkkKKKKKKKKXX..',
+  'KKKKkKKKKKKKKKXXXX',
 ];
-const DRESS = ['KWWWK', 'KKWKK', 'KKWKK', 'KWWWWWK', 'KKWWWWWKK', 'WWWWWWWWW'];
+const DRESS = [
+  '..WWWWWw..',
+  '..KKWWKX..',
+  '..KKWWKX..',
+  '..KWWWWX..',
+  '.KKWWWWXX.',
+  '.KWWWWWWX.',
+  'KKWWWWWWXX',
+  'WWWWWWWWww',
+];
+const BACK_HAIR = ['HHDHHHHHHDHD', 'HHDHHDHHHDHD', 'HHDHHDHHHDHD', 'HHDDHDHHDDHD', 'HD.DH..HD.HD', '.D..D..D..D.'];
+const BRAID = ['HH', 'hH', 'HD', 'HH', 'WW', 'HD'];
 
 export const marisa: CharacterPack = {
-  assetId: 'fanart-marisa', version: '2.0.0',
+  assetId: 'fanart-marisa', version: '3.0.0',
   name: { ja: '霧雨魔理沙', en: 'Marisa Kirisame' },
   concept: { ja: '森の魔法使い', en: 'The witch of the forest' },
   structure: { ja: '人型・大きな帽子・箒（飛行時は腰かける）', en: 'Biped, wide hat, broom she rides in flight' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#f6c440'), black: tones('#46435a', 0.18), cloth: tones('#ecebf2'), wood: small('#a8704a'),
-      straw: small('#dcae54'), cap: small('#d8443c'), eye: small('#a8641c'),
+      ...family('hair', '#f6c844', 0.26, 0.86), ...family('black', '#4a4660', 0.14), ...family('cloth', '#f0eef6', 0.5, 0.9), ...family('skin', '#fde0c6', 0.3, 0.93),
+      wood: small('#a8704a'), straw: small('#dcae54'), cap: small('#d8443c'), eye: small('#b06a1e'),
       fx: ['#bd7a2a', '#efb846', '#ffdf78', '#ffffff'],
     },
-    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f6b49c', fxA: '#ffffff', fxB: '#ffe98a', fxC: '#8fd0f0' },
+    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f8b4a0', fxA: '#ffffff', fxB: '#ffe98a', fxC: '#8fd0f0' },
   },
   directions: DIRECTIONS,
   clips: lowered({
     ...HOLDING,
-    jump: HOLDING.jump,
     fly: derive(HOLDING.fly, {
       tracks: { y: [0, -7, 6, -10], lean: [0, 3, 6, 4], extra: [0, 2], prop: [0, 88, 6, 84], aF: [0, 52, 6, 56], bF: [0, 14], aN: [0, 40, 6, 46], bN: [0, 22], fNx: [0, 6, 6, 4], fNy: [0, 0, 6, 1], fFx: [0, 3, 6, 5], fFy: [0, 1, 6, 0], wind: [0, 6, 6, 5] },
       fx: [{ kind: 'stars', start: 0, life: 6, x: 18, y: 66, size: 8, back: true }, { kind: 'stars', start: 6, life: 6, x: 18, y: 66, size: 8, back: true }],
@@ -67,41 +84,36 @@ export const marisa: CharacterPack = {
       face: [[0, 'neutral'], [3, 'focus'], [10, 'surprise'], [13, 'focus'], [17, 'happy'], [23, 'neutral']],
       fx: [{ kind: 'spark', start: 18, life: 5, x: 72, y: 46, size: 11 }],
     },
-  }),
+  }, 7),
   customNames: { 'custom:forage': { ja: 'きのこを見つける', en: 'Find a mushroom' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
     const { pose } = ctx, riding = pose.extra > 1.5;
-    const k = body(ctx, !riding), { hx, hy } = k, lag = k.hair[1]!;
-    const broom = shaft(k.handF, pose.prop + 6), seat = k.root.y - 6;
+    const k = body(ctx, !riding), { hx } = k, top = topOf(k), lag = k.hair[1]!;
+    const grip = fit(k, k.handF, 1, 5), broom = shaft({ x: grip.x + 1, y: grip.y }, pose.prop + 4, G), seat = k.root.y - 7;
     return [
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-18, -14, -10, 10, 14, 18]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair', 'hair'], k.hair);
-      }),
-      ...legs(k, 'black', 'cloth'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      layer('braid', Z.face + 1, (p) => {
-        strand(p, { x: hx - 20, y: hy + 10 }, ['hair', 'hair', 'hair', 'cloth', 'hair'], k.hair);
-      }),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      shoes(k, ['WW', 'KX'], L),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('braid', Z.face + 1, (p) => tress(p, BRAID, L, hx - 21, top + 8 * G, k.hair)),
       layer('hat', Z.head + 3, (p) => {
-        grid(p, HAT, L, hx + lag.x * 0.2, headTop(k) - 2 * B);
-        grid(p, ['W.W', '.W.', 'W.W'], L, hx + 12 + lag.x * 0.2, headTop(k));
+        fine(p, HAT, L, hx + lag.x * 0.2, top - 3 * G);
+        fine(p, ['WW.Ww', '.WWw.', 'WW.Ww'], L, hx + 10 + lag.x * 0.2, top + G);
       }),
       ...(riding ? [layer('broom', Z.torso + 5, (p) => {
-        for (let n = -6; n <= 7; n++) cube(p, { x: k.b.x + n * B, y: seat }, 'wood');
-        grid(p, ['.TT', 'TTT', '.TT'], { T: 'straw' }, k.b.x - 30, seat - 6);
+        fine(p, ['O'.repeat(18)], L, k.b.x + 3, seat);
+        fine(p, ['..TTT', 'TTTTT', 'TTTTT', '..TTT'], L, k.b.x - 30, seat - 4);
       })] : [layer('broom', Z.limbNear - 3, (p) => {
         // 前へ払うときは柄の端を握り、顔の前を横切らせない
-        for (let n = 0; n <= (pose.prop < -10 ? 1 : 5); n++) cube(p, broom(n), 'wood');
+        for (let n = -1; n <= (pose.prop < -10 ? 1 : 8); n++) fine(p, ['O'], L, broom(n).x, broom(n).y - 1);
         // 穂は傾けず、粒の向きをそろえたまま柄の先に付ける
         const tip = broom(-2);
-        cube(p, broom(-1), 'straw');
-        grid(p, ['.TT.', 'TTTT', 'TTTT'], { T: 'straw' }, tip.x, Math.min(tip.y - 6, 68));
+        fine(p, ['.TT.', 'TTTT', 'TTTT', 'TTTT'], L, tip.x, Math.min(tip.y - 1, 68));
       })]),
-      ...arms(k, ['cloth', 'skin', 'skin']),
-      ...(pose.extra > 0.5 && !riding ? [layer('mushroom', Z.limbNear + 1, (p) => grid(p, ['CWC', '.W.'], L, k.handN.x + 2, k.handN.y - 8))] : []),
+      ...slimArms(k, 'WWS', ['WW', 'Ww'], L),
+      ...(pose.extra > 0.5 && !riding ? [layer('mushroom', Z.limbNear + 1, (p) => fine(p, ['.CC.', 'CWCC', '.WW.', '.WW.'], L, k.handN.x + 4, k.handN.y - 8))] : []),
     ];
   },
 };

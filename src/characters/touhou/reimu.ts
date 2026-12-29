@@ -1,11 +1,10 @@
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import type { Point } from '../../engine/types.ts';
-import { chain, family, fine, FINE_PROPORTIONS, fineHead, G, gown, topOf, tress } from './fine.ts';
+import { armPath, family, fine, FINE_PROPORTIONS, fineHead, fit, G, gown, shoes, topOf, tress } from './fine.ts';
 import { body, contacts, DIRECTIONS, FLY_FEET, HOLDING, layer, lowered, shaft, small } from './kit.ts';
 
-/** 博麗霊夢（二次創作）: 大きなリボン、離れた袖、お祓い棒。ほかの人物より細かい粒で組む。 */
+/** 博麗霊夢（二次創作）: 大きなリボン、離れた袖、お祓い棒。 */
 
 const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', R: 'red', r: 'redD', P: 'redL', W: 'cloth', w: 'clothD', Y: 'gold', T: 'tea', O: 'wood', B: 'shoe' };
 const HEAD = [
@@ -81,11 +80,9 @@ export const reimu: CharacterPack = {
   build(ctx) {
     const { pose } = ctx, tea = pose.extra < -0.5;
     const k = body(ctx, !tea), { hx } = k, top = topOf(k), lag = k.hair[1]!;
-    // 胴が細いぶん、腕を内側へ寄せる。肩より上げた手は、袖が顔にかからないように外へ逃がす
-    const fit = (q: Point, side: -1 | 1): Point => ({ x: q.x + side * (Math.max(0, Math.min(1, (k.c.y + 5 - q.y) / 8)) * 8 - 3), y: q.y });
-    const grip = fit(k.handF, 1), wand = shaft({ x: grip.x + 2, y: grip.y }, Math.max(pose.prop, pose.prop * 0.6 + 4), G), reach = pose.prop > 55 ? 2 : pose.prop > 18 ? 4 : 6, tip = wand(reach);
-    const arm = (pts: typeof k.armN, name: string, z: number, side: -1 | 1) => layer(name, z, (p) => {
-      const at = chain(pts.map((q, i) => (i === 0 ? { x: q.x - side * 3, y: q.y } : fit(q, side)))), hand = at.at(-1)!;
+    const grip = fit(k, k.handF, 1), wand = shaft({ x: grip.x + 2, y: grip.y }, Math.max(pose.prop, pose.prop * 0.6 + 4), G), reach = pose.prop > 55 ? 2 : pose.prop > 18 ? 4 : 6, tip = wand(reach);
+    const arm = (name: string, z: number, side: -1 | 1) => layer(name, z, (p) => {
+      const at = armPath(k, side), hand = at.at(-1)!;
       at.forEach((q, i) => fine(p, [i < 2 ? 'S' : 'W'], L, q.x, q.y - 1));
       // 袖は腕の向きによらず、口を下にして垂れる
       fine(p, ['S'], L, hand.x + side * 1.5, hand.y + 7);
@@ -94,9 +91,7 @@ export const reimu: CharacterPack = {
     return [
       layer('ribbon', Z.headBack, (p) => fine(p, RIBBON, L, hx + lag.x * 0.4, top - 3 * G + lag.y * 0.4)),
       layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
-      layer('legs', Z.limbFar, (p) => {
-        for (const [f, s] of [[k.footF, 1], [k.footN, -1]] as const) { fine(p, ['ww', 'BB'], L, f.x + s, f.y - 3); }
-      }),
+      shoes(k, ['ww', 'BB'], L),
       gown(k, DRESS, L),
       ...fineHead(k, HEAD, L),
       layer('hair-tubes', Z.face + 1, (p) => { for (const s of [-1, 1]) tress(p, TUBE, L, hx + s * 21, top + 7 * G, k.hair); }),
@@ -106,8 +101,8 @@ export const reimu: CharacterPack = {
         fine(p, ['W.', 'WW', 'W.', 'Ww'], L, tip.x + 4, tip.y - 1);
         fine(p, ['.W', 'WW', '.W', 'Ww'], L, tip.x - 4, tip.y - 1);
       })]),
-      arm(k.armF, 'arm-far', Z.limbNear - 2, 1),
-      arm(k.armN, 'arm-near', Z.limbNear, -1),
+      arm('arm-far', Z.limbNear - 2, 1),
+      arm('arm-near', Z.limbNear, -1),
       ...(tea ? [layer('cup', Z.limbNear + 2, (p) => fine(p, ['TTTT', 'OOOO', '.OO.'], L, k.c.x, k.handN.y - 7))] : []),
     ];
   },

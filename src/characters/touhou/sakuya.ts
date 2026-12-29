@@ -2,35 +2,54 @@ import { BIPED_CLIPS } from '../../engine/clips/biped.ts';
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, B, body, contacts, cube, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, layer, legs, lowered, PROPORTIONS, shaft, SKIN, small, strand, tones } from './kit.ts';
+import { family, fine, FINE_PROPORTIONS, fineHead, fit, G, gown, shoes, slimArms, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, FLY_FEET, layer, lowered, shaft, small } from './kit.ts';
 
 /** 十六夜咲夜（二次創作）: 頭飾り、左右の編み込み、前掛け。 */
 
-const L = { H: 'hair', S: 'skin', B: 'blue', W: 'cloth', G: 'green', Y: 'gold' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', B: 'blue', b: 'blueD', W: 'cloth', w: 'clothD', G: 'green', Y: 'gold', K: 'shoe', M: 'steel' };
 const HEAD = [
-  '..HHHHHHH..',
-  '.HHHHHHHHH.',
-  'HHHHHHHHHHH',
-  'HHSHHHHSHHH',
-  'HHSSHHSSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  '.HHSSSSSHH.',
+  '....HHHHHH....',
+  '..HHHHHHHHHD..',
+  '.HHHhhHHHHHHD.',
+  '.HHhhHHHHHHDD.',
+  'HHHhHHHHHHHHDD',
+  'HHHHHHHHHHHHDD',
+  'HHsHHHHsHHHsDD',
+  'HHSSHHsSSHSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHSSSSSSSSSSDD',
+  '.HsSSSSSSSSsD.',
 ];
-const DRESS = ['WWGWW', 'BWWWB', 'BWWWB', 'BWWWWWB', 'BBWWWWWBB', 'BWWWWWWWB'];
+const HEADDRESS = [
+  '..W.W.WW.W.w..',
+  '..WWWWWWWWWw..',
+];
+const DRESS = [
+  '..WWGGWw..',
+  '..BWWWWb..',
+  '..BWWWWb..',
+  '..BWWWWb..',
+  '.BBWWWWbb.',
+  '.BWWWWWWb.',
+  'BBWWWWWWbb',
+  'BBwWwWwWbb',
+];
+const BACK_HAIR = ['HHDHHHHHHDHD', 'HD.DH..HD.HD'];
+const BRAID = ['.HH.', '.hD.', '.HH.', 'GGGG', '.GG.', '.HD.'];
 
 export const sakuya: CharacterPack = {
-  assetId: 'fanart-sakuya', version: '2.0.0',
+  assetId: 'fanart-sakuya', version: '3.0.0',
   name: { ja: '十六夜咲夜', en: 'Sakuya Izayoi' },
   concept: { ja: '紅い館のメイド長', en: 'Head maid of the scarlet manor' },
   structure: { ja: '人型・編み込み・前掛け・小さな持ち物', en: 'Biped, braids, apron, small props' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#b4bad2'), blue: tones('#3c549c'), cloth: tones('#f0eff5'), green: small('#3aa062'), gold: small('#f0bc3c'),
-      steel: small('#c0ccdc'), shoe: small('#454056'), eye: small('#3454a8'),
+      ...family('hair', '#bcc2da', 0.36, 0.87), ...family('blue', '#4058a6', 0.18), ...family('cloth', '#f2f1f7', 0.5, 0.9), ...family('skin', '#fde0c6', 0.3, 0.93),
+      green: small('#3aa062'), gold: small('#f0bc3c'), steel: small('#c0ccdc'), shoe: small('#454056'), eye: small('#3860c0'),
       fx: ['#66728f', '#a8b6cc', '#eef6ff', '#ffffff'],
     },
-    colors: { line: '#2c2c48', white: '#ffffff', mouth: '#c2403c', blush: '#f6b49c', fxA: '#ffffff', fxB: '#c8dcff', fxC: '#7ea6e4' },
+    colors: { line: '#2c2c48', white: '#ffffff', mouth: '#c2403c', blush: '#f8b4a0', fxA: '#ffffff', fxB: '#c8dcff', fxC: '#7ea6e4' },
   },
   directions: DIRECTIONS,
   clips: lowered({
@@ -55,34 +74,28 @@ export const sakuya: CharacterPack = {
       face: [[0, 'neutral'], [5, 'focus'], [9, 'blink'], [10, 'focus'], [13, 'surprise'], [17, 'blink'], [23, 'neutral']],
       fx: [{ kind: 'spark', start: 13, life: 4, x: 74, y: 44, size: 8 }],
     },
-  }),
+  }, 7),
   customNames: { 'custom:watch': { ja: '懐中時計を確かめる', en: 'Check the pocket watch' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
-    const { pose } = ctx, k = body(ctx), { hx, hy } = k;
-    const knife = pose.extra > 0.5 && pose.extra < 1.5, watch = pose.extra > 1.5, blade = shaft(k.handN, pose.prop);
+    const { pose } = ctx, k = body(ctx), { hx } = k, top = topOf(k);
+    const knife = pose.extra > 0.5 && pose.extra < 1.5, watch = pose.extra > 1.5, blade = shaft(fit(k, k.handN, -1, 5), pose.prop, G);
     return [
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-10, 10]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair'], k.hair);
-      }),
-      ...legs(k, 'shoe', 'skin'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      layer('headdress', Z.head + 3, (p) => grid(p, ['..W.W.W.W..', '.WWWWWWWWW.'], L, hx, headTop(k) - B)),
-      layer('braids', Z.face + 1, (p) => {
-        for (const s of [-1, 1]) {
-          const knot = strand(p, { x: hx + s * 20, y: hy + 10 }, ['hair', 'hair', 'green', 'hair'], k.hair)[2]!;
-          cube(p, { x: knot.x + s * B, y: knot.y }, 'green', true);
-        }
-      }),
-      ...(knife ? [layer('knife', Z.limbNear - 1, (p) => { for (let n = 1; n <= 3; n++) cube(p, blade(n), n === 1 ? 'shoe' : 'steel'); })] : []),
-      ...arms(k, ['cloth', 'skin', 'skin']),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      shoes(k, ['SS', 'KK'], L),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('headdress', Z.head + 3, (p) => fine(p, HEADDRESS, L, hx, top - G)),
+      layer('braids', Z.face + 1, (p) => { for (const s of [-1, 1]) tress(p, BRAID, L, hx + s * 21, top + 8 * G, k.hair); }),
+      ...(knife ? [layer('knife', Z.limbNear - 1, (p) => { for (let n = 1; n <= 5; n++) fine(p, [n < 3 ? 'K' : 'M'], L, blade(n).x, blade(n).y - 1); })] : []),
+      ...slimArms(k, 'WS', ['WW', 'Ww'], L),
       ...(watch ? [layer('watch', Z.limbNear + 2, (p) => {
-        const x = k.handN.x + 4, y = k.handN.y - 4;
-        p.block(x - 1, y - 6, 2, 'gold');
-        grid(p, ['.YY.', 'YWWY', 'YWWY', '.YY.'], L, x, y - B);
-        p.line(x, y + 1, x, y + 4, 'line'); p.px(x + (p.mirrored ? -1 : 1), y + 4, 'line'); p.px(x + (p.mirrored ? -2 : 2), y + 4, 'line');
+        const x = Math.round(k.c.x), y = Math.round(k.handN.y) - 4;
+        fine(p, ['..Y..', '.YYY.', 'YWWWY', 'YWWWY', 'YWWWY', '.YYY.'], L, x, y - G);
+        // 12時と3時を指す針
+        p.line(x, y + 4, x, y + 7, 'line');
+        for (const u of [1, 2]) p.px(x + (p.mirrored ? -u : u), y + 7, 'line');
       })] : []),
     ];
   },

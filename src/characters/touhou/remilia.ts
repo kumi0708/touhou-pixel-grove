@@ -2,45 +2,93 @@ import { BIPED_CLIPS } from '../../engine/clips/biped.ts';
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, B, body, contacts, cube, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, layer, legs, lowered, mobCap, PROPORTIONS, SKIN, small, strand, tones, wings, type WingColumn } from './kit.ts';
+import { family, fine, FINE_PROPORTIONS, fineHead, fineWings, fit, G, gown, shoes, slimArms, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, FLY_FEET, layer, lowered, small } from './kit.ts';
 
 /** レミリア・スカーレット（二次創作）: こうもりの翼、柔らかい帽子、日傘。 */
 
-const L = { H: 'hair', S: 'skin', P: 'pink', R: 'red', W: 'lace' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', C: 'pink', c: 'pinkL', q: 'pinkD', R: 'red', r: 'redD', W: 'lace', w: 'laceD', V: 'wing', v: 'wingL', E: 'wingD', O: 'wood' };
+// 帽子の中の髪は積まない
 const HEAD = [
-  '..HHHHHHH..',
-  '.HHHHHHHHH.',
-  'HHHHHHHHHHH',
-  'HHHSHHSHHHH',
-  'HHSSHSSSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  'HHHSSSSSHHH',
+  '..............',
+  '..............',
+  '...HHHHHHHH...',
+  '.HHHHHHHHHHDD.',
+  'HHHhHHHHHHHHDD',
+  'HHHHHHHHHHHHDD',
+  'HHHsHHsHHHHsDD',
+  'HHSSHsSSHsSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHsSSSSSSSSsDD',
 ];
-const CAP = ['...PPPPPPP...', '..PPPPPPPPP..', '.PPPPPPPPPPP.', '.RRRRRRRRRRR.', 'PWPWPWPWPWPWP'];
-const DRESS = ['PPRPP', 'PRRRP', 'PPRPP', 'PPPPPPP', 'RPPPPPPPR', 'PRPRPRPRP'];
-const V = 'wing', E = 'bone';
-/** 上端に骨、下端がぎざぎざの膜 */
-const WINGS: readonly WingColumn[] = [[3, E, V, V], [4, E, V, V, V], [6, E, V, V, V, V], [8, E, V, V, V, V, V, V], [10, E, V, V, V, V, V, V], [10, E, E, V, V, V, V, V, V], [9, E, E, V, V]];
+const CAP = [
+  '.....CCCCCC.....',
+  '...CCccCCCCCq...',
+  '..CCcCCCCCCCCq..',
+  '..CCCCCCCCCCqq..',
+  '.RRRRRRRRRRRRrr.',
+  'CWCWCWCWCWCWCWCw',
+];
+const DRESS = [
+  '..CCRRCq..',
+  '..CRRRRq..',
+  '..CCRRCq..',
+  '..CCCCCq..',
+  '.CcCCCCqq.',
+  '.CCqCCqCq.',
+  'CCqCCCqCqq',
+  'RCRCRCRCRC',
+];
+const BACK_HAIR = ['HHDHHHHHHDHD', 'HHDDHHHHDDHD', 'HD.DH..HD.HD'];
+/** 右の翼。上端に骨、下端がぎざぎざの膜 */
+const WING = [
+  '.....E..',
+  '....EEE.',
+  '...EEVEE',
+  '..EEvVVE',
+  '.EEvVVVV',
+  'EEvVVVVV',
+  'EVVVVEVV',
+  'VVVEV.VV',
+  '.VV.V..V',
+  '..V.....',
+];
 /** 開いた日傘。骨の位置が違う2枚を交互に出して、回っているように見せる */
 const CANOPY = [
-  ['......WWRWW......', '...WWRWWRWWRWW...', '.WWRWWWWRWWWWRWW.', 'WWRWWWWWRWWWWWRWW', 'RR.RRR.RRR.RRR.RR'],
-  ['......WRWRW......', '...WRWWWWWWWRW...', '.WRWWWRWWWRWWWRW.', 'WRWWWWRWWWRWWWWRW', 'R.RRR.RRRRR.RRR.R'],
-];
-const FURLED = ['..W..', '.WRW.', '.WRW.', '.WRW.'];
+  [
+    '..........Ww..........',
+    '.......WWWRRWWw.......',
+    '....WWWRWWRRWWRWWw....',
+    '..WWWRWWWWRRWWWWRWWw..',
+    '.WWWRWWWWWRRWWWWWRWWw.',
+    'WWWRWWWWWWRRWWWWWWRWWw',
+    'RR.RRRR.RRRRRR.RRRR.RR',
+  ],
+  [
+    '..........Ww..........',
+    '.......WRWWWWRw.......',
+    '....RWWRWWWWWWRWWR....',
+    '..WRWWRWWWWWWWWRWWRw..',
+    '.WRWWWRWWWWWWWWRWWWRw.',
+    'WRWWWRWWWWWWWWWWRWWWRw',
+    'R.RRRRRR.RRRR.RRRRRR.R',
+  ],
+] as const;
+const FURLED = ['.W.', 'WRw', 'WRw', 'WRw', 'WRw'];
 
 export const remilia: CharacterPack = {
-  assetId: 'fanart-remilia', version: '2.0.0',
+  assetId: 'fanart-remilia', version: '3.0.0',
   name: { ja: 'レミリア・スカーレット', en: 'Remilia Scarlet' },
   concept: { ja: '紅い館の主', en: 'Mistress of the scarlet manor' },
   structure: { ja: '人型・羽ばたく大きな翼・帽子・日傘', en: 'Biped, large flapping wings, cap, parasol' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#a4b2e4'), pink: tones('#f6bccb'), red: tones('#d42c3c'), wing: tones('#74508a', 0.18), bone: small('#4c3058'),
-      lace: small('#f8eef2'), wood: small('#98604c'), eye: small('#c0202c'),
+      ...family('hair', '#aab8ea', 0.32, 0.87), ...family('pink', '#f8c0ce', 0.35, 0.9), ...family('red', '#d62e3e', 0.18), ...family('wing', '#74508a', 0.16), ...family('lace', '#f9f1f5', 0.5, 0.9), ...family('skin', '#fde0c6', 0.3, 0.93),
+      wood: small('#98604c'), eye: small('#d62e3e'),
       fx: ['#a01f36', '#d8343f', '#f2685a', '#ffd8d0'],
     },
-    colors: { line: '#3c2444', white: '#ffffff', mouth: '#b02c38', blush: '#f8aeb0', fxA: '#fff0e8', fxB: '#ff9a90', fxC: '#d8343f' },
+    colors: { line: '#3c2444', white: '#ffffff', mouth: '#b02c38', blush: '#f8b0b0', fxA: '#fff0e8', fxB: '#ff9a90', fxC: '#d8343f' },
   },
   directions: DIRECTIONS,
   clips: lowered({
@@ -62,27 +110,25 @@ export const remilia: CharacterPack = {
       },
       face: [[0, 'neutral'], [5, 'focus'], [7, 'happy'], [12, 'blink'], [13, 'happy'], [23, 'neutral']],
     },
-  }),
+  }, 7),
   customNames: { 'custom:parasol': { ja: '日傘をさす', en: 'Open the parasol' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
     const { pose } = ctx, held = pose.extra > 0.05;
-    const k = body(ctx, held), { hx, hy } = k, open = pose.extra > 0.6;
-    const roof = headTop(k) - (open ? 4 : 0) * B, pole = k.handF.x, spin = Math.abs(Math.round(pose.charge)) % 2;
+    const k = body(ctx, held), { hx } = k, top = topOf(k), open = pose.extra > 0.6, grip = fit(k, k.handF, 1, 5);
+    const spin = Math.abs(Math.round(pose.charge)) % 2, pole = grip.x + 1;
     return [
-      wings(k, WINGS),
-      ...(held ? [layer('canopy', open ? Z.head + 5 : Z.headBack - 5, (p) => grid(p, open ? CANOPY[spin]! : FURLED, L, open ? hx + 6 : pole, roof))] : []),
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-14, -10, 10, 14]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair'], k.hair);
-      }),
-      ...legs(k, 'red', 'lace'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      mobCap(k, CAP, L),
-      layer('cap-bow', Z.head + 4, (p) => grid(p, ['RR.RR', 'RRRRR', 'RR.RR'], L, hx - 16, headTop(k) + 2)),
-      ...(held ? [layer('pole', Z.limbNear - 3, (p) => { for (let y = k.handF.y + B; y > headTop(k) + (open ? 8 : 2); y -= B) cube(p, { x: pole, y }, 'wood'); })] : []),
-      ...arms(k, ['pink', 'skin', 'skin']),
+      fineWings(k, WING, L, 13, 27),
+      ...(held ? [layer('canopy', open ? Z.head + 5 : Z.headBack - 5, (p) => fine(p, open ? CANOPY[spin]! : FURLED, L, open ? hx + 5 : pole, top - (open ? 5 * G : 0)))] : []),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      shoes(k, ['WW', 'Rr'], L),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('cap', Z.head + 2, (p) => fine(p, CAP, L, hx, top - 2 * G)),
+      layer('cap-bow', Z.head + 4, (p) => fine(p, ['RR..RR', 'RRrrRr', 'RR..rr'], L, hx - 15, top + G)),
+      ...(held ? [layer('pole', Z.limbNear - 3, (p) => { for (let y = grip.y + 4; y > top + (open ? 6 : 10); y -= G) fine(p, ['O'], L, pole, y); })] : []),
+      ...slimArms(k, 'CS', ['CC', 'Cq'], L),
     ];
   },
 };

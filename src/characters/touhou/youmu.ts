@@ -2,36 +2,50 @@ import { BIPED_CLIPS } from '../../engine/clips/biped.ts';
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, body, contacts, cube, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, layer, legs, lowered, PROPORTIONS, shaft, SKIN, small, strand, tones } from './kit.ts';
+import { family, fine, FINE_PROPORTIONS, fineHead, fit, G, gown, shoes, slimArms, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, FLY_FEET, layer, lowered, shaft, small } from './kit.ts';
 
 /** 魂魄妖夢（二次創作）: 黒いリボン、腰の刀、寄り添う霊体。 */
 
-const L = { H: 'hair', S: 'skin', G: 'green', W: 'cloth', K: 'black', O: 'spirit' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', G: 'green', g: 'greenD', W: 'cloth', w: 'clothD', K: 'black', k: 'blackL', X: 'blackD', O: 'spirit', o: 'spiritD', C: 'sheath', M: 'steel' };
 const HEAD = [
-  '..HHHHHHH..',
-  '.HHHHHHHHH.',
-  'KKKKKKKKKKK',
-  'HHHHSHHHHHH',
-  'HHSSSSHSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  'HHHSSSSSHHH',
+  '....HHHHHH....',
+  '..HHhhHHHHHD..',
+  '.KKkkKKKKKKXX.',
+  '.HHhhHHHHHHDD.',
+  'HHHhHHHHHHHHDD',
+  'HHHHHHHHHHHHDD',
+  'HHHsHHHsHHHsDD',
+  'HHSSsHsSSHSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHSSSSSSSSSSDD',
+  'HHsSSSSSSSSsDD',
 ];
-const DRESS = ['WWKWW', 'GWKWG', 'GWKWG', 'GGGGGGG', 'GGGGGGGGG', 'WGWGWGWGW'];
-const SPIRIT = ['.OOO', 'OOOO', 'OOOO', '.OOO'];
+const DRESS = [
+  '..WWKKWw..',
+  '..GWKKWg..',
+  '..GGKKGg..',
+  '..GGGGGg..',
+  '.GGGGGGgg.',
+  '.GGgGGgGg.',
+  'GGgGGGgGgg',
+  'WGWGWGWGWG',
+];
+const BACK_HAIR = ['HHDHHHHHHDHD', 'HHDDHHHHDDHD', 'HD.DH..HD.HD'];
+const SPIRIT = ['..OOO.', '.OOOOO', 'OOOOOo', 'OOOOoo', '.OOoo.'];
 
 export const youmu: CharacterPack = {
-  assetId: 'fanart-youmu', version: '2.0.0',
+  assetId: 'fanart-youmu', version: '3.0.0',
   name: { ja: '魂魄妖夢', en: 'Youmu Konpaku' },
   concept: { ja: '庭師の剣士', en: 'The swordswoman gardener' },
   structure: { ja: '人型・腰に差した刀・尾を引く霊体', en: 'Biped, sheathed sword, trailing spirit' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#ccd2e2', 0.4), green: tones('#2e9468'), cloth: tones('#f0f0f6'), black: tones('#454358', 0.18), steel: small('#c4d0e0'),
-      spirit: tones('#dff0fc', 0.6, 0.88), sheath: small('#8c3c40'), eye: small('#2c7a80'),
+      ...family('hair', '#d0d6e6', 0.45, 0.87), ...family('green', '#329a6e', 0.2), ...family('cloth', '#f2f2f8', 0.5, 0.9), ...family('black', '#4a4862', 0.16), ...family('skin', '#fde0c6', 0.3, 0.93),
+      ...family('spirit', '#e0f1fd', 0.5, 0.92), steel: small('#c4d0e0'), sheath: small('#8c3c40'), eye: small('#329a6e'),
       fx: ['#7888a8', '#bccade', '#dcecfa', '#ffffff'],
     },
-    colors: { line: '#2c3048', white: '#ffffff', mouth: '#c2403c', blush: '#f6b49c', fxA: '#ffffff', fxB: '#c8f0ff', fxC: '#74c0a8' },
+    colors: { line: '#2c3048', white: '#ffffff', mouth: '#c2403c', blush: '#f8b4a0', fxA: '#ffffff', fxB: '#c8f0ff', fxC: '#74c0a8' },
   },
   directions: DIRECTIONS,
   clips: lowered({
@@ -60,36 +74,34 @@ export const youmu: CharacterPack = {
       events: { 12: ['impact'] },
       fx: [{ kind: 'slash', start: 11, life: 3, x: 54, y: 54, size: 30, angle: 6 }, { kind: 'dust', start: 12, life: 3, x: 56, y: 79, size: 10, back: true }, { kind: 'leaf', start: 17, life: 7, x: 66, y: 40, size: 14 }],
     },
-  }),
+  }, 7),
   customNames: { 'custom:kata': { ja: '剣の型', en: 'Sword form' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
-    const { pose } = ctx, drawn = pose.extra > 0.5, k = body(ctx, drawn), { hx, hy } = k, lag = k.hair[3]!, bow = k.hair[0]!;
-    const sword = shaft(k.handF, pose.prop), sheath = shaft({ x: k.b.x + 2, y: k.b.y - 6 }, 72);
-    const gx = k.b.x - 30 + Math.max(-3, Math.min(3, lag.x * 0.5)), gy = k.b.y - 12 + Math.max(-3, Math.min(3, lag.y));
+    const { pose } = ctx, drawn = pose.extra > 0.5, k = body(ctx, drawn), { hx } = k, top = topOf(k), lag = k.hair[3]!, bow = k.hair[0]!;
+    const sword = shaft(fit(k, k.handF, 1, 5), pose.prop, G), sheath = shaft({ x: k.b.x + 2, y: k.b.y - 6 }, 72, G);
+    const gx = k.b.x - 29 + Math.max(-3, Math.min(3, lag.x * 0.5)), gy = k.b.y - 14 + Math.max(-3, Math.min(3, lag.y));
     return [
       layer('spirit', Z.accessoryBack, (p) => {
-        grid(p, SPIRIT, L, gx, gy - 6);
-        for (let i = 0; i < 4; i++) cube(p, { x: gx + 6 + i * 3, y: gy + 10 + (i % 2) }, 'spirit', true);
+        // 尾は、体の後ろまで途切れずにつなげる
+        for (let i = 0; i < 6; i++) fine(p, ['O', 'o'], L, gx + 4 + i * 3, gy + 12 + (i % 2));
+        fine(p, SPIRIT, L, gx, gy - 1);
       }),
       layer('sheath', Z.accessoryBack + 2, (p) => {
-        for (let n = -6; n <= 4; n++) cube(p, sheath(n), 'sheath');
-        if (!drawn) for (let n = 5; n <= 6; n++) cube(p, sheath(n), 'black');
+        for (let n = -8; n <= 6; n++) fine(p, ['C'], L, sheath(n).x, sheath(n).y);
+        if (!drawn) for (let n = 7; n <= 9; n++) fine(p, ['K'], L, sheath(n).x, sheath(n).y);
       }),
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-14, -10, 10, 14]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair'], k.hair);
-      }),
-      ...legs(k, 'black', 'cloth'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      layer('ribbon', Z.head + 3, (p) => grid(p, ['KK.KK', 'KKKKK', 'KK.KK'], L, hx - 14 + bow.x * 0.4, headTop(k) + 2 + bow.y * 0.4)),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      shoes(k, ['WW', 'KX'], L),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('ribbon', Z.head + 3, (p) => fine(p, ['KK..KK', 'KkKKKX', 'KKXXKX', 'K....X'], L, hx - 14 + bow.x * 0.4, top + 2 + bow.y * 0.4)),
       ...(drawn ? [layer('sword', Z.limbNear - 3, (p) => {
-        cube(p, sword(-1), 'black');
         // 真横へ振るときは、刃が絵の外へ出ない長さにする
-        for (let n = 1; n <= (pose.prop > 45 ? 3 : 5); n++) cube(p, sword(n), n === 1 ? 'sheath' : 'steel');
+        for (let n = -1; n <= (pose.prop > 38 ? 5 : 8); n++) fine(p, [n < 1 ? 'K' : n === 1 ? 'C' : 'M'], L, sword(n).x, sword(n).y - 1);
       })] : []),
-      ...arms(k, ['cloth', 'skin', 'skin']),
+      ...slimArms(k, 'WWS', ['WW', 'Ww'], L),
     ];
   },
 };
