@@ -1,0 +1,73 @@
+// 旧作（PC-98）の人物。外見は文章の資料をもとに、ここで新しく描いた。
+import { APRON, ARM, BACK, BODY, HAIR, M, P } from './parts.mjs';
+
+const RIBBON = M(6, 1, 'RR', 'RRR', 'RrRR', 'RR.r');
+const TOPBOW = M(7, 0, 'RRr', 'RRRr', 'RrrRR');
+const BATWING = M(0, 10, 'XX', '.XXX', '.XXXX', 'XXxXXX', 'XXxXXX', 'XxXxX', 'X.X.x', 'X.x');
+const FEATHER = M(0, 9, '.WW', 'WWWW', 'WWWWW', 'wWWWWW', '.wWWWW', '..wWWW', '...ww');
+const HEADDRESS = M(6, 0, '..W.W.', '.WWWWW', 'WwWwWw', 'W');
+const SUNHAT = M(2, 1, '.....NNNNN', '....NNNNNN', '....NNNNNN', '....RRRRRR', '..NNNNNNNN', 'nNNNNNNNNN', '.nnnn');
+
+export const PC98 = [
+  { id: 'th01-02', name: '魅魔', color: { H: '#3fae62', E: '#2f9e52', C: '#3a52c8', T: '#f4f6ff', A: '#ffd84a', B: '#f4f6ff', L: '#3a52c8', N: '#3246b4', Y: '#ffd84a', O: '#8a6a4a', G: '#cfe0ff' },
+    back: [BACK.long], body: BODY.tail, arm: ARM.long, hair: HAIR.long, hat: 6,
+    under: [P(8, 20, '..GGGGG', '...GGGGg', '....GGGGg', '.....ggGGg')],
+    over: [M(5, 13, '.NNNNYY', 'NNNNNNN', 'nTTTTT'), P(2, 0, '...........NNNN', '.........NNNNNn', '........NNNNNN', '.......NNYYYNNN', '......NNNYYYNNNN', '....NNNNNYYYNNNNNN', 'NNNNNNNNNNNNNNNNNNNN', '..nnnnnnnnnnnnnnnn'), P(19, 7, '..YY', '.YY', '.Y', '.YY', '..YY', '..O', '..O', '..O', '..O', '..O', '..O', '..O', '..O', '..O')] },
+  { id: 'th01-03', name: 'SinGyoku', color: { H: '#c8323c', E: '#d8323c', U: '#f6f6fa', N: '#e0424c', C: '#dd3c46', B: '#b02a34', T: '#e9e9f2', L: '#f6f6fa', F: '#f0f0f4', X: '#f3e7c4' },
+    back: [BACK.long], body: BODY.hakama, arm: ARM.wide, hair: HAIR.long, over: [M(4, 0, '.XX', 'XXXX', '.xXX')],
+    looks: [
+      { color: { H: '#38343f', E: '#4a5a86', U: '#f6f6fa', N: '#4a6ad0', C: '#3f62cc', B: '#2c479c', T: '#e9e9f2', L: '#f6f6fa', F: '#f0f0f4', J: '#6a6480' }, back: [], body: BODY.hakama, arm: ARM.wide, hair: HAIR.short, hat: 4, over: [P(8, 0, '...JJJ', '..JJJJJ', '..JJJJJ', '.JJJJJJ', 'JJJJJJJJ', 'jjjjjjjj'), M(7, 6, 'W', 'W')] },
+      { shape: 'orb' },
+    ] },
+  { id: 'th01-04', name: 'YuugenMagan', shape: 'fiveEyes' },
+  { id: 'th01-05', name: 'Elis', color: { H: '#ffdf6e', E: '#9a4ad8', R: '#ea3444', X: '#8a4cc8', U: '#fbfbff', V: '#7a44b8', A: '#ea3444', B: '#5e3392', C: '#d83a48', T: '#a82836', L: '#fbfbff', F: '#5a3a78', Y: '#ffd23c' },
+    back: [BATWING, BACK.long], body: BODY.blouse, arm: ARM.long, hair: HAIR.long,
+    over: [M(7, 14, 'VV', 'VV', 'VVV'), M(5, 8, 'S'), TOPBOW, P(14, 11, 'R'), P(19, 9, '.Y', 'YYY', '.Y', '.w', '.w', '.w', '.w', '.w', '.w', '.w')] },
+  { id: 'th01-06', name: 'Kikuri', shape: 'disc' },
+  { id: 'th01-07', name: 'Sariel', color: { H: '#a9c8ff', E: '#3a78e8', C: '#4672e0', T: '#f3f7ff', A: '#ffe08a', B: '#f3f7ff', L: '#e6efff', F: '#e6efff' },
+    back: [M(0, 2, 'WW', 'WWW', 'wWWW', '.wWWW', '..wWW', 'WW.wWWW', 'WWWWWWW', 'wWWWWWW', '.wwWWWW', '...wwWW', '..WWWWW', '.WWWWWW', 'WWWWWWW', 'WWWWWW', 'wWWWW', '.www'), BACK.long], body: BODY.dress, arm: ARM.wide, hair: HAIR.long, over: [M(8, 0, 'YYYY'), M(8, 18, 'TT', '.TT', '..TT')], extra: { Y: '#ffe08a' } },
+  { id: 'th01-08', name: 'Konngara', color: { H: '#3a3444', E: '#e02c3a', R: '#e8323e', U: '#d83442', N: '#ffffff', C: '#d83442', B: '#f2f2f7', T: '#f7f7fb', L: '#d83442', F: '#5a3a3a', O: '#e8e2d0', J: '#cfd8e8', D: '#6a4a3a' },
+    back: [BACK.pony], body: BODY.kimono, arm: ARM.wide, hair: HAIR.short, over: [P(16, 2, 'RR', 'RRR', 'R.R'), P(11, 2, 'OO', 'OO', 'Oo', 'oo'), P(19, 5, '..J', '..J', '..J', '.JJ', '.JJ', '.JJ', '.JJ', '.J', '.J', '.J', 'DDD', '.D', '.D')] },
+  { id: 'th02-01', name: '玄爺', shape: 'turtle' },
+  { id: 'th02-02', name: '里香', color: { H: '#8a5636', E: '#8a4a2a', R: '#ea3848', U: '#fbfbff', A: '#ea3848', B: '#8a3a44', C: '#c84252', T: '#f3e9e9', L: '#fbfbff', F: '#6a4a3a' },
+    back: [], body: BODY.blouse, arm: ARM.puff, hair: HAIR.bob, over: [M(5, 12, 'HH', 'hH', 'Hh', 'hH', 'Hh', 'RR', 'HH'), RIBBON] },
+  { id: 'th02-03', name: '明羅', color: { H: '#8a5ac8', E: '#c0304a', R: '#ea3848', U: '#fbfbff', N: '#d83442', C: '#fbfbff', c: '#d5d5e2', B: '#d83442', T: '#fbfbff', L: '#fbfbff', F: '#5a4636', V: '#d83442', J: '#d5deec', D: '#6a4a3a' },
+    back: [BACK.pony], body: BODY.hakama, arm: ARM.long, hair: HAIR.short, over: [M(5, 13, '.VVV', 'VVVV', '..VV', '..VV'), P(16, 2, 'RR', 'RRR', 'R.R'), P(19, 6, '..J', '..J', '..J', '..J', '..J', '.JJ', '.J', '.J', '.J', 'DDD', '.D', '.D')] },
+  { id: 'th03-01', name: 'エレン', color: { H: '#ffdf72', E: '#d09a1c', R: '#ea3848', U: '#fbfbff', V: '#dc3c4a', A: '#ea3848', B: '#dc3c4a', C: '#dc3c4a', T: '#fbfbff', L: '#fbfbff', F: '#c0303e', G: '#8c8696' },
+    back: [BACK.wave], body: BODY.blouse, arm: ARM.puff, hair: HAIR.wavy, over: [M(7, 14, 'VV', 'VV', 'VV'), APRON, M(6, 3, '..RRRR', '.RR', 'RR'), TOPBOW, P(18, 18, 'G..G', 'GGGG', 'YGYG', 'gGGg', '.GG')], extra: { Y: '#ffd83c' } },
+  { id: 'th03-02', name: '小兎姫', color: { H: '#d8383e', E: '#d8383e', Y: '#ffd84a', U: '#9058cc', N: '#fbfbff', B: '#ffd84a', C: '#9058cc', T: '#7a46b4', L: '#9058cc', F: '#f3f3f7', R: '#ff5a6a' },
+    back: [BACK.long], body: BODY.kimono, arm: ARM.wide, hair: HAIR.blunt, over: [M(7, 0, 'YYy', 'YYYy', 'YyyYY'), P(8, 19, 'R....R', '..R', 'R...R.R'), P(4, 16, 'R'), P(19, 16, 'R'), P(8, 14, 'R')] },
+  { id: 'th03-03', name: 'カナ・アナベラル', color: { H: '#ffdf72', E: '#d8a01c', R: '#ea3848', N: '#fbfbff', C: '#4f7ce4', T: '#fbfbff', A: '#ea3848', B: '#fbfbff', L: '#4f7ce4', F: '#4a5a9a' },
+    back: [], body: BODY.dress, arm: ARM.puff, hair: HAIR.bob, hat: 5, over: [APRON, M(4, 17, 'WW', 'WW'), SUNHAT, P(18, 8, '.YYYY', 'YYKYYY', 'YKKKYY', 'YYKYYY', '.YYYY', '..ww', '..ww', '..ww', '..ww', '..ww', '..ww', '..ww')], extra: { Y: '#ffd23c' } },
+  { id: 'th03-04', name: '朝倉理香子', color: { H: '#8a58c4', E: '#8a4ad0', U: '#fbfbff', A: '#ffd23c', B: '#fbfbff', C: '#fbfbff', T: '#e6e6f0', L: '#fbfbff', F: '#5a4a6a', V: '#6a5a9a', G: '#7f9ad0' },
+    back: [BACK.long], body: BODY.blouse, arm: ARM.long, hair: HAIR.long, over: [M(10, 16, 'V', 'VV', 'VV', 'VV', 'VV', 'VV', 'VV'), M(8, 11, 'GGG'), M(6, 2, '...WWW', '.WWw', 'WW')] },
+  { id: 'th03-05', name: '北白河ちゆり', color: { H: '#ffdf72', E: '#d8a01c', N: '#fbfbff', U: '#fbfbff', A: '#4a76dc', B: '#4a76dc', C: '#fbfbff', T: '#dfe6f4', L: '#fbfbff', F: '#5a6a9a', V: '#4a76dc', D: '#8a9ab8' },
+    back: [BACK.lowTwin], body: BODY.shorts, arm: ARM.puff, hair: HAIR.bob, hat: 3, over: [M(7, 13, 'VVV', 'VWVV'), M(6, 0, '.NNNNN', 'NNNNNN', 'NNNNNN', 'VVVVVV'), M(4, 12, 'VV'), P(18, 17, 'DDDD', 'D..D', 'DVVD', 'D..D', 'D..D')] },
+  { id: 'th03-06', name: '岡崎夢美', color: { H: '#ee5a5a', E: '#d83038', R: '#b82834', U: '#fbfbff', A: '#e8404c', B: '#b82834', C: '#d23440', T: '#fbfbff', L: '#fbfbff', F: '#7a3038', V: '#b0243a' },
+    back: [M(3, 14, '.VVVVVVVV', 'VVVVVVVVV', 'VVVVVVVVV', 'VVVVVVVVV', 'VVVVVVVVV', 'vVVVVVVVV', 'vvVVVVVVV', '.vvvvvvvv'), BACK.mid], body: BODY.blouse, arm: ARM.long, hair: HAIR.long, over: [M(5, 13, '.VVVVA', 'VVVVV', '.VV'), P(17, 11, 'Hh', 'hH', 'Hh', 'hH', 'Hh', 'WW', 'Hh'), M(7, 0, '..RR', '.RRR', '.R.r')] },
+  { id: 'th03-07', name: 'る〜こと', color: { H: '#56b868', E: '#3a7ae0', C: '#4f7ce4', T: '#fbfbff', A: '#ea3848', B: '#fbfbff', L: '#4f7ce4', F: '#4a5a9a', O: '#a87a4a', Y: '#e8c878' },
+    back: [], body: BODY.dress, arm: ARM.puff, hair: HAIR.bob, over: [APRON, HEADDRESS, M(4, 9, 'w', 'W', 'w'), P(19, 6, '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.O', 'YYY', 'YYY', 'YYYY', 'y.y.y')] },
+  { id: 'th03-08', name: 'ミミちゃん', shape: 'missile' },
+  { id: 'th04-01', name: 'オレンジ', color: { H: '#e4502e', E: '#ec7a1c', N: '#ffd23c', U: '#ffdc5a', V: '#4aa85a', A: '#4aa85a', B: '#3a8a48', C: '#4aa85a', T: '#3a8a48', L: '#ffdc5a', F: '#8a5a3a', O: '#c8ccd8', R: '#ff6a5a', X: '#ffdc5a' },
+    back: [BACK.long], body: BODY.blouse, arm: ARM.puff, hair: HAIR.long, hat: 3, over: [M(7, 14, 'VV', 'VVV', 'VVV'), M(10, 18, '.X', 'XX', 'XX', 'XX', '..'), M(5, 0, '..NNNNN', '.NNNNNN', '.NNNNNN', 'nnnnnnn'), P(19, 12, '.R', '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.O', '.R')] },
+  { id: 'th04-02', name: 'くるみ', color: { H: '#ffdf72', E: '#d8a01c', X: '#9458cc', U: '#fbfbff', A: '#ea3848', B: '#4a4a66', C: '#4e4e70', T: '#3c3c58', L: '#fbfbff', F: '#4a3a5a', V: '#4a4a66' },
+    back: [BATWING, BACK.long], body: BODY.blouse, arm: ARM.long, hair: HAIR.long, over: [M(8, 14, 'V', 'V', 'V'), M(7, 0, 'WWw', 'WWWw', 'WwwWW')] },
+  { id: 'th04-03', name: 'エリー', color: { H: '#ffdf72', E: '#d8a01c', N: '#ffe9ec', R: '#ea3848', C: '#c83a50', T: '#ffc0cc', A: '#ffc0cc', B: '#96283c', L: '#c83a50', F: '#7a3040', O: '#8a6444', J: '#d5deec' },
+    back: [], body: BODY.dress, arm: ARM.long, hair: HAIR.wavy, hat: 5, over: [M(10, 18, 'TT', 'TT', 'TT', 'TT'), SUNHAT, P(15, 3, '..JJJJJO', '.JJj..OO', 'JJ....O', 'J.....O', '......O', '......O', '.....O', '.....O', '.....O', '.....O', '.....O', '.....O', '.....O', '....O', '....O', '....O', '....O', '....O', '....O')] },
+  { id: 'th04-05', name: '夢月', color: { H: '#ffdf72', E: '#d8a01c', C: '#5a82e8', T: '#ffc4d8', A: '#ea3848', B: '#fbfbff', L: '#5a82e8', F: '#4a5a9a' },
+    back: [], body: BODY.dress, arm: ARM.puff, hair: HAIR.bob, over: [APRON, M(9, 14, '.RR', '..R'), HEADDRESS], extra: { R: '#ea3848' } },
+  { id: 'th04-06', name: '幻月', color: { H: '#ffdf72', E: '#d8a01c', R: '#ea3848', U: '#fbfbff', V: '#ec7f9e', A: '#ea3848', B: '#d86484', C: '#ec7f9e', T: '#fbfbff', L: '#fbfbff', F: '#a8506a' },
+    back: [M(0, 6, 'WW', 'WWWW', 'WWWWW', 'WWWWWW', 'wWWWWW', '.WWWWWW', '.wWWWWW', '..wWWWW', '..wwWWW', '...wwWW'), BACK.mid], body: BODY.blouse, arm: ARM.long, hair: HAIR.long, over: [M(7, 14, 'VV', 'VV', 'VVV'), TOPBOW] },
+  { id: 'th05-01', name: 'サラ', color: { H: '#ff9ac0', E: '#f0508c', C: '#dc3c4c', T: '#a82a3a', A: '#fbfbff', B: '#fbfbff', L: '#fbfbff', F: '#8a3040' },
+    back: [], body: BODY.dress, arm: ARM.long, hair: HAIR.short, over: [M(7, 13, 'WWWWW'), P(9, 14, 'WW', 'Ww', 'Ww'), P(17, 3, 'HHh', 'HHHh', '.HHh', '..hh')] },
+  { id: 'th05-02', name: 'ルイズ', color: { H: '#ffdf72', E: '#8a6428', N: '#fbfbff', V: '#8a5ad0', C: '#fbfbff', c: '#dcdcea', T: '#8a5ad0', A: '#8a5ad0', B: '#8a5ad0', L: '#fbfbff', F: '#6a4a9a', O: '#a86c3c', Y: '#ffd23c' },
+    back: [BACK.mid], body: BODY.dress, arm: ARM.puff, hair: HAIR.long, hat: 5, closed: true, over: [M(7, 13, 'VVVV', '.VVV'), M(3, 1, '....NNNNN', '...NNNNNN', '...VVVVVV', '.NNNNNNNN', 'nnnnnnnnn'), P(16, 1, 'VV.V', 'VVVV', 'V.VV'), P(18, 18, '.oo', 'OOOO', 'OYYO', 'OOOO', 'oooo')] },
+  { id: 'th05-04', name: 'ユキ', color: { H: '#ffdf72', E: '#d8a01c', N: '#5a2c38', C: '#4a4456', T: '#f0e4ea', A: '#fbfbff', B: '#f0e4ea', L: '#fbfbff', F: '#4a3a4a', R: '#ff6a2c', Y: '#ffd23c' },
+    back: [], body: BODY.dress, arm: ARM.puff, hair: HAIR.bob, hat: 4, over: [M(3, 0, '....NNNNN', '...NNNNNN', '...NNNNNN', '...WWWWWW', 'NNNNNNNNN', '.nnn'), P(16, 2, 'WW.W', 'WWWW', 'W.WW'), P(19, 13, '.R', 'RR', 'RYR', 'YWY', '.Y')] },
+  { id: 'th05-05', name: 'マイ', color: { H: '#8ec4f4', E: '#4aa0ec', R: '#ffc0d4', C: '#fff0f5', c: '#f0c8d8', T: '#ffc0d4', A: '#ffb0c8', B: '#ffb0c8', L: '#fff0f5', F: '#e0a0b8', G: '#bfeaff' },
+    back: [FEATHER], body: BODY.dress, arm: ARM.puff, hair: HAIR.bob, over: [TOPBOW, P(19, 13, '.G', 'G.G', '.G', 'G.G', '.G')] },
+  { id: 'th05-06', name: '夢子', color: { H: '#ffdf72', E: '#d8a01c', C: '#d63a48', T: '#fbfbff', A: '#fbfbff', B: '#fbfbff', L: '#d63a48', F: '#7a3040', J: '#d5deec', D: '#c89a3c' },
+    back: [BACK.wave], body: BODY.dress, arm: ARM.puff, hair: HAIR.wavy, over: [APRON, HEADDRESS, P(20, 6, '.J', '.J', '.J', '.J', '.J', '.J', '.J', '.J', '.J', '.J', 'DDD', '.D', '.D')] },
+  { id: 'th05-07', name: '神綺', color: { H: '#e6e6f2', E: '#4a7ae0', R: '#dc3c4c', C: '#dc3c4c', T: '#fbfbff', A: '#ffd84a', B: '#a82a3a', L: '#fbfbff', F: '#8a3040', X: '#6a4a94', V: '#dc3c4c' },
+    back: [M(0, 1, 'XX', 'XXX', 'xXXX', '.xXXX', '..xXXX', 'XX.xXXX', 'XXXXXXX', 'xXXXXXX', '.xXXXXX', 'XXXXXXX', 'XxXXXXX', 'X.xXXX', '..Xx'), BACK.long], body: BODY.dress, arm: ARM.wide, hair: HAIR.long, over: [M(5, 13, '.VVVAA', 'VVVVV', '.WWW'), P(17, 1, '.HHh', 'RHHHh', 'RHHHh', '.HHHh', '..HHh', '..Hh', '..hh')] },
+];

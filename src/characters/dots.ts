@@ -4,12 +4,14 @@ import type { CharacterPack } from '../engine/pack.ts';
 import { family } from './touhou/fine.ts';
 
 /**
- * 作者が描いた24×24ドットの原画を、1ドット＝3px角の立方体として表示するパック。
+ * 24×24ドットの絵を、1ドット＝3px角の立方体として表示するパック。作者の原画と、このプロジェクトで描いた絵（drawn）に使う。
  * 形とコマは原画のままで、立方体の陰影だけをここで付ける。データは tools/import-dots.mjs が作る。
  */
 export type DotSource = {
   assetId: string;
   name: string;
+  /** このプロジェクトで描いたもの。省略時は作者の原画 */
+  drawn?: boolean;
   /** 文字コード a から順に割り当てた色 */
   colors: readonly string[];
   /** 姿ごとの3コマ（立ち・手を振る・ほほえむ）。`個数+文字` の連長で、`.` は空き */
@@ -37,14 +39,14 @@ export function dotPack(src: DotSource): CharacterPack {
   const looks = src.looks.map((frames) => frames.map((f) => decode(f, src.assetId)));
   const plan: Record<string, { look: number; order: number[]; loop: boolean }> = { idle: { look: 0, order: IDLE, loop: true }, 'custom:wave': { look: 0, order: WAVE, loop: false } };
   looks.slice(1).forEach((_, i) => { plan[`custom:look${i + 2}`] = { look: i + 1, order: LOOK, loop: true }; });
-  const clips = Object.fromEntries(Object.entries(plan).map(([id, { order, loop }]): [string, Clip] => [id, { id, frames: order.length, loop, tracks: {}, note: { ja: '作者の原画3コマ', en: 'Three frames by the artist' } }]));
+  const clips = Object.fromEntries(Object.entries(plan).map(([id, { order, loop }]): [string, Clip] => [id, { id, frames: order.length, loop, tracks: {}, note: src.drawn ? { ja: 'このプロジェクトで描いた3コマ', en: 'Three frames drawn for this project' } : { ja: '作者の原画3コマ', en: 'Three frames by the artist' } }]));
   // 足もとは、最初の姿の立ちコマで決める。コマごとに合わせると、動きが上下にぶれる
   const bottom = looks.map((frames) => Math.max(...frames[0]!.map((c) => c.y)));
   const name = { ja: src.name, en: src.name };
   return {
     assetId: src.assetId, version: '1.0.0', name,
-    concept: { ja: '作者の原画をもとにしたドット絵', en: 'Pixel art based on the artist’s originals' },
-    structure: { ja: '24×24ドットの原画・3コマ', en: '24×24 originals, three frames' },
+    concept: src.drawn ? { ja: '外見の資料をもとに描いたドット絵', en: 'Pixel art drawn from written descriptions' } : { ja: '作者の原画をもとにしたドット絵', en: 'Pixel art based on the artist’s originals' },
+    structure: { ja: `24×24ドットの${src.drawn ? '絵' : '原画'}・3コマ`, en: '24×24 dots, three frames' },
     palette: { materials: Object.assign({}, ...src.colors.map((hex, i) => family(String.fromCharCode(FIRST + i), hex))) as Record<string, string[]> },
     directions: { east: 'native', west: 'mirror', front: 'unsupported', back: 'unsupported' },
     clips,

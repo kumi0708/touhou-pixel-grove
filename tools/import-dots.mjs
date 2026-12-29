@@ -74,8 +74,11 @@ function reduce(count) {
   return { keep, to: new Map(list.map((k) => [k, keep.indexOf(k) >= 0 ? k : keep.map((q) => [rgb(q).reduce((n, v, i) => n + (v - rgb(k)[i]) ** 2, 0), q]).sort((a, b) => a[0] - b[0])[0][1]])) };
 }
 
-export function toSource(assetId, name, looks) {
-  const count = new Map(), peeled = looks.map((frames) => frames.map(peel));
+export const toSource = (assetId, name, looks) => encodeLooks(assetId, name, looks.map((frames) => frames.map(peel)));
+
+/** 画素の集まり（位置 → [r, g, b]）を、登録用のデータにする。 */
+export function encodeLooks(assetId, name, peeled) {
+  const count = new Map();
   for (const body of peeled.flat()) for (const c of body.values()) count.set(c.join(), (count.get(c.join()) ?? 0) + 1);
   const { keep, to } = reduce(count);
   const encode = (body) => {

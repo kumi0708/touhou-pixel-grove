@@ -500,6 +500,210 @@
     {
       "characterId": "ext-005",
       "assetId": "owner-ext-005"
+    },
+    {
+      "characterId": "th01-02",
+      "assetId": "fandot-th01-02"
+    },
+    {
+      "characterId": "th01-03",
+      "assetId": "fandot-th01-03"
+    },
+    {
+      "characterId": "th01-04",
+      "assetId": "fandot-th01-04"
+    },
+    {
+      "characterId": "th01-05",
+      "assetId": "fandot-th01-05"
+    },
+    {
+      "characterId": "th01-06",
+      "assetId": "fandot-th01-06"
+    },
+    {
+      "characterId": "th01-07",
+      "assetId": "fandot-th01-07"
+    },
+    {
+      "characterId": "th01-08",
+      "assetId": "fandot-th01-08"
+    },
+    {
+      "characterId": "th02-01",
+      "assetId": "fandot-th02-01"
+    },
+    {
+      "characterId": "th02-02",
+      "assetId": "fandot-th02-02"
+    },
+    {
+      "characterId": "th02-03",
+      "assetId": "fandot-th02-03"
+    },
+    {
+      "characterId": "th03-01",
+      "assetId": "fandot-th03-01"
+    },
+    {
+      "characterId": "th03-02",
+      "assetId": "fandot-th03-02"
+    },
+    {
+      "characterId": "th03-03",
+      "assetId": "fandot-th03-03"
+    },
+    {
+      "characterId": "th03-04",
+      "assetId": "fandot-th03-04"
+    },
+    {
+      "characterId": "th03-05",
+      "assetId": "fandot-th03-05"
+    },
+    {
+      "characterId": "th03-06",
+      "assetId": "fandot-th03-06"
+    },
+    {
+      "characterId": "th03-07",
+      "assetId": "fandot-th03-07"
+    },
+    {
+      "characterId": "th03-08",
+      "assetId": "fandot-th03-08"
+    },
+    {
+      "characterId": "th04-01",
+      "assetId": "fandot-th04-01"
+    },
+    {
+      "characterId": "th04-02",
+      "assetId": "fandot-th04-02"
+    },
+    {
+      "characterId": "th04-03",
+      "assetId": "fandot-th04-03"
+    },
+    {
+      "characterId": "th04-05",
+      "assetId": "fandot-th04-05"
+    },
+    {
+      "characterId": "th04-06",
+      "assetId": "fandot-th04-06"
+    },
+    {
+      "characterId": "th05-01",
+      "assetId": "fandot-th05-01"
+    },
+    {
+      "characterId": "th05-02",
+      "assetId": "fandot-th05-02"
+    },
+    {
+      "characterId": "th05-04",
+      "assetId": "fandot-th05-04"
+    },
+    {
+      "characterId": "th05-05",
+      "assetId": "fandot-th05-05"
+    },
+    {
+      "characterId": "th05-06",
+      "assetId": "fandot-th05-06"
+    },
+    {
+      "characterId": "th05-07",
+      "assetId": "fandot-th05-07"
+    },
+    {
+      "characterId": "th12-04",
+      "assetId": "fandot-th12-04"
+    },
+    {
+      "characterId": "th123-01",
+      "assetId": "fandot-th123-01"
+    },
+    {
+      "characterId": "th19-01",
+      "assetId": "fandot-th19-01"
+    },
+    {
+      "characterId": "th19-02",
+      "assetId": "fandot-th19-02"
+    },
+    {
+      "characterId": "th19-03",
+      "assetId": "fandot-th19-03"
+    },
+    {
+      "characterId": "th19-04",
+      "assetId": "fandot-th19-04"
+    },
+    {
+      "characterId": "th19-05",
+      "assetId": "fandot-th19-05"
+    },
+    {
+      "characterId": "th20-01",
+      "assetId": "fandot-th20-01"
+    },
+    {
+      "characterId": "th20-02",
+      "assetId": "fandot-th20-02"
+    },
+    {
+      "characterId": "th20-03",
+      "assetId": "fandot-th20-03"
+    },
+    {
+      "characterId": "th20-04",
+      "assetId": "fandot-th20-04"
+    },
+    {
+      "characterId": "th20-05",
+      "assetId": "fandot-th20-05"
+    },
+    {
+      "characterId": "th20-06",
+      "assetId": "fandot-th20-06"
+    },
+    {
+      "characterId": "chireikiden-01",
+      "assetId": "fandot-chireikiden-01"
+    },
+    {
+      "characterId": "suzunaan-02",
+      "assetId": "fandot-suzunaan-02"
+    },
+    {
+      "characterId": "ext-001",
+      "assetId": "fandot-ext-001"
+    },
+    {
+      "characterId": "ext-002",
+      "assetId": "fandot-ext-002"
+    },
+    {
+      "characterId": "ext-008",
+      "assetId": "fandot-ext-008"
+    },
+    {
+      "characterId": "ext-009",
+      "assetId": "fandot-ext-009"
+    },
+    {
+      "characterId": "ext-010",
+      "assetId": "fandot-ext-010"
+    },
+    {
+      "characterId": "ext-011",
+      "assetId": "fandot-ext-011"
+    },
+    {
+      "characterId": "ext-033",
+      "assetId": "fandot-ext-033"
     }
   ]
 }

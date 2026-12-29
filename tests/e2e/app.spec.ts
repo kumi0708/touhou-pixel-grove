@@ -84,7 +84,7 @@ test.describe('図鑑', () => {
     await button.click();
     // 押した直後はポインタが乗ったまま。選択中の色がホバーの色に負けると、文字が読めなくなる
     await expect(button).toHaveCSS('background-color', await page.getByRole('button', { name: '台帳順' }).evaluate((e) => getComputedStyle(e).backgroundColor));
-    await expect(page.locator('.result-count')).toHaveText('125件');
+    await expect(page.locator('.result-count')).toHaveText('176件');
     // 一覧は画面付近の行だけを作る。見えているカードには、すべて絵がある
     await page.locator('.vgrid').evaluate((e) => e.scrollIntoView({ block: 'center' }));
     await expect(page.locator('.card.has-art').first()).toBeVisible();
@@ -145,8 +145,8 @@ test('戻る途中に前のページのスクロールが遅れて届いても�
 
 test.describe('詳細', () => {
   test('素材のない人物は中立表示で、絵も書き出しも出さない', async ({ page }) => {
-    await page.goto('./#/entry/th01-02');
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('魅魔');
+    await page.goto('./#/entry/kourindou-02');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('名無しの本読み妖怪');
     await expect(page.locator('.vacant')).toContainText('まだありません');
     await expect(page.locator('canvas')).toHaveCount(0);
     await expect(page.locator('.export')).toHaveCount(0);
@@ -162,6 +162,15 @@ test.describe('詳細', () => {
     await expect(page).toHaveURL(/m=custom/);
     await expect(page.getByText('プロジェクト所有者の自作')).toBeVisible();
     await expect(page.locator('.export button:enabled')).toHaveCount(0);
+  });
+
+  test('描き足した人物は3コマの動きを選べ、別の姿とPNGの書き出しも使える', async ({ page }) => {
+    await page.goto('./#/entry/th01-03');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('SinGyoku');
+    await expect(page.locator('.screen canvas')).toHaveCount(1);
+    await page.getByRole('button', { name: '別の姿1' }).click();
+    await expect(page).toHaveURL(/m=custom/);
+    await expect(page.locator('.export').getByRole('button', { name: /PNG/ }).first()).toBeEnabled();
   });
 
   test('東方の人物は台帳の情報と絵が同じ画面に出て、JSとHTMLの書き出しだけ選べない', async ({ page }) => {
@@ -318,7 +327,7 @@ test.describe('そのほかの画面', () => {
     await expect(page.getByLabel('作品', { exact: true })).toHaveValue('th06');
     await page.goto('./#/about');
     await expect(page.locator('.prose')).toContainText('公式ロゴは使っていません');
-    await expect(page.locator('.prose tbody tr')).toHaveCount(130);
+    await expect(page.locator('.prose tbody tr')).toHaveCount(181);
   });
 
   test('英語に切り替わり、再読込しても保たれる', async ({ page }) => {

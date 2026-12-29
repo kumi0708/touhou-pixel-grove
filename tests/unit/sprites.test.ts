@@ -10,8 +10,8 @@ const engine = createEngine();
 const FRAMES = { idle: 24, walk: 8, run: 8, jump: 12, fly: 12, attack: 12, cast: 18, hurt: 6, victory: 18, emote: 16 } as const;
 /** 綿毛の先は、もともと1画素ずつ離して描いている */
 const LOOSE: Record<string, number> = { 'original-watage': 8 };
-/** 作者の原画3コマの素材。共通10動作はなく、形は原画のまま */
-const isDots = (id: string) => id.startsWith('owner-');
+/** 24×24ドット・3コマの素材（作者の原画と、このプロジェクトで描いた絵）。共通10動作はない */
+const isDots = (id: string) => /^(owner|fandot)-/.test(id);
 const DRAWN = PACKS.filter((p) => !isDots(p.assetId)), DOTS = PACKS.filter((p) => isDots(p.assetId));
 const LOOPS = ['idle', 'walk', 'run', 'fly'];
 const all = (assetId: string, motion: string, extra = {}): PixelBuffer[] =>
@@ -31,14 +31,15 @@ describe('構成', () => {
     expect(PACKS.filter((p) => p.assetId.startsWith('original-')).some((p) => characterOfAsset(p.assetId))).toBe(false);
   });
 
-  it('作者の原画の117件は、台帳の人物と名前が一致し、書き出しは止めてある', () => {
-    expect(DOTS).toHaveLength(117);
+  it('3コマの絵は原画117件と描き足した51件で、名前が台帳と一致し、書き出せるのは描き足した分だけ', () => {
+    expect(DOTS.filter((p) => p.assetId.startsWith('owner-'))).toHaveLength(117);
+    expect(DOTS.filter((p) => p.assetId.startsWith('fandot-'))).toHaveLength(51);
     const gate = createGate();
     for (const p of DOTS) {
       expect(characterOfAsset(p.assetId)?.nameJa).toBe(p.name.ja);
       expect(Object.keys(p.clips).slice(0, 2)).toEqual(['idle', 'custom:wave']);
       for (const m of Object.keys(p.clips)) if (m !== 'idle') expect(p.customNames[m]).toBeTruthy();
-      expect([gate.allows(p.assetId, 'preview'), gate.allows(p.assetId, 'export')]).toEqual([true, false]);
+      expect([gate.allows(p.assetId, 'preview'), gate.allows(p.assetId, 'export')]).toEqual([true, p.assetId.startsWith('fandot-')]);
     }
   });
 
