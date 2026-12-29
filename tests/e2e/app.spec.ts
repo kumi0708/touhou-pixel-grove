@@ -127,6 +127,22 @@ test.describe('図鑑', () => {
   });
 });
 
+test('戻る途中に前のページのスクロールが遅れて届いても、元の位置に戻る', async ({ page }) => {
+  await page.goto('./');
+  await expect(card(page, 'th01-01')).toBeVisible();
+  await page.evaluate(() => scrollTo(0, 1500));
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(1500);
+  await page.waitForTimeout(150);
+  await page.locator('.card').nth(4).evaluate((e: HTMLElement) => e.click());
+  await expect(page.locator('.entry')).toBeVisible();
+  await page.waitForTimeout(150);
+  // popstate の時点では、住所は図鑑、画面はまだ詳細。ここで届くスクロールを図鑑の位置として覚えてはいけない
+  await page.evaluate(() => addEventListener('popstate', () => { scrollTo(0, 40); dispatchEvent(new Event('scroll')); }, { once: true }));
+  await page.goBack();
+  await expect(page.locator('.vgrid')).toBeVisible();
+  await expect.poll(() => page.evaluate(() => Math.abs(scrollY - 1500))).toBeLessThan(3);
+});
+
 test.describe('詳細', () => {
   test('素材のない人物は中立表示で、絵も書き出しも出さない', async ({ page }) => {
     await page.goto('./#/entry/th01-02');

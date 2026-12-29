@@ -97,7 +97,7 @@ Measured on 29 December 2026 on an Apple M2 Mac, in headless Chromium.
 | Item | Result |
 |---|---|
 | Unit and visual tests | All 2,142 passed |
-| Browser tests | All 84 passed (21 tests in 4 environments) |
+| Browser tests | All 88 passed (22 tests in 4 environments) |
 | 60 characters at once | Screen at 60fps, sprites at 12fps |
 | 30 minutes of playback (60 characters, before the Touhou characters were added) | 11.995fps on average, with no growth in memory or DOM nodes |
 

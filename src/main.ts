@@ -20,6 +20,9 @@ const views: Record<string, (route: Route) => View> = {
 const root = document.querySelector<HTMLElement>('#app')!;
 const scrollAt = new Map<string, number>();
 let current: View | null = null;
+/** いま表示しているページ。絞り込みなどの条件は含めない */
+let shownPage = '';
+const pageOf = ({ name, id }: Route) => `${name}/${id}`;
 let shellOff = () => {};
 let main: HTMLElement;
 let navLinks: HTMLAnchorElement[] = [];
@@ -49,6 +52,7 @@ function shell(): void {
 
 function show(focus: boolean): void {
   const route = parseHash(location.hash);
+  shownPage = pageOf(route);
   current?.destroy?.();
   current = (Object.hasOwn(views, route.name) ? views[route.name]! : notFoundView)(route);
   main.replaceChildren(current.el);
@@ -65,7 +69,8 @@ history.scrollRestoration = 'manual';
 // リンク操作と「戻る」を区別する（どちらも popstate が起きるため、クリックの方を覚えておく）
 let clicked = false;
 document.addEventListener('click', (e) => { clicked = (e.target as Element).closest?.('a[href^="#/"]') !== null; }, true);
-addEventListener('scroll', () => { scrollAt.set(location.hash, scrollY); }, { passive: true });
+// 「戻る」の直後は、住所だけが先に変わり、前のページのスクロールが遅れて届く。表示中のページの分だけを覚える
+addEventListener('scroll', () => { if (pageOf(parseHash(location.hash)) === shownPage) scrollAt.set(location.hash, scrollY); }, { passive: true });
 addEventListener('hashchange', () => {
   // 戻る操作では元の位置へ、リンクでの移動は先頭へ
   const y = clicked ? 0 : scrollAt.get(location.hash) ?? 0;
