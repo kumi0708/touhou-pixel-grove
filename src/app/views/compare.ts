@@ -6,11 +6,13 @@ import { pick, t, type Key } from '../i18n.ts';
 import { href, replaceParams, type Route } from '../router.ts';
 import { spriteView } from '../sprite-view.ts';
 
-const COUNTS = [5, 20, 60, 120];
+/** 最初の表示は、全素材を1体ずつ */
+const ALL = engine.assetIds.length;
+const COUNTS = [ALL, 20, 60, 120];
 
 export function compareView(route: Route): View {
   let motion: string = MOTION_IDS.find((m) => m === route.params.get('m')) ?? 'walk';
-  let count = COUNTS.find((n) => n === Number(route.params.get('n'))) ?? 5;
+  let count = COUNTS.find((n) => n === Number(route.params.get('n'))) ?? ALL;
   let request = 0;
   let views: ReturnType<typeof spriteView>[] = [];
   const grid = h('div', { class: 'compare' });
@@ -18,15 +20,15 @@ export function compareView(route: Route): View {
     cancelAnimationFrame(request);
     views.forEach((v) => v.destroy());
     views = [];
-    grid.classList.toggle('dense', count > 5);
+    grid.classList.toggle('dense', count > ALL);
     grid.replaceChildren(...Array.from({ length: count }, (_, i) => {
       const id = engine.assetIds[i % engine.assetIds.length]!;
       const pack = engine.pack(id);
       const seed = `${id}/${i}`;
-      const west = count > 5 && hashString(seed) % 2 === 1 && engine.supports(id, 'west');
-      const view = spriteView({ assetId: id, motion, label: `${pick(pack.name)} — ${t(`m_${motion}` as Key)}`, seed: count > 5 ? seed : 'compare', direction: west ? 'west' : 'east' });
+      const west = count > ALL && hashString(seed) % 2 === 1 && engine.supports(id, 'west');
+      const view = spriteView({ assetId: id, motion, label: `${pick(pack.name)} — ${t(`m_${motion}` as Key)}`, seed: count > ALL ? seed : 'compare', direction: west ? 'west' : 'east' });
       views.push(view);
-      if (count > 5) return h('div', { class: 'compare-cell' }, view.canvas);
+      if (count > ALL) return h('div', { class: 'compare-cell' }, view.canvas);
       const clip = pack.clips[motion]!;
       return h('article', { class: 'compare-card' }, view.canvas,
         h('h2', {}, h('a', { href: href('entry', id, { m: motion }) }, pick(pack.name))),
@@ -46,7 +48,7 @@ export function compareView(route: Route): View {
     step();
   };
   build();
-  const params = () => replaceParams({ m: motion, n: count === 5 ? '' : String(count) });
+  const params = () => replaceParams({ m: motion, n: count === ALL ? '' : String(count) });
   return {
     title: t('navCompare'),
     destroy: () => { cancelAnimationFrame(request); views.forEach((v) => v.destroy()); },
@@ -56,7 +58,7 @@ export function compareView(route: Route): View {
         segmented<string>(t('motion'), MOTION_IDS.map((m) => ({ value: m, label: t(`m_${m}`) })), motion, (m) => {
           motion = m;
           // 多数表示では canvas を作り直さず、動作だけ差し替える
-          if (count > 5) switchGradually(m);
+          if (count > ALL) switchGradually(m);
           else build();
           params();
         }).el,

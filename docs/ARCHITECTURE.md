@@ -97,6 +97,6 @@ walk: {
 
 ## キャラクターを追加する
 
-`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
+`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、服や髪の共通部品を [kit.ts](../src/characters/touhou/kit.ts) にまとめています。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
 
 絵を変えたら `version` を上げます。コンタクトシートを目で確認してから、`UPDATE_VISUAL=1 npm test` で視覚テストの基準を更新します。

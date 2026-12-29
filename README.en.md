@@ -2,23 +2,26 @@
 
 [日本語](README.md) | English
 
-An engine that draws and animates two-heads-tall, 16-bit-style characters entirely in code, with no image files, plus a web index of Touhou Project characters.
+A web index of Touhou Project characters, animated as two-heads-tall, 16-bit-style pixel art drawn entirely in code with no image files, together with the engine that draws them.
+
+Live site: https://kumi0708.github.io/touhou-pixel-grove/
 
 > **This is an unofficial fan-made index derived from the Touhou Project.** It is not affiliated with Team Shanghai Alice. It uses no original images, music, game data, or official logos.
 
-![Five original test characters, idling and walking](docs/images/lineup.gif)
+![Reimu, Marisa, Rumia, Cirno, Sakuya, Remilia, Flandre, and Youmu, idling and walking](docs/images/lineup.gif)
 
-These five are **original characters** made to test the engine. They are not Touhou Project characters.
+Eight characters have artwork so far: Reimu Hakurei, Marisa Kirisame, Rumia, Cirno, Sakuya Izayoi, Remilia Scarlet, Flandre Scarlet, and Youmu Konpaku. They are fan art drawn from scratch; no original images were copied or traced.
 
 ## What it does
 
-- Each of the five has ten shared motions and one signature motion.
+- Each of the eight has ten shared motions and one signature motion.
 - You can search a 214-entry character ledger by name, reading, or work.
 - You can play, pause, step, and change speed, facing, background, and zoom.
 - Motion Lab shows ground contacts, draw order, events, and neighbouring frames.
+- Five original characters are also included for testing the engine.
 - You can export PNG, GIF, sprite sheets, JSON, standalone JS or HTML, and ZIP. What is available depends on each asset's permissions.
 
-| Ten shared motions (Tomori) | Signature motions |
+| Ten shared motions (Reimu) | Signature motions |
 |---|---|
 | ![Ten motions](docs/images/motions.gif) | ![Signature motions](docs/images/signature.gif) |
 
@@ -30,7 +33,7 @@ Every frame is laid out in [docs/images/contact-sheets](docs/images/contact-shee
 
 ## What is not done
 
-- **No Touhou Project character has artwork here**, because no licensed design has been provided. The 214 entries show only names, works, and sources.
+- **Only 8 of the 214 ledger entries have artwork.** The other 206 show only names, works, and sources.
 - No entry has its debut confirmed from official material. 107 names were matched against an official site.
 - There are no front or back views.
 - 71 entries have no reading.
@@ -85,10 +88,10 @@ Measured on 29 December 2026 on an Apple M2 Mac, in headless Chromium.
 
 | Item | Result |
 |---|---|
-| Unit and visual tests | All 445 passed |
-| Browser tests | All 76 passed (19 tests in 4 environments) |
+| Unit and visual tests | All 1,030 passed |
+| Browser tests | All 80 passed (20 tests in 4 environments) |
 | 60 characters at once | Screen at 60fps, sprites at 12fps |
-| 30 minutes of playback (60 characters) | 11.995fps on average, with no growth in memory or DOM nodes |
+| 30 minutes of playback (60 characters, before the Touhou characters were added) | 11.995fps on average, with no growth in memory or DOM nodes |
 
 It has not been measured on a physical phone, on Windows, or in release Safari.
 
@@ -98,12 +101,13 @@ Conditions and full results are in [docs/QA_REPORT.md](docs/QA_REPORT.md) (Japan
 
 | Item | Licence |
 |---|---|
-| Code | [MIT](LICENSE) |
+| Code, except the drawing definitions of Touhou Project characters | [MIT](LICENSE) |
+| Pixel art of Touhou Project characters | Fan work; not covered by MIT or CC0 |
 | Artwork and motion of the five originals; the compiled factual data | CC0 1.0 |
 | Character and work names | Belong to their respective holders; not covered by the licences above |
 | Heading typeface | SIL OFL 1.1 |
 
-[docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md) explains how to add a licensed design. Third-party work is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md) explains the details and how to add artwork. Third-party work is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Fan-work use follows the [official Touhou Project guidelines](https://touhou-project.news/guideline/).
 

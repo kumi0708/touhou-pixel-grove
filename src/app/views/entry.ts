@@ -1,4 +1,4 @@
-import { findCharacter, findWork, type CatalogCharacter } from '../../catalog/catalog.ts';
+import { characterOfAsset, findCharacter, findWork, type CatalogCharacter } from '../../catalog/catalog.ts';
 import type { Direction } from '../../engine/types.ts';
 import { engine, gate } from '../context.ts';
 import { directionPicker, motionPicker, transport } from '../controls.ts';
@@ -115,7 +115,7 @@ function sourcesPanel(c: CatalogCharacter): HTMLElement {
 }
 
 export function entryView(route: Route): View {
-  const c = findCharacter(route.id);
+  const c = findCharacter(route.id) ?? characterOfAsset(route.id);
   const assetId = c ? c.assetId : route.id;
   const playable = assetId !== null && engine.has(assetId);
   if (!c && !playable) return notFoundView();

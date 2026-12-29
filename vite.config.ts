@@ -21,5 +21,6 @@ export default defineConfig({
     __APP_COMMIT__: JSON.stringify(commit()),
   },
   build: { target: 'es2022', assetsInlineLimit: 0 },
-  test: { include: ['tests/unit/**/*.test.ts', 'tests/visual/**/*.test.ts'] },
+  // 全素材の全フレームを描く検査があるため、遅いCIでも時間切れにならない長さにする
+  test: { testTimeout: 30_000, include: ['tests/unit/**/*.test.ts', 'tests/visual/**/*.test.ts'] },
 } as Parameters<typeof defineConfig>[0]);

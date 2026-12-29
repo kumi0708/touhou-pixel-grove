@@ -1,0 +1,37 @@
+{
+  "note": "台帳の人物と、このプロジェクトで描いた二次創作のドット絵との対応。提供台帳は書き換えず、生成時に重ねる。",
+  "artwork": [
+    {
+      "characterId": "th01-01",
+      "assetId": "fanart-reimu"
+    },
+    {
+      "characterId": "th02-04",
+      "assetId": "fanart-marisa"
+    },
+    {
+      "characterId": "th06-01",
+      "assetId": "fanart-rumia"
+    },
+    {
+      "characterId": "th06-03",
+      "assetId": "fanart-cirno"
+    },
+    {
+      "characterId": "th06-07",
+      "assetId": "fanart-sakuya"
+    },
+    {
+      "characterId": "th06-08",
+      "assetId": "fanart-remilia"
+    },
+    {
+      "characterId": "th06-09",
+      "assetId": "fanart-flandre"
+    },
+    {
+      "characterId": "th07-07",
+      "assetId": "fanart-youmu"
+    }
+  ]
+}

@@ -15,6 +15,7 @@ export function buildCatalog() {
   const store = read('data-sources/official-store.json');
   const readings = read('data-sources/readings.json').readings;
   const relations = new Map(read('data-sources/relations.json').relations.map((r) => [r.id, r]));
+  const artwork = new Map(read('data-sources/artwork.json').artwork.map((a) => [a.characterId, a.assetId]));
   const notes = read('data-sources/audit-notes.json').items;
 
   const hits = new Map();
@@ -50,7 +51,7 @@ export function buildCatalog() {
         confirms: ['name', 'appearance'],
       })),
       ...(auditNotes.length ? { auditNotes } : {}),
-      assetStatus: c.assetStatus, assetId: c.assetId,
+      assetStatus: artwork.has(c.id) ? 'implemented' : c.assetStatus, assetId: artwork.get(c.id) ?? c.assetId,
     };
   });
 

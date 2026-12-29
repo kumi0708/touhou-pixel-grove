@@ -31,6 +31,7 @@ data-sources/official-*.json   公式資料で確認した名前・作品・日�
 data-sources/readings.json     読み仮名（二次資料）
 data-sources/relations.json    別形態の親子関係（暫定）
 data-sources/audit-notes.json  食い違いの記録
+data-sources/artwork.json      台帳の人物とドット絵の対応
         ↓ npm run gen:data
 src/data/CHARACTER_MASTER.json, src/data/works.json（生成物。直接編集しない）
         ↓ npm run validate:data

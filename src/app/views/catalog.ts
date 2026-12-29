@@ -1,4 +1,4 @@
-import { CHARACTERS, WORKS, catalogStats, findWork, search, type CatalogCharacter, type Query, type Scope, type SortKey } from '../../catalog/catalog.ts';
+import { CHARACTERS, WORKS, catalogStats, characterOfAsset, findWork, search, type CatalogCharacter, type Query, type Scope, type SortKey } from '../../catalog/catalog.ts';
 import { engine, motionsComplete } from '../context.ts';
 import { field, h, segmented, type View } from '../dom.ts';
 import { pick, t, type Key } from '../i18n.ts';
@@ -11,7 +11,7 @@ const MEDIA = ['pc98', 'windows', 'book', 'cd', 'remake'] as const;
 function entryCard(c: CatalogCharacter): GridItem {
   const sprite = c.assetId && engine.has(c.assetId) ? spriteView({ assetId: c.assetId, label: c.nameJa, seed: c.id }) : null;
   return {
-    el: h('a', { class: `card${sprite ? ' has-art' : ''}`, href: href('entry', c.id), 'data-id': c.id },
+    el: h('a', { class: `card${sprite ? ' has-art' : ''}${sprite && c.nameJa.length > 8 ? ' long-name' : ''}`, href: href('entry', c.id), 'data-id': c.id },
       sprite && h('span', { class: 'card-art' }, sprite.canvas),
       h('span', { class: 'card-work' }, findWork(c.workId)?.titleJa ?? c.workId),
       h('span', { class: 'card-name' }, c.nameJa),
@@ -34,19 +34,22 @@ export function catalogView(route: Route): View {
     sort: p.get('sort') === 'reading' ? 'reading' : 'ledger',
   };
 
-  // 上段: 動いているオリジナル5体
-  const stage = h('div', { class: 'stage' }, h('div', { class: 'stage-row' }, engine.assetIds.map((id, i) => {
+  const cast = engine.assetIds.filter((id) => characterOfAsset(id));
+  const originals = engine.assetIds.filter((id) => !characterOfAsset(id));
+  // 上段: 台帳の人物のうち、ドット絵がある全員。右半分は内側を向く。名前は幅が狭いので呼び名だけにする
+  const shown = cast.length > 0 ? cast : originals;
+  const stage = h('div', { class: 'stage' }, h('div', { class: 'stage-row' }, shown.map((id, i) => {
     const pack = engine.pack(id);
-    const view = spriteView({ assetId: id, label: pick(pack.name), direction: i >= 3 && engine.supports(id, 'west') ? 'west' : 'east' });
+    const view = spriteView({ assetId: id, label: pick(pack.name), direction: i >= shown.length / 2 && engine.supports(id, 'west') ? 'west' : 'east' });
     disposers.push(view.destroy);
     return h('a', {
       href: href('entry', id), class: 'stage-link', 'aria-label': `${pick(pack.name)} — ${pick(pack.concept)}`,
       onpointerenter: () => view.setMotion('emote'), onpointerleave: () => view.setMotion('idle'),
       onfocus: () => view.setMotion('emote'), onblur: () => view.setMotion('idle'),
-    }, view.canvas, h('span', { class: 'stage-name' }, pick(pack.name)));
+    }, view.canvas, h('span', { class: 'stage-name' }, pick(pack.name).split(/[・ ]/)[0]!));
   })));
   const s = catalogStats(motionsComplete);
-  const demos = engine.assetIds.filter(motionsComplete).length;
+  const demos = originals.filter(motionsComplete).length;
   const stat = (key: Key, value: number, note?: string) => h('div', { class: 'stat' }, h('dt', {}, t(key)), h('dd', {}, String(value), note && h('small', {}, note)));
 
   const count = h('p', { class: 'result-count', role: 'status' });
@@ -69,7 +72,7 @@ export function catalogView(route: Route): View {
     const showDemos = query.scope === 'assets';
     demoSection.hidden = !showDemos;
     if (showDemos && demoViews.length === 0) {
-      for (const id of engine.assetIds) {
+      for (const id of originals) {
         const pack = engine.pack(id);
         const view = spriteView({ assetId: id, label: pick(pack.name) });
         demoViews.push(view.destroy);
@@ -105,12 +108,12 @@ export function catalogView(route: Route): View {
     destroy: () => { clearTimeout(timer); disposers.forEach((d) => d()); clearDemos(); grid.destroy(); },
     el: h('div', { class: 'catalog' },
       h('section', { class: 'hero' },
-        h('div', { class: 'hero-text' }, h('h1', { tabindex: -1 }, t('title')), h('p', { class: 'lead' }, t('heroLead')), h('p', { class: 'muted' }, t('heroNote'))),
+        h('div', { class: 'hero-text' }, h('h1', { tabindex: -1 }, t('title')), h('p', { class: 'lead' }, t('heroLead')), h('p', { class: 'muted' }, t('heroNote', { n: cast.length }))),
         stage,
         h('dl', { class: 'stats' },
           stat('statEntries', s.entries, `${t('statIndividuals')} ${s.individuals}`), stat('statNames', s.nameChecked), stat('statDebut', s.verified),
-          stat('statAssets', s.assets, `+ ${t('original')} ${engine.assetIds.length}`), stat('statMotions', s.motionsComplete, `+ ${t('original')} ${demos}`))),
+          stat('statAssets', s.assets, `+ ${t('original')} ${originals.length}`), stat('statMotions', s.motionsComplete, `+ ${t('original')} ${demos}`))),
       h('div', { class: 'filters', role: 'search' }, work, input, scope.el, field(t('sort'), sort.el), count),
-      demoSection, empty, grid.el),
+      empty, grid.el, demoSection),
   };
 }

@@ -51,7 +51,7 @@ async function main() {
   const out = { environment, scenarios: {} };
   await page.goto(`${url}#/compare?m=walk&n=60`);
   await wait(1500);
-  for (const n of [5, 20, 60, 120]) {
+  for (const n of [13, 20, 60, 120]) {
     await page.getByRole('button', { name: String(n), exact: true }).click();
     await wait(1200);
     out.scenarios[`再生のみ ${n}体`] = await record(page, 3000);

@@ -56,8 +56,10 @@ describe('カバレッジ', () => {
 
   it('未確認を0件と偽らず、素材未登録の人物を完成に数えない', () => {
     const s = catalogStats(() => true);
-    expect(s).toMatchObject({ entries: 214, individuals: 168, verified: 0, assets: 0, motionsComplete: 0 });
+    expect(s).toMatchObject({ entries: 214, individuals: 168, verified: 0, assets: 8, motionsComplete: 8 });
     expect(CHARACTERS.filter((c) => c.verification !== 'verified')).toHaveLength(214);
+    expect(catalogStats(() => false).motionsComplete).toBe(0);
+    expect(CHARACTERS.filter((c) => c.assetStatus === 'not_provided' && c.assetId === null)).toHaveLength(206);
   });
 });
 
@@ -78,7 +80,7 @@ describe('検索', () => {
     expect(th06.every((c) => c.workId === 'th06' || c.additionalWorkIds.includes('th06'))).toBe(true);
     expect(search(q({ scope: 'people' }))).toHaveLength(168);
     expect(search(q({ scope: 'unchecked' })).every((c) => c.nameCheck === 'none')).toBe(true);
-    expect(search(q({ scope: 'assets' }))).toHaveLength(0);
+    expect(search(q({ scope: 'assets' })).map((c) => c.nameJa)).toEqual(['博麗霊夢', '霧雨魔理沙', 'ルーミア', 'チルノ', '十六夜咲夜', 'レミリア・スカーレット', 'フランドール・スカーレット', '魂魄妖夢']);
     const sorted = search(q({ sort: 'reading' }));
     expect(sorted).toHaveLength(214);
     const firstMissing = sorted.findIndex((c) => !c.readingJa);

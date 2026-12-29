@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { characterOfAsset } from '../../src/catalog/catalog.ts';
 import { plantedSlip } from '../../src/engine/analysis.ts';
 import { cycleDistance, evaluate, rootDistance } from '../../src/engine/motion.ts';
 import { PixelBuffer } from '../../src/engine/pixel-buffer.ts';
@@ -15,8 +16,16 @@ const all = (assetId: string, motion: string, extra = {}): PixelBuffer[] =>
 
 describe('構成', () => {
   it('構造の異なる検証用キャラクターが5体ある', () => {
-    expect(PACKS).toHaveLength(5);
-    expect(new Set(PACKS.map((p) => p.structure.ja)).size).toBe(5);
+    const originals = PACKS.filter((p) => p.assetId.startsWith('original-'));
+    expect(originals).toHaveLength(5);
+    expect(new Set(originals.map((p) => p.structure.ja)).size).toBe(5);
+  });
+
+  it('台帳の人物に結びついた絵は、名前が台帳と一致する', () => {
+    const fan = PACKS.filter((p) => p.assetId.startsWith('fanart-'));
+    expect(fan).toHaveLength(8);
+    for (const p of fan) expect(characterOfAsset(p.assetId)?.nameJa).toBe(p.name.ja);
+    expect(PACKS.filter((p) => p.assetId.startsWith('original-')).some((p) => characterOfAsset(p.assetId))).toBe(false);
   });
 
   it.each(PACKS.map((p) => [p.assetId, p] as const))('%s は共通10モーションの規格と固有クリップを満たす', (_, pack) => {

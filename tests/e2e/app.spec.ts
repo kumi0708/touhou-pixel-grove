@@ -29,11 +29,11 @@ const noSideScroll = async (page: Page) =>
   expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
 
 test.describe('図鑑', () => {
-  test('オリジナル5体が動き、集計と非公式の表示がある', async ({ page }) => {
+  test('東方の8人が動き、集計と非公式の表示がある', async ({ page }) => {
     await page.goto('./');
     await expect(page).toHaveTitle('東方ピクセルグローブ');
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
-    await expect(page.locator('.stage-link')).toHaveCount(5);
+    await expect(page.locator('.stage-link')).toHaveCount(8);
     const before = await pixels(page, '.stage canvas');
     expect(before.opaque).toBeGreaterThan(400);
     await expect.poll(async () => (await pixels(page, '.stage canvas')).hash).not.toBe(before.hash);
@@ -43,7 +43,7 @@ test.describe('図鑑', () => {
     await noSideScroll(page);
   });
 
-  test('画面幅が変わっても、5体が画面内に並ぶ', async ({ page }) => {
+  test('画面幅が変わっても、8人が画面内に並ぶ', async ({ page }) => {
     await page.goto('./');
     for (const width of [320, 390, 640, 768, 1024, 1440]) {
       await page.setViewportSize({ width, height: 800 });
@@ -52,7 +52,7 @@ test.describe('図鑑', () => {
         const r = c.getBoundingClientRect(), pad = r.width / 6;
         return r.left + pad < 0 || r.right - pad > w;
       }), width);
-      expect(outside, `幅${width}`).toEqual([false, false, false, false, false]);
+      expect(outside, `幅${width}`).toEqual(Array(8).fill(false));
       await noSideScroll(page);
     }
   });
@@ -78,10 +78,16 @@ test.describe('図鑑', () => {
     await expect(page.getByLabel('作品', { exact: true })).toHaveValue('th06');
   });
 
-  test('「素材あり」では台帳0件を正直に示し、検証用の5体を区別して出す', async ({ page }) => {
+  test('「素材あり」では絵のある8人だけを数え、検証用の5体を区別して出す', async ({ page }) => {
     await page.goto('./');
-    await page.getByRole('button', { name: '素材あり' }).click();
-    await expect(page.locator('.result-count')).toHaveText('0件');
+    const button = page.getByRole('button', { name: '素材あり' });
+    await button.click();
+    // 押した直後はポインタが乗ったまま。選択中の色がホバーの色に負けると、文字が読めなくなる
+    await expect(button).toHaveCSS('background-color', await page.getByRole('button', { name: '台帳順' }).evaluate((e) => getComputedStyle(e).backgroundColor));
+    await expect(page.locator('.result-count')).toHaveText('8件');
+    // 一覧は画面付近の行だけを作るので、8人が入る位置までスクロールする
+    await page.locator('.vgrid').evaluate((e) => e.scrollIntoView({ block: 'center' }));
+    await expect(page.locator('.card.has-art')).toHaveCount(8);
     await expect(page.locator('.demo-card')).toHaveCount(5);
     await expect(page.locator('.demo-section h2')).toContainText('台帳には含みません');
   });
@@ -111,7 +117,7 @@ test.describe('図鑑', () => {
     await page.evaluate(() => scrollTo(0, 1500));
     await expect.poll(() => page.evaluate(() => scrollY)).toBe(1500);
     await page.waitForTimeout(150);
-    const target = page.locator('.card').nth(8);
+    const target = page.locator('.card:not(.has-art)').nth(8);
     await target.evaluate((e: HTMLElement) => e.click());
     await expect(page.locator('.vacant')).toBeVisible();
     await page.goBack();
@@ -121,13 +127,23 @@ test.describe('図鑑', () => {
 
 test.describe('詳細', () => {
   test('素材のない人物は中立表示で、絵も書き出しも出さない', async ({ page }) => {
-    await page.goto('./#/entry/th06-01');
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('ルーミア');
-    await expect(page.locator('.vacant')).toContainText('登録されていません');
+    await page.goto('./#/entry/th06-02');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('大妖精');
+    await expect(page.locator('.vacant')).toContainText('まだありません');
     await expect(page.locator('canvas')).toHaveCount(0);
     await expect(page.locator('.export')).toHaveCount(0);
     await expect(page.locator('.facts')).toContainText('二次資料のみ');
     await expect(page.locator('.sources a').first()).toHaveAttribute('href', /^https:/);
+  });
+
+  test('東方の人物は台帳の情報と絵が同じ画面に出て、JSとHTMLの書き出しだけ選べない', async ({ page }) => {
+    await page.goto('./#/entry/th01-01?m=walk');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('博麗霊夢');
+    await expect(page.locator('.facts').filter({ hasText: 'th01-01' })).toHaveCount(1);
+    await expect(page.locator('.screen canvas')).toHaveCount(1);
+    await expect(page.getByText('東方Project二次創作（CC0対象外）')).toBeVisible();
+    await expect(page.locator('.export').getByRole('button', { name: /GIF/ }).first()).toBeEnabled();
+    for (const name of ['JS', 'HTML']) await expect(page.locator('.export').getByRole('button', { name, exact: true })).toBeDisabled();
   });
 
   test('11種の動作を選べ、停止・シーク・コマ送りが同じ絵を返す', async ({ page }) => {
@@ -263,7 +279,7 @@ test.describe('そのほかの画面', () => {
 
   test('見くらべ・作品・権利の画面が開き、作品から図鑑へ絞り込める', async ({ page }) => {
     await page.goto('./#/compare');
-    await expect(page.locator('.compare-card')).toHaveCount(5);
+    await expect(page.locator('.compare-card')).toHaveCount(13);
     await page.getByRole('button', { name: '60', exact: true }).click();
     await expect(page.locator('.compare-cell')).toHaveCount(60);
     await noSideScroll(page);
@@ -274,7 +290,7 @@ test.describe('そのほかの画面', () => {
     await expect(page.getByLabel('作品', { exact: true })).toHaveValue('th06');
     await page.goto('./#/about');
     await expect(page.locator('.prose')).toContainText('公式ロゴは使っていません');
-    await expect(page.locator('.prose tbody tr')).toHaveCount(5);
+    await expect(page.locator('.prose tbody tr')).toHaveCount(13);
   });
 
   test('英語に切り替わり、再読込しても保たれる', async ({ page }) => {

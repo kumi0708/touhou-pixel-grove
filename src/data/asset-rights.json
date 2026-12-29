@@ -4,6 +4,78 @@
   "policy": "status が approved の素材だけを配信バンドルに含める。preview / export / sourceRedistribution は個別に判定する。",
   "assets": [
     {
+      "assetId": "fanart-reimu",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-marisa",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-rumia",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-cirno",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-sakuya",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-remilia",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-flandre",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "fanart-youmu",
+      "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
+      "license": "東方Project二次創作（CC0対象外）",
+      "preview": true, "export": true, "sourceRedistribution": false,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
       "assetId": "original-tomori",
       "provenance": "このリポジトリのために新規に設計したオリジナルキャラクター。既存作品の画像・素材は参照していない。",
       "creator": "touhou-pixel-grove project (code-generated with Claude Code)",

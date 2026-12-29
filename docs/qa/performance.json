@@ -1,6 +1,6 @@
 {
   "environment": {
-    "measuredAt": "2026-12-29T01:14:59.834Z",
+    "measuredAt": "2026-12-29T02:14:36.418Z",
     "cpu": "Apple M2",
     "cores": 8,
     "memoryGiB": 16,
@@ -8,19 +8,9 @@
     "browser": "Chromium 159.0.8154.6（ヘッドレス、Playwright）"
   },
   "scenarios": {
-    "再生のみ 5体": {
+    "再生のみ 13体": {
       "seconds": 3,
-      "visible": 5,
-      "renderFps": 60,
-      "spriteFps": 12,
-      "gapP95Ms": 16.7,
-      "gapMaxMs": 16.8,
-      "over33ms": 0,
-      "samples": 180
-    },
-    "再生のみ 20体": {
-      "seconds": 3,
-      "visible": 20,
+      "visible": 13,
       "renderFps": 60,
       "spriteFps": 12,
       "gapP95Ms": 16.8,
@@ -28,12 +18,22 @@
       "over33ms": 0,
       "samples": 179
     },
+    "再生のみ 20体": {
+      "seconds": 3,
+      "visible": 20,
+      "renderFps": 60,
+      "spriteFps": 12.1,
+      "gapP95Ms": 16.8,
+      "gapMaxMs": 16.8,
+      "over33ms": 0,
+      "samples": 180
+    },
     "再生のみ 60体": {
       "seconds": 3,
       "visible": 60,
       "renderFps": 60,
       "spriteFps": 12,
-      "gapP95Ms": 16.7,
+      "gapP95Ms": 16.8,
       "gapMaxMs": 16.8,
       "over33ms": 0,
       "samples": 180
@@ -42,21 +42,21 @@
       "seconds": 3,
       "visible": 96,
       "renderFps": 60,
-      "spriteFps": 12,
-      "gapP95Ms": 16.7,
-      "gapMaxMs": 16.8,
-      "over33ms": 0,
-      "samples": 179
-    },
-    "60体を再生しながら動作を切り替え続ける": {
-      "seconds": 6.3,
-      "visible": 60,
-      "renderFps": 60,
-      "spriteFps": 12,
+      "spriteFps": 12.1,
       "gapP95Ms": 16.8,
       "gapMaxMs": 16.8,
       "over33ms": 0,
-      "samples": 379
+      "samples": 180
+    },
+    "60体を再生しながら動作を切り替え続ける": {
+      "seconds": 6.1,
+      "visible": 60,
+      "renderFps": 59.8,
+      "spriteFps": 12,
+      "gapP95Ms": 16.8,
+      "gapMaxMs": 33.3,
+      "over33ms": 0,
+      "samples": 367
     },
     "スマホ相当（Pixel 7の画面・CPU 4倍減速）20体": {
       "seconds": 4,
@@ -72,8 +72,8 @@
   "cache": {
     "MiB": 64,
     "limitMiB": 64,
-    "evictions": 780,
-    "hitRate": 92.92
+    "evictions": 4441,
+    "hitRate": 83.3
   },
   "hiddenTab": {
     "ticksWhileHidden": 0,
@@ -83,11 +83,11 @@
   },
   "search": {
     "runs": 100,
-    "medianMs": 4.2,
-    "p95Ms": 6.2,
-    "maxMs": 7,
+    "medianMs": 3.1,
+    "p95Ms": 7.4,
+    "maxMs": 14.6,
     "note": "入力待ち(120ms)を除く",
-    "domNodesAfter": 176
+    "domNodesAfter": 186
   },
   "notMeasured": [
     "スマートフォンとWindowsの実機",

@@ -31,7 +31,7 @@ select { max-width: 100%; min-width: 0; }
   min-height: 40px; padding: .35rem .8rem; border: 1px solid var(--line); background: var(--panel); border-radius: 3px;
 }
 .btn { display: inline-flex; align-items: center; justify-content: center; cursor: pointer; text-decoration: none; color: var(--paper); }
-.btn:hover:not(:disabled), .seg-btn:hover:not(:disabled) { background: var(--raise); }
+.btn:hover:not(:disabled), .seg-btn:hover:not(:disabled, [aria-pressed=true]) { background: var(--raise); }
 .btn.primary { background: var(--moss); border-color: var(--moss); color: var(--ink); }
 .btn.primary:hover { background: #a8d268; }
 .btn:disabled, .seg-btn:disabled { opacity: .42; cursor: not-allowed; }
@@ -68,8 +68,8 @@ main { max-width: 1280px; margin: 0 auto; padding: 0 20px 60px; min-height: 70vh
 .hero .lead { font-size: 1.05rem; margin: 6px 0 0; }
 .stage { margin: 4px calc(50% - 50vw) 0; overflow: hidden; background: linear-gradient(var(--night) 0 calc(100% - 62px), #4d7a35 0 calc(100% - 58px), #2c4a30 0 calc(100% - 50px), #1c3029 0); }
 .stage-row { display: flex; justify-content: center; }
-/* 5体が収まらない幅では、絵の左右の余白どうしを重ねる */
-.stage-link { margin: 0 min(0px, calc((100vw - 960px) / 10)); position: relative; display: block; color: var(--paper); text-decoration: none; text-align: center; padding-bottom: 28px; }
+/* 8人が収まらない幅では、絵の左右の余白どうしを重ねる */
+.stage-link { margin: 0 min(0px, calc((100vw - 1536px) / 16)); position: relative; display: block; color: var(--paper); text-decoration: none; text-align: center; padding-bottom: 28px; }
 .stage-link canvas { display: block; width: 192px; height: 192px; }
 .stage-name { display: block; position: absolute; left: 0; right: 0; bottom: 8px; font-size: .9rem; }
 .stage-link:hover .stage-name { color: var(--lantern); }
@@ -96,10 +96,12 @@ main { max-width: 1280px; margin: 0 auto; padding: 0 20px 60px; min-height: 70vh
 .dot { color: var(--muted); }
 .empty-tag { color: var(--muted); border: 1px dashed var(--line); padding: 0 5px; }
 .card.has-art { padding-right: 74px; }
+/* 絵の横に収まらない長い名前（かな書き）は、読みを省いて3行まで出す */
+.long-name .card-name { font-size: .92rem; -webkit-line-clamp: 3; } .long-name .card-reading { display: none; }
 .card-art { position: absolute; right: 4px; top: 14px; width: 68px; height: 80px; overflow: hidden; }
 .card-art canvas { display: block; margin: -10px 0 0 -14px; }
 .empty { padding: 40px 0; text-align: center; }
-.demo-section { margin-bottom: 26px; }
+.demo-section { margin: 34px 0 26px; }
 .demo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
 .demo-card { position: relative; display: flex; flex-direction: column; padding: 8px 14px 14px; background: var(--panel); border: 1px solid transparent; border-radius: 3px; color: var(--paper); text-decoration: none; }
 .demo-card:hover { border-color: var(--moss); }
@@ -177,6 +179,11 @@ tr.now td { color: var(--lantern); }
   .viewer { position: static; margin-bottom: 26px; }
   .screen { min-height: 300px; }
 }
+@media (max-width: 1000px) {
+  .stage-link { margin: 0 min(0px, calc((100vw - 768px) / 16)); } .stage-link canvas { width: 96px; height: 96px; }
+  .stage { background: linear-gradient(var(--night) 0 calc(100% - 46px), #4d7a35 0 calc(100% - 43px), #2c4a30 0 calc(100% - 38px), #1c3029 0); }
+  .stage-name { font-size: .78rem; }
+}
 @media (max-width: 640px) {
   main { padding: 0 14px 40px; }
   .top { padding: 8px 14px; } .top nav { order: 3; flex-basis: 100%; overflow-x: auto; }
@@ -185,9 +192,11 @@ tr.now td { color: var(--lantern); }
   .top-tools .btn, .top-tools .seg-btn { min-height: 40px; }
   h1 { font-size: 1.55rem; }
   .hero { padding-top: 22px; }
-  .stage-link { margin: 0 min(0px, calc((100vw - 480px) / 10)); } .stage-link canvas { width: 96px; height: 96px; }
-  .stage { background: linear-gradient(var(--night) 0 calc(100% - 46px), #4d7a35 0 calc(100% - 43px), #2c4a30 0 calc(100% - 38px), #1c3029 0); }
-  .stage-name { font-size: .78rem; }
+  /* 4人ずつ2段。地面は段ごとに引く */
+  .stage { background: var(--night); }
+  .stage-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stage-link { margin: 0; background: linear-gradient(transparent 0 calc(100% - 46px), #4d7a35 0 calc(100% - 43px), #2c4a30 0 calc(100% - 38px), #1c3029 0); }
+  .stage-link canvas { margin-left: calc(50% - 48px); }
   .stats { gap: 8px 26px; } .stat dd { font-size: 1.3rem; }
   .filters { position: static; margin-inline: -14px; padding-inline: 14px; }
   .filters select { max-width: none; flex: 1 1 100%; } .filters input { flex-basis: 100%; }

@@ -45,7 +45,7 @@ describe('GIF', () => {
     gif.frames.forEach((f, i) => expect(same(f.rgba, rgbaOf(id, motion, i)), `frame ${i}`).toBe(true));
     expect(gif.frames.every((f) => f.disposal === 2)).toBe(true);
     expect(gif.frames.reduce((n, f) => n + f.delay, 0)).toBe(Math.round((frames * 100) / 12));
-    expect(gif.comment).toContain('CC0-1.0');
+    expect(gif.comment).toContain(records.find((r) => r.assetId === id)!.license);
   });
 
   it('遅延は8か9の組み合わせで12fpsに揃い、1回再生も選べる', () => {

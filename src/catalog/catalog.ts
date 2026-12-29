@@ -71,6 +71,9 @@ export function search(query: Query, list: readonly CatalogCharacter[] = CHARACT
   return found;
 }
 
+/** 素材IDから、結びついた台帳の人物を引く。検証用オリジナルには該当がない。 */
+export const characterOfAsset = (assetId: string): CatalogCharacter | undefined => CHARACTERS.find((c) => c.assetId === assetId);
+
 export type CatalogStats = {
   entries: number; individuals: number; nameChecked: number; verified: number; assets: number; motionsComplete: number;
 };

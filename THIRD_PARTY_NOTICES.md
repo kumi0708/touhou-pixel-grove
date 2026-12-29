@@ -22,4 +22,4 @@ Vite、Vitest、Playwright、TypeScript、ESLint、typescript-eslint、globals�
 
 ## 東方Project
 
-人物名と作品名は、上海アリス幻樂団（ZUN）の「東方Project」を参照するための事実として記載しています。このリポジトリのライセンスは、これらの名称に関する権利を許諾するものではありません。
+人物名と作品名は、上海アリス幻樂団（ZUN）の「東方Project」を参照するための事実として記載しています。人物のドット絵は、公式ガイドラインに基づく二次創作です。このリポジトリのライセンスは、これらの名称と、人物の絵に関する権利を許諾するものではありません。詳しくは [docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md) にあります。

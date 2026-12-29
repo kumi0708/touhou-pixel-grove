@@ -37,15 +37,16 @@ function strip(name, frames, cols, cells) {
   const rgb = Uint8Array.from(hex.flatMap((h) => (h === 'transparent' ? [0, 0, 0] : [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16)))));
   const table = new Uint8Array(768);
   table.set(rgb);
-  const data = encodeGif(images, { hex, rgb: table }, { scale: 2, comment: 'touhou-pixel-grove original demo characters / CC0-1.0' });
+  const data = encodeGif(images, { hex, rgb: table }, { scale: 2, comment: 'touhou-pixel-grove / unofficial Touhou Project fan art' });
   writeFileSync(`${out}${name}`, data);
   console.log(`${name} ${frames}フレーム ${hex.length}色 ${(data.length / 1024).toFixed(0)}KB`);
 }
 
+const CAST = PACKS.filter((p) => p.assetId.startsWith('fanart-'));
 const loop = (id) => (f) => ({ id, frame: f });
-strip('lineup.gif', 48, 5, PACKS.map((p) => ({ assetId: p.assetId, motion: (f) => (f < 24 ? { id: 'idle', frame: f } : { id: 'walk', frame: f - 24 }) })));
-strip('motions.gif', 24, 5, MOTION_IDS.map((m) => ({ assetId: 'original-tomori', motion: loop(m) })));
-strip('signature.gif', 40, 5, PACKS.map((p) => {
+strip('lineup.gif', 48, 4, CAST.map((p) => ({ assetId: p.assetId, motion: (f) => (f < 24 ? { id: 'idle', frame: f } : { id: 'walk', frame: f - 24 }) })));
+strip('motions.gif', 24, 5, MOTION_IDS.map((m) => ({ assetId: 'fanart-reimu', motion: loop(m) })));
+strip('signature.gif', 40, 4, CAST.map((p) => {
   const id = Object.keys(p.clips).find((m) => m.startsWith('custom:'));
   return { assetId: p.assetId, motion: loop(id) };
 }));
@@ -65,9 +66,9 @@ if (urlAt > 0) {
   };
   const desktop = await browser.newPage({ viewport: { width: 1280, height: 800 }, locale: 'ja-JP' });
   await shoot(desktop, 'screen-catalog.png', '#/');
-  await shoot(desktop, 'screen-entry.png', '#/entry/original-haruka?m=custom:mapcheck&f=8');
-  await shoot(desktop, 'screen-ledger.png', '#/entry/th06-01');
-  await shoot(desktop, 'screen-lab.png', '#/lab/original-tomori?m=run');
+  await shoot(desktop, 'screen-entry.png', '#/entry/th06-08?m=custom:parasol&f=13');
+  await shoot(desktop, 'screen-ledger.png', '#/entry/th06-02');
+  await shoot(desktop, 'screen-lab.png', '#/lab/fanart-marisa?m=run');
   const phone = await browser.newPage({ ...devices['iPhone 14'], defaultBrowserType: undefined, deviceScaleFactor: 2 });
   await shoot(phone, 'screen-mobile.png', '#/');
   await browser.close();

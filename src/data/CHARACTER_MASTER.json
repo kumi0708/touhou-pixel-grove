@@ -38,8 +38,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-reimu"
   },
   {
    "id": "th01-02",
@@ -255,8 +255,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-marisa"
   },
   {
    "id": "th03-01",
@@ -732,8 +732,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-rumia"
   },
   {
    "id": "th06-02",
@@ -790,8 +790,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-cirno"
   },
   {
    "id": "th06-04",
@@ -906,8 +906,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-sakuya"
   },
   {
    "id": "th06-08",
@@ -935,8 +935,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-remilia"
   },
   {
    "id": "th06-09",
@@ -969,8 +969,8 @@
    "auditNotes": [
     "公式記念サイトの表記は「フラン・スカーレット」。台帳の「フランドール・スカーレット」と異なるため、名前の一致とは数えず別表記として記録。"
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-flandre"
   },
   {
    "id": "th07-01",
@@ -1172,8 +1172,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fanart-youmu"
   },
   {
    "id": "th07-08",

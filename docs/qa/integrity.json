@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:56:16.551Z",
+  "generatedAt": "2026-12-29T02:14:02.913Z",
   "base": "/touhou-pixel-grove/",
   "checks": {
     "参照先のファイルがすべてある": "pass",
@@ -13,6 +13,14 @@
     "非公式の表示を含む": "pass"
   },
   "packs": [
+    "fanart-cirno",
+    "fanart-flandre",
+    "fanart-marisa",
+    "fanart-reimu",
+    "fanart-remilia",
+    "fanart-rumia",
+    "fanart-sakuya",
+    "fanart-youmu",
     "original-haruka",
     "original-kaname",
     "original-kokemaru",
@@ -21,9 +29,9 @@
   ],
   "size": {
     "files": 130,
-    "totalBytes": 1044600,
-    "jsBytes": 245845,
-    "jsGzipBytes": 59203,
+    "totalBytes": 1085494,
+    "jsBytes": 286300,
+    "jsGzipBytes": 71193,
     "fontBytes": 707196
   },
   "errors": []

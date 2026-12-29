@@ -1,4 +1,12 @@
 {
+  "fanart-reimu": { "file": "touhou/reimu.ts", "export": "reimu" },
+  "fanart-marisa": { "file": "touhou/marisa.ts", "export": "marisa" },
+  "fanart-rumia": { "file": "touhou/rumia.ts", "export": "rumia" },
+  "fanart-cirno": { "file": "touhou/cirno.ts", "export": "cirno" },
+  "fanart-sakuya": { "file": "touhou/sakuya.ts", "export": "sakuya" },
+  "fanart-remilia": { "file": "touhou/remilia.ts", "export": "remilia" },
+  "fanart-flandre": { "file": "touhou/flandre.ts", "export": "flandre" },
+  "fanart-youmu": { "file": "touhou/youmu.ts", "export": "youmu" },
   "original-tomori": { "file": "tomori.ts", "export": "tomori" },
   "original-haruka": { "file": "haruka.ts", "export": "haruka" },
   "original-kaname": { "file": "kaname.ts", "export": "kaname" },
