@@ -1,41 +1,60 @@
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { arms, B, body, contacts, cube, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, HOLDING, layer, legs, lowered, PROPORTIONS, shaft, SKIN, small, strand, tones } from './kit.ts';
+import { chain, family, fine, FINE_PROPORTIONS, fineHead, G, gown, topOf, tress } from './fine.ts';
+import { body, contacts, DIRECTIONS, FLY_FEET, HOLDING, layer, lowered, shaft, small } from './kit.ts';
 
-/** 博麗霊夢（二次創作）: 大きなリボン、離れた袖、お祓い棒。 */
+/** 博麗霊夢（二次創作）: 大きなリボン、離れた袖、お祓い棒。ほかの人物より細かい粒で組む。 */
 
-const L = { H: 'hair', S: 'skin', R: 'red', W: 'cloth', Y: 'gold', T: 'tea', K: 'knot' };
+const L = { H: 'hair', h: 'hairL', D: 'hairD', S: 'skin', s: 'skinD', R: 'red', r: 'redD', P: 'redL', W: 'cloth', w: 'clothD', Y: 'gold', T: 'tea', O: 'wood', B: 'shoe' };
 const HEAD = [
-  '..HHHHHHH..',
-  '.HHHHHHHHH.',
-  'HHHHHHHHHHH',
-  'HHSHHHSHHHH',
-  'HHSSHSSSSHH',
-  'HHSSSSSSSHH',
-  'HHSSSSSSSHH',
-  '.HHSSSSSHH.',
+  '.....HHHHHH.....',
+  '...HHHHHHHHHD...',
+  '..HHHhhhHHHHHD..',
+  '.HHHhhHHHHHHHDD.',
+  'HHHHhHHHHHHHHHDD',
+  'HHHHHHHHHHHHHHDD',
+  'HHsHHHHsSHHHsHDD',
+  'HHSSHHsSSSHSSSDD',
+  'HHSSSSSSSSSSSSDD',
+  'HHSSSSSSSSSSSSDD',
+  '.HDsSSSSSSSSsDD.',
 ];
 const RIBBON = [
-  'WRRR.......RRRW',
-  'WRRRRRKKKRRRRRW',
-  'WRRRRRRRRRRRRRW',
-  'WRR.........RRW',
+  '.WRRRR..........RRRRW.',
+  'WPPRRRRr......rRRRRRRW',
+  'WPRRRRRRrRRRRrRRRRRRrW',
+  'WRRRRRRrrrrrrrrRRRRRrW',
+  'WRRRRRr........rRRRrrW',
+  '.WRRr............rRrW.',
+  '..WW..............WW..',
 ];
-const DRESS = ['WWYWW', 'RRYRR', 'RRYRR', 'RRRRRRR', 'RRRRRRRRR', 'WWWWWWWWW'];
+const DRESS = [
+  '...wwwYYwww...',
+  '...WWWYYWWw...',
+  '...RRRYYRRr...',
+  '...PRRRRRRr...',
+  '..PRRRRRRRrr..',
+  '.PRRrRRRRrRrr.',
+  'PRRRrRRRRRrRrr',
+  'WWWWWWWWWWWWww',
+];
+const TUBE = ['WW', 'PR', 'RR', 'Rr', 'Ww', 'HD', 'HD'];
+const BACK_HAIR = ['DHHDDHHHHDDHHD', 'DHHDDHHHHDDHHD', 'DHHDDDHHDDDHHD', 'DHD..DHHD..DHD', '.D....HD....D.'];
+const SLEEVE = ['.WWW.', 'WWWWw', 'WWWww', 'PRRRr'];
 
 export const reimu: CharacterPack = {
-  assetId: 'fanart-reimu', version: '2.0.0',
+  assetId: 'fanart-reimu', version: '2.2.0',
   name: { ja: '博麗霊夢', en: 'Reimu Hakurei' },
   concept: { ja: '神社の巫女', en: 'The shrine maiden' },
   structure: { ja: '人型・大きなリボン・離れた袖・お祓い棒', en: 'Biped, large ribbon, detached sleeves, ritual wand' },
   palette: {
     materials: {
-      skin: SKIN, hair: tones('#54393c', 0.16), red: tones('#dc2f38'), knot: small('#b8242f'), cloth: tones('#eceaf0'), gold: small('#f4c02c'),
-      wood: small('#a8704a'), shoe: small('#5c3a34'), tea: small('#9cc25c'), eye: small('#8c3a30'),
+      ...family('hair', '#5a3e40', 0.17), ...family('red', '#dc2f38', 0.18), ...family('cloth', '#f0eef4', 0.5, 0.9), ...family('skin', '#fde0c6', 0.3, 0.93),
+      gold: small('#f4c02c'), wood: small('#a8704a'), shoe: small('#5c3a34'), tea: small('#9cc25c'), eye: small('#9a3c30'),
       fx: ['#a01f36', '#d8343f', '#f2685a', '#ffffff'],
     },
-    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f6b49c', fxA: '#ffffff', fxB: '#ffd0c0', fxC: '#f2685a' },
+    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f8b4a0', fxA: '#ffffff', fxB: '#ffd0c0', fxC: '#f2685a' },
   },
   directions: DIRECTIONS,
   clips: lowered({
@@ -54,37 +73,39 @@ export const reimu: CharacterPack = {
       face: [[0, 'neutral'], [8, 'blink'], [15, 'happy'], [22, 'neutral']],
       fx: [{ kind: 'note', start: 15, life: 8, x: 74, y: 44, size: 12 }],
     },
-  }),
+  }, 7),
   customNames: { 'custom:tea': { ja: 'お茶でひと息', en: 'Tea break' } },
-  proportions: PROPORTIONS,
+  proportions: FINE_PROPORTIONS,
   contacts,
   build(ctx) {
     const { pose } = ctx, tea = pose.extra < -0.5;
-    const k = body(ctx, !tea), { hx, hy } = k, lag = k.hair[1]!;
-    const wand = shaft(k.handF, Math.max(pose.prop, pose.prop * 0.6 + 4)), reach = pose.prop > 18 ? 2 : 4, tip = wand(reach);
+    const k = body(ctx, !tea), { hx } = k, top = topOf(k), lag = k.hair[1]!;
+    const wand = shaft(k.handF, Math.max(pose.prop, pose.prop * 0.6 + 4), G), reach = pose.prop > 55 ? 2 : pose.prop > 18 ? 4 : 6, tip = wand(reach);
+    const arm = (pts: typeof k.armN, name: string, z: number, side: -1 | 1) => layer(name, z, (p) => {
+      const at = chain(pts), hand = at.at(-1)!;
+      at.forEach((q, i) => fine(p, [i < 2 ? 'S' : 'W'], L, q.x, q.y - 1));
+      // 袖は腕の向きによらず、口を下にして垂れる
+      fine(p, ['S'], L, hand.x + side * 3, hand.y + 7);
+      fine(p, SLEEVE, L, hand.x + side * 3, hand.y - 5);
+    });
     return [
-      layer('ribbon', Z.headBack, (p) => grid(p, RIBBON, L, hx + lag.x * 0.4, headTop(k) - 2 * B + lag.y * 0.4)),
-      layer('back-hair', Z.headBack + 1, (p) => {
-        for (const x of [-10, -6, 6, 10]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair', 'hair'], k.hair);
+      layer('ribbon', Z.headBack, (p) => fine(p, RIBBON, L, hx + lag.x * 0.4, top - 3 * G + lag.y * 0.4)),
+      layer('back-hair', Z.headBack + 1, (p) => tress(p, BACK_HAIR, L, hx, top + 10 * G, k.hair)),
+      layer('legs', Z.limbFar, (p) => {
+        for (const [f, s] of [[k.footF, 1], [k.footN, -1]] as const) { fine(p, ['ww', 'BB'], L, f.x + s, f.y - 3); }
       }),
-      ...legs(k, 'shoe', 'cloth'),
-      dress(k, DRESS, L),
-      ...head(k, HEAD, L),
-      layer('hair-tubes', Z.face + 1, (p) => {
-        for (const x of [-20, 20]) strand(p, { x: hx + x, y: hy + 10 }, ['cloth', 'red', 'red', 'cloth', 'hair'], k.hair);
-      }),
+      gown(k, DRESS, L),
+      ...fineHead(k, HEAD, L),
+      layer('hair-tubes', Z.face + 1, (p) => { for (const s of [-1, 1]) tress(p, TUBE, L, hx + s * 24, top + 7 * G, k.hair); }),
       ...(tea ? [] : [layer('wand', Z.limbNear - 3, (p) => {
-        for (let n = -1; n <= reach; n++) cube(p, wand(n), 'wood');
-        // 紙垂は棒の先から、左右へ互い違いに垂れる
-        for (const s of [-1, 1]) for (let i = 0; i < 3; i++) cube(p, { x: tip.x + s * (4 + (i % 2) * 2), y: tip.y + i * B }, 'cloth', i === 2);
+        for (let n = -2; n <= reach; n++) fine(p, ['O'], L, wand(n).x, wand(n).y - 1);
+        // 紙垂は棒の先から、左右へ折れながら垂れる
+        fine(p, ['WW.', '.WW', 'WW.', '.Ww'], L, tip.x + 6, tip.y - 1);
+        fine(p, ['.W', 'WW', '.W', 'Ww'], L, tip.x - 4, tip.y - 1);
       })]),
-      ...arms(k, ['skin', 'cloth', 'cloth']),
-      layer('cuffs', Z.limbNear + 1, (p) => {
-        for (const [h, s] of [[k.handN, -1], [k.handF, 1]] as const) {
-          cube(p, { x: h.x + s * B, y: h.y }, 'cloth'); cube(p, { x: h.x, y: h.y + B }, 'red', true); cube(p, { x: h.x + s * B, y: h.y + B }, 'red', true);
-        }
-      }),
-      ...(tea ? [layer('cup', Z.limbNear + 2, (p) => grid(p, ['TTT', 'WWW'], L, k.c.x, k.handN.y - 6))] : []),
+      arm(k.armF, 'arm-far', Z.limbNear - 2, 1),
+      arm(k.armN, 'arm-near', Z.limbNear, -1),
+      ...(tea ? [layer('cup', Z.limbNear + 2, (p) => fine(p, ['TTTT', 'OOOO', '.OO.'], L, k.c.x, k.handN.y - 7))] : []),
     ];
   },
 };

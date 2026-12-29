@@ -117,8 +117,8 @@ export type Legend = Readonly<Record<string, string>>;
 export const cube = (p: LayerPainter, at: Point, mat: string, shade = false): void => p.block(at.x - B / 2, at.y - B / 2, B, mat, shade);
 
 /** 文字の並びで粒を積む。(x, y) は上端の中央。`.` は空き。右端と下端の粒は回り込んだ面として暗くする。 */
-export function grid(p: LayerPainter, rows: readonly string[], legend: Legend, x: number, y: number, round = true): void {
-  const w = rows[0]!.length, x0 = Math.round(x - (w * B) / 2), y0 = Math.round(y);
+export function grid(p: LayerPainter, rows: readonly string[], legend: Legend, x: number, y: number, round = true, size = B): void {
+  const w = rows[0]!.length, x0 = Math.round(x - (w * size) / 2), y0 = Math.round(y);
   const has = (r: number, i: number) => { const ch = rows[r]?.[i]; return ch !== undefined && ch !== '.'; };
   rows.forEach((row, r) => {
     if (row.length !== w) throw new Error(`粒の並び: ${r}行目の幅が不揃いです (${row})`);
@@ -127,7 +127,7 @@ export function grid(p: LayerPainter, rows: readonly string[], legend: Legend, x
       if (ch === '.') continue;
       const mat = legend[ch];
       if (!mat) throw new Error(`粒の並び: 凡例にない文字 ${ch}`);
-      p.block(x0 + i * B, y0 + r * B, B, mat, round && (!has(r + 1, i) || !has(r, p.mirrored ? i - 1 : i + 1)));
+      p.block(x0 + i * size, y0 + r * size, size, mat, round && (!has(r + 1, i) || !has(r, p.mirrored ? i - 1 : i + 1)));
     }
   });
 }
@@ -220,8 +220,8 @@ export function arms(k: Body, mats: readonly string[]): Layer[] {
 }
 
 /** 持ち物の軸。angle は度、0が真上で正が前。at(n) は手から n 粒目の中心。 */
-export function shaft(origin: Point, angle: number): (n: number, side?: number) => Point {
-  const d = step(180 - angle), s = { x: Math.cos(angle * RAD) * B, y: Math.sin(angle * RAD) * B };
+export function shaft(origin: Point, angle: number, size = B): (n: number, side?: number) => Point {
+  const d = step(180 - angle, size), s = { x: Math.cos(angle * RAD) * size, y: Math.sin(angle * RAD) * size };
   return (n, side = 0): Point => ({ x: origin.x + d.x * n + s.x * side, y: origin.y + d.y * n + s.y * side });
 }
 

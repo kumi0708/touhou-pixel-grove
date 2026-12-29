@@ -10,7 +10,7 @@ Live site: https://kumi0708.github.io/touhou-pixel-grove/
 
 ![Reimu, Marisa, Rumia, Cirno, Sakuya, Remilia, Flandre, and Youmu, idling and walking](docs/images/lineup.gif)
 
-Eight characters have artwork so far: Reimu Hakurei, Marisa Kirisame, Rumia, Cirno, Sakuya Izayoi, Remilia Scarlet, Flandre Scarlet, and Youmu Konpaku. They are fan art built from scratch as little figures stacked from 4-pixel cubes. The chunky cube construction takes its cue from the [Pixtone](https://www.goodsmile.info/ja/product/3110/Pixtone%E6%9D%B1%E6%96%B9project+%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA1.html) pixel figures; their cube layouts and sculpts were not copied, and no original game images were copied or traced.
+Eight characters have artwork so far: Reimu Hakurei, Marisa Kirisame, Rumia, Cirno, Sakuya Izayoi, Remilia Scarlet, Flandre Scarlet, and Youmu Konpaku. They are fan art built from scratch as little figures stacked from 3- and 4-pixel cubes. The chunky cube construction takes its cue from the [Pixtone](https://www.goodsmile.info/ja/product/3110/Pixtone%E6%9D%B1%E6%96%B9project+%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA1.html) pixel figures; their cube layouts and sculpts were not copied, and no original game images were copied or traced.
 
 ## What it does
 
