@@ -35,8 +35,6 @@ export class LayerPainter {
   readonly buffer = new PixelBuffer(CELL, CELL);
   private palette!: Palette;
   private mirror = false;
-  /** solid の中で置かれた立方体 */
-  private queue: [x: number, y: number, size: number, material: string, shade: boolean][] | null = null;
   private readonly compiled = new WeakMap<PixelPart, Map<Palette, CompiledPart>>();
   /** 1フレームで描いた図形の数（デバッグ表示用） */
   shapeCount = 0;
@@ -101,43 +99,11 @@ export class LayerPainter {
   }
 
   /**
-   * draw の中で置いた立方体に、奥行きを付ける。奥は右上へ depth 画素ずれ、上面と側面が見える。
-   * 隣の立方体に隠れる面を残さないよう、奥の面をすべて描いてから、手前の面を描く。
-   */
-  solid(depth: number, draw: () => void): void {
-    const queue: typeof this.queue = this.queue = [];
-    draw();
-    this.queue = null;
-    for (const [x, y, size, material] of queue!) {
-      const mat = this.palette.material(material), x0 = Math.round(x), y0 = Math.round(y);
-      // 反転すると側面が光源の側へ回るので、影にしない
-      const side = this.mirror ? mat.l : mat.d, seam = this.mirror ? mat.m : mat.o;
-      for (let k = depth; k > 0; k--) {
-        for (let i = 0; i < size; i++) {
-          this.plot(x0 + size - 1 + k, y0 - k + i, i === size - 1 ? seam : side);
-          if (i < size - 1 || k === depth) this.plot(x0 + i + k, y0 - k, i === size - 1 ? mat.m : mat.h);
-        }
-      }
-    }
-    for (const args of queue!) this.block(...args);
-  }
-
-  /** このレイヤーに描いた範囲を一段暗くする。落ちる影や、回り込む面に使う。 */
-  shade(x: number, y: number, w: number, h: number): void {
-    const x0 = Math.round(x), y0 = Math.round(y);
-    for (let v = y0; v < y0 + h; v++) for (let u = x0; u < x0 + w; u++) {
-      const index = this.buffer.get(this.mirror ? CELL - 1 - u : u, v);
-      if (index) this.plot(u, v, this.palette.darkerOf(index));
-    }
-  }
-
-  /**
    * 角を落とした立方体を1つ置く。(x, y) は左上の画素。
    * 上と左の辺を明るく、下と右の辺を暗くして、反転しても光源を左上に保つ。
    * shade を立てると、回り込んだ面として明るい辺を付けない。
    */
   block(x: number, y: number, size: number, material: string, shade = false): void {
-    if (this.queue) { this.queue.push([x, y, size, material, shade]); return; }
     this.shapeCount++;
     const mat = this.palette.material(material), x0 = Math.round(x), y0 = Math.round(y), end = size - 1;
     const lit = shade ? mat.m : mat.l, face = mat.m, dark = mat.d;

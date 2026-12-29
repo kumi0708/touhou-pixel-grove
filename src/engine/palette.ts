@@ -19,9 +19,6 @@ export class Palette {
   /** 塗り番号 → その素材の輪郭番号 */
   readonly outlineOf: Uint8Array;
 
-  /** 塗り番号 → 同じ素材の一段暗い番号 */
-  private readonly darker = new Map<number, number>();
-
   constructor(source: PaletteSource) {
     const outline = new Map<number, number>();
     const add = (hex: string): number => {
@@ -37,7 +34,6 @@ export class Palette {
       const ids = TONES.map((_, i) => add(list[Math.min(i, list.length - 1)]!));
       const mat = { o: ids[0]!, d: ids[1]!, m: ids[2]!, l: ids[3]!, h: ids[4]! };
       this.materials.set(name, mat);
-      ids.forEach((id, i) => { if (i > 0 && ids[i - 1] !== id && !this.darker.has(id)) this.darker.set(id, ids[i - 1]!); });
       for (const id of ids) if (!outline.has(id)) outline.set(id, mat.o);
     }
     for (const [name, hex] of Object.entries(source.colors ?? {})) this.colors.set(name, add(hex));
@@ -55,11 +51,6 @@ export class Palette {
 
   get size(): number {
     return this.hex.length - 1;
-  }
-
-  /** 一段暗い色の番号。素材に属さない色と、いちばん暗い色はそのまま返す。 */
-  darkerOf(index: number): number {
-    return this.darker.get(index) ?? index;
   }
 
   material(name: string): Material {

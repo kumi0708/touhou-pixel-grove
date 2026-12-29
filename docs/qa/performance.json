@@ -1,6 +1,6 @@
 {
   "environment": {
-    "measuredAt": "2026-12-29T02:43:27.247Z",
+    "measuredAt": "2026-12-29T02:35:33.591Z",
     "cpu": "Apple M2",
     "cores": 8,
     "memoryGiB": 16,
@@ -13,7 +13,7 @@
       "visible": 13,
       "renderFps": 60,
       "spriteFps": 12,
-      "gapP95Ms": 16.7,
+      "gapP95Ms": 16.8,
       "gapMaxMs": 16.8,
       "over33ms": 0,
       "samples": 180
@@ -22,8 +22,8 @@
       "seconds": 3,
       "visible": 20,
       "renderFps": 60,
-      "spriteFps": 12.1,
-      "gapP95Ms": 16.8,
+      "spriteFps": 12,
+      "gapP95Ms": 16.7,
       "gapMaxMs": 16.8,
       "over33ms": 0,
       "samples": 180
@@ -42,28 +42,28 @@
       "seconds": 3,
       "visible": 96,
       "renderFps": 60,
-      "spriteFps": 12.1,
-      "gapP95Ms": 16.7,
+      "spriteFps": 12,
+      "gapP95Ms": 16.8,
       "gapMaxMs": 16.8,
       "over33ms": 0,
       "samples": 180
     },
     "60体を再生しながら動作を切り替え続ける": {
-      "seconds": 6.1,
+      "seconds": 6,
       "visible": 60,
       "renderFps": 60,
       "spriteFps": 12,
-      "gapP95Ms": 16.7,
+      "gapP95Ms": 16.8,
       "gapMaxMs": 16.8,
       "over33ms": 0,
-      "samples": 363
+      "samples": 361
     },
     "スマホ相当（Pixel 7の画面・CPU 4倍減速）20体": {
       "seconds": 4,
       "visible": 20,
       "renderFps": 60,
       "spriteFps": 12,
-      "gapP95Ms": 16.8,
+      "gapP95Ms": 16.7,
       "gapMaxMs": 16.8,
       "over33ms": 0,
       "samples": 239
@@ -72,7 +72,7 @@
   "cache": {
     "MiB": 64,
     "limitMiB": 64,
-    "evictions": 4388,
+    "evictions": 4383,
     "hitRate": 83
   },
   "hiddenTab": {
@@ -83,9 +83,9 @@
   },
   "search": {
     "runs": 100,
-    "medianMs": 3.3,
-    "p95Ms": 5.2,
-    "maxMs": 10.1,
+    "medianMs": 3.5,
+    "p95Ms": 5.9,
+    "maxMs": 7.1,
     "note": "入力待ち(120ms)を除く",
     "domNodesAfter": 186
   },
