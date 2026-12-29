@@ -182,6 +182,26 @@ import { ext_009 } from './drawn/ext-009.ts';
 import { ext_010 } from './drawn/ext-010.ts';
 import { ext_011 } from './drawn/ext-011.ts';
 import { ext_033 } from './drawn/ext-033.ts';
+import { th123_02 } from './drawn/th123-02.ts';
+import { kourindou_02 } from './drawn/kourindou-02.ts';
+import { sangetsusei_04 } from './drawn/sangetsusei-04.ts';
+import { ibarakasen_02 } from './drawn/ibarakasen-02.ts';
+import { ibarakasen_03 } from './drawn/ibarakasen-03.ts';
+import { suzunaan_03 } from './drawn/suzunaan-03.ts';
+import { suzunaan_04 } from './drawn/suzunaan-04.ts';
+import { ext_015 } from './drawn/ext-015.ts';
+import { ext_017 } from './drawn/ext-017.ts';
+import { ext_018 } from './drawn/ext-018.ts';
+import { ext_019 } from './drawn/ext-019.ts';
+import { ext_021 } from './drawn/ext-021.ts';
+import { ext_023 } from './drawn/ext-023.ts';
+import { ext_024 } from './drawn/ext-024.ts';
+import { ext_025 } from './drawn/ext-025.ts';
+import { ext_026 } from './drawn/ext-026.ts';
+import { ext_031 } from './drawn/ext-031.ts';
+import { ext_032 } from './drawn/ext-032.ts';
+import { ext_034 } from './drawn/ext-034.ts';
+import { ext_035 } from './drawn/ext-035.ts';
 
 export const PACKS: readonly CharacterPack[] = [
   reimu,
@@ -365,6 +385,26 @@ export const PACKS: readonly CharacterPack[] = [
   ext_010,
   ext_011,
   ext_033,
+  th123_02,
+  kourindou_02,
+  sangetsusei_04,
+  ibarakasen_02,
+  ibarakasen_03,
+  suzunaan_03,
+  suzunaan_04,
+  ext_015,
+  ext_017,
+  ext_018,
+  ext_019,
+  ext_021,
+  ext_023,
+  ext_024,
+  ext_025,
+  ext_026,
+  ext_031,
+  ext_032,
+  ext_034,
+  ext_035,
 ];
 
 /** 配信する素材の権利レコードだけを写す。審査中・取り消しの記録は配信物に出さない。 */
@@ -2531,6 +2571,246 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fandot-ext-033",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-th123-02",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-kourindou-02",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-sangetsusei-04",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ibarakasen-02",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ibarakasen-03",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-suzunaan-03",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-suzunaan-04",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-015",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-017",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-018",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-019",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-021",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-023",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-024",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-025",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-026",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-031",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-032",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-034",
+    "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
+    "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+    "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",
+    "license": "東方Project二次創作（CC0対象外）",
+    "preview": true,
+    "export": true,
+    "sourceRedistribution": false,
+    "reviewDate": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "assetId": "fandot-ext-035",
     "provenance": "東方Projectの二次創作。文章で書かれた外見の説明をもとに、24×24ドットで新しく描いた。原作や他者の画像、所有者の原画は取り込まず、なぞっていない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#drawn-dots",

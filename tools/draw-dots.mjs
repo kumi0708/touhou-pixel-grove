@@ -4,6 +4,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { BLUSH, FACE, M, SIZE } from './drawn/parts.mjs';
+import { OTHERS } from './drawn/others.mjs';
 import { PC98 } from './drawn/pc98.mjs';
 import { SHAPES } from './drawn/shapes.mjs';
 import { WINDOWS } from './drawn/windows.mjs';
@@ -37,7 +38,7 @@ function paint(layers, color, id) {
 const crop = (parts, line = 0) => parts.map((p) => ({ ...p, rows: p.rows.map((r, j) => (p.y + j < line ? '' : r)) }));
 const CLOSED = M(9, 8, 'S', 'S', 'K');
 export function frames(spec) {
-  if (spec.shape) return SHAPES[spec.shape].frames.map((l) => paint(l, SHAPES[spec.shape].color, spec.id));
+  if (spec.shape) return SHAPES[spec.shape].frames.map((l) => paint(l, { ...SHAPES[spec.shape].color, ...spec.color }, spec.id));
   const color = { ...spec.color, ...spec.extra, ...(spec.barefoot ? { F: '#ffdcbc' } : {}) }, { down, up } = spec.arm;
   const right = { ...down, rows: down.rows.map((r) => r), mirror: false, x: 24 - down.x - Math.max(...down.rows.map((r) => r.length)) };
   const width = Math.max(...down.rows.map((r) => r.length));
@@ -45,7 +46,7 @@ export function frames(spec) {
   return [0, 1, 2].map((f) => paint([spec.back, spec.under, spec.body, f === 1 ? right : down, FACE, spec.closed && CLOSED, crop(spec.hair, spec.hat), spec.over, f === 1 && up, f === 2 && (spec.noBlush ? CLOSED : BLUSH)], color, spec.id));
 }
 
-export const DRAWN = [...PC98, ...WINDOWS];
+export const DRAWN = [...PC98, ...WINDOWS, ...OTHERS];
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dir = fileURLToPath(new URL('../src/characters/drawn/', import.meta.url));

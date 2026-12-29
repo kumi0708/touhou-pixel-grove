@@ -97,8 +97,28 @@ walk: {
 
 どの形式も、最初に `RightsGate.authorize()` を通ります。`registry.ts` は権利台帳から生成し、承認済みの素材だけをimportします。未承認の素材は、画面で隠すのではなく、配信ファイルに入りません。
 
+## 箱庭
+
+`src/garden/` は、画面に依存しない4つの部分に分かれています。
+
+| ファイル | 役割 |
+|---|---|
+| [maps.ts](../src/garden/maps.ts) | 22枚の地図。地面、道、水辺、物の位置、すること、縁のある人物をデータで持つ |
+| [world.ts](../src/garden/world.ts) | 地図から、通れる所と席を求める。道は24pxのます目のA*で探す |
+| [sim.ts](../src/garden/sim.ts) | 暮らし。おなか・元気・おしゃべり・楽しさの4つの必要度から、次にすることを選ぶ |
+| [scenery.ts](../src/garden/scenery.ts) | 景色。地面と物の絵をコードで描く |
+| [voices.ts](../src/garden/voices.ts) | 話しぶり、好きな場所、せりふ |
+
+- 暮らしは12fpsの1コマずつ進み、種・顔ぶれ・コマ数だけで決まります。同じ種なら同じ1日になります。1日は2,880コマ（4分）です。
+- 1つの席を使えるのは1人です。会話は同時に4組までで、特定の2人にだけ出る会話もあります。
+- 3コマの素材には歩く動作がないので、待機の絵を上下に跳ねさせて移動します。
+- 景色は場所ごとに一度だけ作って使い回します。吹き出しと名札はDOMで重ね、同じ内容を「できごと」の一覧でも読めるようにしています。
+- 動きを減らす設定では、暮らしも止まります。
+
+場所を足すには、`MAPS` に1件加えます。席に歩いて行けるか、物が庭に収まるかは [garden.test.ts](../tests/unit/garden.test.ts) が調べます。
+
 ## キャラクターを追加する
 
-`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、骨格と動作の土台を [kit.ts](../src/characters/touhou/kit.ts)、立方体を積む部品を [fine.ts](../src/characters/touhou/fine.ts) にまとめています。作者の原画から作った素材は `src/characters/gallery/` のデータで、[dots.ts](../src/characters/dots.ts) が1ドットずつ立方体として描きます。原画のない51件は `src/characters/drawn/` にあり、[tools/drawn/](../tools/drawn/) の部品と色の指定から `node tools/draw-dots.mjs` で作ります。陰影は描くときに付けるので、左を向いても光は左上から当たります。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
+`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、骨格と動作の土台を [kit.ts](../src/characters/touhou/kit.ts)、立方体を積む部品を [fine.ts](../src/characters/touhou/fine.ts) にまとめています。作者の原画から作った素材は `src/characters/gallery/` のデータで、[dots.ts](../src/characters/dots.ts) が1ドットずつ立方体として描きます。原画のない71件は `src/characters/drawn/` にあり、[tools/drawn/](../tools/drawn/) の部品と色の指定から `node tools/draw-dots.mjs` で作ります。陰影は描くときに付けるので、左を向いても光は左上から当たります。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
 
 絵を変えたら `version` を上げます。コンタクトシートを目で確認してから、`UPDATE_VISUAL=1 npm test` で視覚テストの基準を更新します。

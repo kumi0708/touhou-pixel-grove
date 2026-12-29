@@ -84,7 +84,7 @@ test.describe('図鑑', () => {
     await button.click();
     // 押した直後はポインタが乗ったまま。選択中の色がホバーの色に負けると、文字が読めなくなる
     await expect(button).toHaveCSS('background-color', await page.getByRole('button', { name: '台帳順' }).evaluate((e) => getComputedStyle(e).backgroundColor));
-    await expect(page.locator('.result-count')).toHaveText('176件');
+    await expect(page.locator('.result-count')).toHaveText('196件');
     // 一覧は画面付近の行だけを作る。見えているカードには、すべて絵がある
     await page.locator('.vgrid').evaluate((e) => e.scrollIntoView({ block: 'center' }));
     await expect(page.locator('.card.has-art').first()).toBeVisible();
@@ -145,12 +145,12 @@ test('戻る途中に前のページのスクロールが遅れて届いても�
 
 test.describe('詳細', () => {
   test('素材のない人物は中立表示で、絵も書き出しも出さない', async ({ page }) => {
-    await page.goto('./#/entry/kourindou-02');
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('名無しの本読み妖怪');
+    await page.goto('./#/entry/ext-014');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('水鬼鬼神長');
     await expect(page.locator('.vacant')).toContainText('まだありません');
     await expect(page.locator('canvas')).toHaveCount(0);
     await expect(page.locator('.export')).toHaveCount(0);
-    await expect(page.locator('.facts')).toContainText('二次資料のみ');
+    await expect(page.locator('.facts')).toContainText('要追加照合');
     await expect(page.locator('.sources a').first()).toHaveAttribute('href', /^https:/);
   });
 
@@ -327,7 +327,7 @@ test.describe('そのほかの画面', () => {
     await expect(page.getByLabel('作品', { exact: true })).toHaveValue('th06');
     await page.goto('./#/about');
     await expect(page.locator('.prose')).toContainText('公式ロゴは使っていません');
-    await expect(page.locator('.prose tbody tr')).toHaveCount(181);
+    await expect(page.locator('.prose tbody tr')).toHaveCount(201);
   });
 
   test('英語に切り替わり、再読込しても保たれる', async ({ page }) => {
@@ -352,6 +352,71 @@ test.describe('そのほかの画面', () => {
     const panel = page.locator('.debug');
     for (const label of ['render fps', 'sprite fps', 'visible', 'draw count', 'cache', 'build']) await expect(panel).toContainText(label);
     await expect(panel.locator('dd').nth(1)).toHaveText(/^1[12]\.\d$/, { timeout: 5000 });
+  });
+});
+
+test.describe('箱庭', () => {
+  const place = (page: Page) => page.locator('#garden-place');
+
+  test('住人が動いて話し、できごとに残る', async ({ page }) => {
+    await page.goto('./#/garden?s=5');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('箱庭');
+    await expect(page.locator('.garden-people [data-id]')).toHaveCount(16);
+    const before = (await pixels(page, '.garden-canvas')).hash;
+    await expect.poll(async () => (await pixels(page, '.garden-canvas')).hash).not.toBe(before);
+    await expect(page.locator('.garden-bubble').first()).toBeVisible({ timeout: 15000 });
+    await expect(page.locator('.garden-log b').first()).toBeVisible();
+    await noSideScroll(page);
+  });
+
+  test('場所を選ぶと、縁のある人物だけが住人になり、再読込でも残る', async ({ page }) => {
+    await page.goto('./#/garden?s=5');
+    await expect(place(page).locator('option')).toHaveCount(22);
+    await place(page).selectOption('koumakan');
+    await expect(page.locator('.garden-people [data-id]')).toHaveCount(9);
+    await expect(page.locator('.garden-people')).toContainText('レミリア・スカーレット');
+    await expect(page.getByRole('group', { name: '人数' })).toBeHidden();
+    await page.reload();
+    await expect(place(page)).toHaveValue('koumakan');
+    // 住人の少ない場所には、お客さんが来る
+    await place(page).selectOption('mayohiga');
+    await expect(page.locator('.garden-people h3')).toHaveText('お客さん');
+    await expect(page.locator('.garden-people [data-id]')).toHaveCount(7);
+  });
+
+  test('詳細から、その人物の住処へ行ける', async ({ page }) => {
+    await page.goto('./#/entry/th08-08');
+    await page.getByRole('link', { name: '箱庭で会う' }).click();
+    await expect(place(page)).toHaveValue('eientei');
+    await expect(page.locator('.garden-people [aria-pressed=true]')).toHaveText('藤原妹紅');
+    await expect(page.locator('.garden-detail')).toContainText('縁のある場所: 永遠亭と迷いの竹林');
+    await page.getByLabel('人物を呼ぶ').selectOption('th01-01');
+    await expect(page.locator('.garden-detail h2')).toHaveText('博麗霊夢');
+    await page.getByRole('link', { name: '図鑑で見る' }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('博麗霊夢');
+  });
+
+  test('庭の人物を押して選べ、時間・人数・名前の表示を変えられる', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('./#/garden?s=5');
+    const noon = (await pixels(page, '.garden-canvas')).hash;
+    await page.waitForTimeout(400);
+    expect((await pixels(page, '.garden-canvas')).hash).toBe(noon);
+    await page.getByRole('button', { name: '夜', exact: true }).click();
+    await expect(page.locator('.garden-clock')).toHaveText('22:00');
+    expect((await pixels(page, '.garden-canvas')).hash).not.toBe(noon);
+    await page.getByRole('button', { name: '24', exact: true }).click();
+    await expect(page.locator('.garden-people [data-id]')).toHaveCount(24);
+    // 止まっている間に、名札の位置から本人の体を押す
+    const name = await page.locator('.garden-tag:visible').first().evaluate((tag) => {
+      const canvas = document.querySelector('.garden-canvas')!, a = tag.getBoundingClientRect(), b = canvas.getBoundingClientRect();
+      canvas.dispatchEvent(new MouseEvent('click', { clientX: a.left + a.width / 2, clientY: a.top - 6, bubbles: true }));
+      return b.width > 0 && tag.textContent;
+    });
+    expect(name).toBeTruthy();
+    await expect(page.locator('.garden-people [aria-pressed=true]')).toHaveCount(1);
+    await page.getByLabel('名前を出す').uncheck();
+    await expect(page.locator('.garden-tag:visible')).toHaveCount(1);
   });
 });
 

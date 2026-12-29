@@ -31,9 +31,9 @@ describe('構成', () => {
     expect(PACKS.filter((p) => p.assetId.startsWith('original-')).some((p) => characterOfAsset(p.assetId))).toBe(false);
   });
 
-  it('3コマの絵は原画117件と描き足した51件で、名前が台帳と一致し、書き出せるのは描き足した分だけ', () => {
+  it('3コマの絵は原画117件と描き足した71件で、名前が台帳と一致し、書き出せるのは描き足した分だけ', () => {
     expect(DOTS.filter((p) => p.assetId.startsWith('owner-'))).toHaveLength(117);
-    expect(DOTS.filter((p) => p.assetId.startsWith('fandot-'))).toHaveLength(51);
+    expect(DOTS.filter((p) => p.assetId.startsWith('fandot-'))).toHaveLength(71);
     const gate = createGate();
     for (const p of DOTS) {
       expect(characterOfAsset(p.assetId)?.nameJa).toBe(p.name.ja);

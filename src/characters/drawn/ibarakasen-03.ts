@@ -1,0 +1,61 @@
+// tools/draw-dots.mjs が生成。直接編集しない。
+import { dotPack } from '../dots.ts';
+
+export const ibarakasen_03 = dotPack({
+  "assetId": "fandot-ibarakasen-03",
+  "name": "マミゾウ配下の化け狸4人組",
+  "drawn": true,
+  "colors": [
+    "#ffdcbc",
+    "#8c6243",
+    "#b08058",
+    "#d8704a",
+    "#5c8a5c",
+    "#905d3c",
+    "#9468b4",
+    "#5a78b8",
+    "#835c40",
+    "#805b4a",
+    "#a06c44",
+    "#724b3e",
+    "#9e8f82",
+    "#694b41",
+    "#efb88c",
+    "#7b5241",
+    "#e8d8b0",
+    "#6f4e3f",
+    "#8e5d3f",
+    "#554760",
+    "#5cae5c",
+    "#704e91",
+    "#9a503f",
+    "#4b5b97",
+    "#4d6653",
+    "#ea3848",
+    "#fbfbff",
+    "#795139",
+    "#ff9c98"
+  ],
+  "looks": [
+    [
+      "5.2b4.1u5.2b9.4b3p2u3p4b8.1b1r2b2k4z2k2b1r1b9.2b10k2b10.1p12k1p9.1p3k8a3k1p8.1p3k8a3k1p8.1p2k1p8a1p2k1p8.1p2k1p1o1t4o1t1o1p2k1p9.1p1k1p1a1t4a1t1a1p1k1p10.1p1k1p1a1|4a1|1a1p1k1p9.1p2k1p8a1p2k1p9.3p8a3p13.2d4o2d5.1b8.5d2{5d1.3b7.14d3r6.3d1w8q1w3d2b5.4d10m4d6.1w2d1w10d1w2d1w7.2a1.4d2w4d1b2a11.4d2w4d1b12.5d2w5d12.5d2w5d14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3p2u3p4b8.1b1r2b2k4z2k2b1r1b9.2b10k2b10.1p12k1p9.1p3k8a3k1p8.1p3k8a3k1p8.1p2k1p8a1p2k1p8.1p2k1p1o1t4o1t1o1p2k1p8.2a1k1p1a1t4a1t1a1p1k1p8.1d2a1d1p1a1|4a1|1a1p1k1p8.4d1p8a1p2k1p7.4d1p8a3p10.5d4o2d5.1b8.5d2{5d1.3b9.12d3r9.9q1w3d2b9.10m4d10.10d1w2d1w10.4d2w4d1b2a11.4d2w4d1b12.5d2w5d12.5d2w5d14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3p2u3p4b8.1b1r2b2k4z2k2b1r1b9.2b10k2b10.1p12k1p9.1p3k8a3k1p8.1p3k8a3k1p8.1p2k1p8a1p2k1p8.1p2k1p1o1t4o1t1o1p2k1p9.1p1k1p1a1t4a1t1a1p1k1p10.1p1k1p1a1|4a1|1a1p1k1p9.1p2k2}6a2}2k1p9.3p8a3p13.2d4o2d5.1b8.5d2{5d1.3b7.14d3r6.3d1w8q1w3d2b5.4d10m4d6.1w2d1w10d1w2d1w7.2a1.4d2w4d1b2a11.4d2w4d1b12.5d2w5d12.5d2w5d14.2s4.2s8."
+    ],
+    [
+      "5.2b4.1u5.2b9.4b3n2u3n4b8.1b1r2b4i1u3i2b1r1b9.2b10i2b10.1n12i1n9.1n14i1n8.1n4i1n4i1n4i1n8.1n2i1n2i1n2i1n2i1n2i1n8.1n2i1n2t1a2o1a2t1n2i1n9.1n1i1n1a1t4a1t1a1n1i1n10.1n1i1n1a1|4a1|1a1n1i1n9.1n2i1n1o1a1o2a1o1a1o1n2i1n9.3n8a3n13.2e4o2e5.1b8.5e2{5e1.3b7.14e3r6.3e1y8q1y3e2b5.4e10m4e6.1y2e1y10e1y2e1y7.2a1.4e2y4e1b2a11.4e2y4e1b12.5e2y5e12.5e2y5e14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3n2u3n4b8.1b1r2b4i1u3i2b1r1b9.2b10i2b10.1n12i1n9.1n14i1n8.1n4i1n4i1n4i1n8.1n2i1n2i1n2i1n2i1n2i1n8.1n2i1n2t1a2o1a2t1n2i1n8.2a1i1n1a1t4a1t1a1n1i1n8.1e2a1e1n1a1|4a1|1a1n1i1n8.4e1n1o1a1o2a1o1a1o1n2i1n7.4e1n8a3n10.5e4o2e5.1b8.5e2{5e1.3b9.12e3r9.9q1y3e2b9.10m4e10.10e1y2e1y10.4e2y4e1b2a11.4e2y4e1b12.5e2y5e12.5e2y5e14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3n2u3n4b8.1b1r2b4i1u3i2b1r1b9.2b10i2b10.1n12i1n9.1n14i1n8.1n4i1n4i1n4i1n8.1n2i1n2i1n2i1n2i1n2i1n8.1n2i1n2t1a2o1a2t1n2i1n9.1n1i1n1a1t4a1t1a1n1i1n10.1n1i1n1a1|4a1|1a1n1i1n9.1n2i2}1a1o2a1o1a2}2i1n9.3n8a3n13.2e4o2e5.1b8.5e2{5e1.3b7.14e3r6.3e1y8q1y3e2b5.4e10m4e6.1y2e1y10e1y2e1y7.2a1.4e2y4e1b2a11.4e2y4e1b12.5e2y5e12.5e2y5e14.2s4.2s8."
+    ],
+    [
+      "5.2b4.1u5.2b9.4b3l2u3l4b8.1b1r2b4f1u3f2b1r1b9.2b10f2b10.1l12f1l9.1l14f1l8.1l4f1l4f1l4f1l8.1l2f1l2f1l2f1l2f1l2f1l8.1l2f1l1o1t4o1t1o1l2f1l9.1l1f1l1a1t4a1t1a1l1f1l10.1l1f1l1a1|4a1|1a1l1f1l9.1l2f1l8a1l2f1l9.2f1l8a1l2f10.1l1f1.2h4o2h1.1f1l2.1b7.1f1l4h2{4h1l1f3b7.1l1f10h1f1l3r6.1h2z1x8q1x2z1h2b5.2h2f10m2f2h6.1x2h1x10h1x2h1x7.2a1.4h2x4h1b2a11.4h2x4h1b12.5h2x5h12.5h2x5h14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3l2u3l4b8.1b1r2b4f1u3f2b1r1b9.2b10f2b10.1l12f1l9.1l14f1l8.1l4f1l4f1l4f1l8.1l2f1l2f1l2f1l2f1l2f1l8.1l2f1l1o1t4o1t1o1l2f1l8.2a1f1l1a1t4a1t1a1l1f1l8.1h2a1h1l1a1|4a1|1a1l1f1l8.4h1l8a1l2f1l7.4h1l8a1l2f10.5h4o2h1.1f1l2.1b7.1f5h2{4h1l1f3b7.1l1f10h1f1l3r7.2z9q1x2z1h2b7.2f10m2f2h10.10h1x2h1x10.4h2x4h1b2a11.4h2x4h1b12.5h2x5h12.5h2x5h14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3l2u3l4b8.1b1r2b4f1u3f2b1r1b9.2b10f2b10.1l12f1l9.1l14f1l8.1l4f1l4f1l4f1l8.1l2f1l2f1l2f1l2f1l2f1l8.1l2f1l1o1t4o1t1o1l2f1l9.1l1f1l1a1t4a1t1a1l1f1l10.1l1f1l1a1|4a1|1a1l1f1l9.1l2f2}6a2}2f1l9.2f1l8a1l2f10.1l1f1.2h4o2h1.1f1l2.1b7.1f1l4h2{4h1l1f3b7.1l1f10h1f1l3r6.1h2z1x8q1x2z1h2b5.2h2f10m2f2h6.1x2h1x10h1x2h1x7.2a1.4h2x4h1b2a11.4h2x4h1b12.5h2x5h12.5h2x5h14.2s4.2s8."
+    ],
+    [
+      "5.2b4.1u5.2b9.4b3j2u3j4b8.1b1r2b4c1u3c2b1r1b9.2b10c2b10.1j12c1j9.1j14c1j8.1j4c1j4c1j4c1j8.1j2c1j2c1j2c1j2c1j2c1j8.1j2c1j1o1a4o1a1o1j2c1j8.1j2c1j8a1j2c1j8.1j2c1j1a1t4a1t1a1j2c1j8.1j2c1j8a1j2c1j8.1j2c1j8a1j2c1j8.1j1c1j1c2g4o2g1c1j1c1j1.1b6.1j1c1j4g2{4g1j1c1j2b6.1j1c12g1c1j2r6.2j1g1v8q1v1g2j2b5.4g10m4g6.1v2g1v10g1v2g1v7.2a1c4g2v4g1b2a9.2j4g2v4g1b1j11.5g2v5g12.5g2v5g14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3j2u3j4b8.1b1r2b4c1u3c2b1r1b9.2b10c2b10.1j12c1j9.1j14c1j8.1j4c1j4c1j4c1j8.1j2c1j2c1j2c1j2c1j2c1j8.1j2c1j1o1a4o1a1o1j2c1j8.2a1c1j8a1j2c1j7.1g2a1g1j1a1t4a1t1a1j2c1j7.4g1j8a1j2c1j7.4g1j8a1j2c1j8.1j5g4o2g1c1j1c1j1.1b6.1j1c5g2{4g1j1c1j2b6.1j2c11g1c1j2r6.2j1c9q1v1g2j2b6.1j2c10m4g7.1j2c10g1v2g1v7.1j2c4g2v4g1b2a9.2j4g2v4g1b1j11.5g2v5g12.5g2v5g14.2s4.2s8.",
+      "5.2b4.1u5.2b9.4b3j2u3j4b8.1b1r2b4c1u3c2b1r1b9.2b10c2b10.1j12c1j9.1j14c1j8.1j4c1j4c1j4c1j8.1j2c1j2c1j2c1j2c1j2c1j8.1j2c1j1o1a4o1a1o1j2c1j8.1j2c1j8a1j2c1j8.1j2c1j1a1t4a1t1a1j2c1j8.1j2c2}6a2}2c1j8.1j2c1j8a1j2c1j8.1j1c1j1c2g4o2g1c1j1c1j1.1b6.1j1c1j4g2{4g1j1c1j2b6.1j1c12g1c1j2r6.2j1g1v8q1v1g2j2b5.4g10m4g6.1v2g1v10g1v2g1v7.2a1c4g2v4g1b2a9.2j4g2v4g1b1j11.5g2v5g12.5g2v5g14.2s4.2s8."
+    ]
+  ]
+});

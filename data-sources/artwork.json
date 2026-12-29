@@ -704,6 +704,86 @@
     {
       "characterId": "ext-033",
       "assetId": "fandot-ext-033"
+    },
+    {
+      "characterId": "th123-02",
+      "assetId": "fandot-th123-02"
+    },
+    {
+      "characterId": "kourindou-02",
+      "assetId": "fandot-kourindou-02"
+    },
+    {
+      "characterId": "sangetsusei-04",
+      "assetId": "fandot-sangetsusei-04"
+    },
+    {
+      "characterId": "ibarakasen-02",
+      "assetId": "fandot-ibarakasen-02"
+    },
+    {
+      "characterId": "ibarakasen-03",
+      "assetId": "fandot-ibarakasen-03"
+    },
+    {
+      "characterId": "suzunaan-03",
+      "assetId": "fandot-suzunaan-03"
+    },
+    {
+      "characterId": "suzunaan-04",
+      "assetId": "fandot-suzunaan-04"
+    },
+    {
+      "characterId": "ext-015",
+      "assetId": "fandot-ext-015"
+    },
+    {
+      "characterId": "ext-017",
+      "assetId": "fandot-ext-017"
+    },
+    {
+      "characterId": "ext-018",
+      "assetId": "fandot-ext-018"
+    },
+    {
+      "characterId": "ext-019",
+      "assetId": "fandot-ext-019"
+    },
+    {
+      "characterId": "ext-021",
+      "assetId": "fandot-ext-021"
+    },
+    {
+      "characterId": "ext-023",
+      "assetId": "fandot-ext-023"
+    },
+    {
+      "characterId": "ext-024",
+      "assetId": "fandot-ext-024"
+    },
+    {
+      "characterId": "ext-025",
+      "assetId": "fandot-ext-025"
+    },
+    {
+      "characterId": "ext-026",
+      "assetId": "fandot-ext-026"
+    },
+    {
+      "characterId": "ext-031",
+      "assetId": "fandot-ext-031"
+    },
+    {
+      "characterId": "ext-032",
+      "assetId": "fandot-ext-032"
+    },
+    {
+      "characterId": "ext-034",
+      "assetId": "fandot-ext-034"
+    },
+    {
+      "characterId": "ext-035",
+      "assetId": "fandot-ext-035"
     }
   ]
 }

@@ -123,7 +123,7 @@ export function entryView(route: Route): View {
   const name = c ? c.nameJa : pick(pack!.name);
   const part = playable ? playerPart(assetId, name, route) : null;
   const head = h('header', { class: 'entry-head' }, backLink(), h('h1', { tabindex: -1 }, name),
-    c ? h('p', { class: 'muted' }, findWork(c.workId)?.titleJa ?? '') : h('p', { class: 'muted' }, `${t('original')} · ${pick(pack!.concept)}`));
+    c ? h('p', { class: 'muted' }, findWork(c.workId)?.titleJa ?? '', playable && [' · ', h('a', { href: href('garden', c.id) }, t('gardenGo'))]) : h('p', { class: 'muted' }, `${t('original')} · ${pick(pack!.concept)}`));
   const main = part ? part.stage : h('div', { class: 'viewer' },
     h('div', { class: 'vacant' }, h('p', { class: 'vacant-title' }, t('noAssetLong')), h('p', {}, t('noAssetWhy')), h('a', { href: href('about', 'register') }, t('noAssetHow'))));
   return {

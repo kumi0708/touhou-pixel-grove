@@ -52,6 +52,14 @@ src/data/CHARACTER_MASTER.json, src/data/works.json（生成物。直接編集�
 
 文章と画像は転載していません。
 
+## 縁のある場所
+
+箱庭の住処は、絵のある196件をそれぞれ1か所に割り当てたものです。対応は [src/garden/maps.ts](../src/garden/maps.ts) の `residents` にあります。
+
+- 二次資料の文章（[生息地別リスト](https://note.com/natsuki0828/n/n97edd1763c30)、[輝針城](https://naoko-iti.com/touhou-characters/kishinjou/)・[格闘作品](https://naoko-iti.com/touhou-characters/fighting/)・[獣王園](https://naoko-iti.com/touhou-characters/juuouen/)の人物一覧、[錦上京の人物一覧](https://www.capriem-touhou.com/kinjoukyou/)）を参考にしました。
+- 住処のわからない人物は、登場した場面や関係の深い人物に近い場所へ置きました。
+- 公式資料との照合はしていません。台帳の項目ではなく、箱庭のための割り当てです。
+
 ## 見つかった食い違い
 
 | ID | 内容 |

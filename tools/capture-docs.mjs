@@ -46,7 +46,7 @@ function strip(name, frames, cols, cells) {
 const CAST = PACKS.filter((p) => p.assetId.startsWith('fanart-'));
 const loop = (id) => (f) => ({ id, frame: f });
 strip('lineup.gif', 48, 4, CAST.map((p) => ({ assetId: p.assetId, motion: (f) => (f < 24 ? { id: 'idle', frame: f } : { id: 'walk', frame: f - 24 }) })));
-// 3コマの素材は、立ちのコマを1枚の一覧にまとめる。原画をもとにした117件と、描き足した51件
+// 3コマの素材は、立ちのコマを1枚の一覧にまとめる。原画をもとにした117件と、描き足した71件
 for (const [prefix, file] of [['owner-', 'gallery.png'], ['fandot-', 'drawn.png']]) {
   const dots = PACKS.filter((p) => p.assetId.startsWith(prefix)), cols = 13, rows = Math.ceil(dots.length / cols), side = 96, w = cols * side, img = new Uint8ClampedArray(w * rows * side * 4);
   for (let i = 0; i < img.length; i += 4) img.set([58, 62, 82, 255], i);
@@ -81,8 +81,19 @@ if (urlAt > 0) {
   const desktop = await browser.newPage({ viewport: { width: 1280, height: 800 }, locale: 'ja-JP' });
   await shoot(desktop, 'screen-catalog.png', '#/');
   await shoot(desktop, 'screen-entry.png', '#/entry/th06-08?m=custom:parasol&f=13');
-  await shoot(desktop, 'screen-ledger.png', '#/entry/kourindou-02');
+  await shoot(desktop, 'screen-ledger.png', '#/entry/ext-014');
   await shoot(desktop, 'screen-lab.png', '#/lab/fanart-marisa?m=run');
+  // 箱庭は、同じ種なら同じ場面から始まる
+  const garden = await browser.newPage({ viewport: { width: 1280, height: 900 }, locale: 'ja-JP' });
+  await shoot(garden, 'screen-garden.png', '#/garden?s=5&t=noon');
+  for (const [name, hash] of [['garden-koumakan.png', 'p=koumakan&s=3&t=noon'], ['garden-hakugyokurou.png', 'p=hakugyokurou&s=3&t=evening'], ['garden-chireiden.png', 'p=chireiden&s=3&t=night'], ['garden-kishinjou.png', 'p=kishinjou&s=3&t=noon']]) {
+    await garden.goto('about:blank');
+    await garden.goto(`${url}#/garden?${hash}`);
+    await garden.evaluate(() => globalThis.document.fonts.ready);
+    await garden.waitForTimeout(900);
+    await garden.locator('.garden-field').screenshot({ path: `${out}${name}` });
+    console.log(name);
+  }
   const phone = await browser.newPage({ ...devices['iPhone 14'], defaultBrowserType: undefined, deviceScaleFactor: 2 });
   await shoot(phone, 'screen-mobile.png', '#/');
   await browser.close();

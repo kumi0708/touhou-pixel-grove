@@ -10,11 +10,12 @@ import { aboutView } from './app/views/about.ts';
 import { catalogView } from './app/views/catalog.ts';
 import { compareView } from './app/views/compare.ts';
 import { entryView, notFoundView } from './app/views/entry.ts';
+import { gardenView } from './app/views/garden.ts';
 import { labView } from './app/views/lab.ts';
 import { worksView } from './app/views/works.ts';
 
 const views: Record<string, (route: Route) => View> = {
-  '': catalogView, entry: entryView, compare: compareView, lab: labView, works: worksView, about: aboutView,
+  '': catalogView, entry: entryView, garden: gardenView, compare: compareView, lab: labView, works: worksView, about: aboutView,
 };
 
 const root = document.querySelector<HTMLElement>('#app')!;
@@ -36,7 +37,7 @@ function shell(): void {
   label();
   const off = onSettings(label);
   shellOff = () => { off(); debug.destroy(); };
-  const nav = [['', 'navCatalog'], ['compare', 'navCompare'], ['lab', 'navLab'], ['works', 'navWorks'], ['about', 'navAbout']] as const;
+  const nav = [['', 'navCatalog'], ['garden', 'navGarden'], ['compare', 'navCompare'], ['lab', 'navLab'], ['works', 'navWorks'], ['about', 'navAbout']] as const;
   navLinks = nav.map(([name, key]) => h('a', { href: `#/${name}`, 'data-name': name }, t(key)));
   main = h('main', { id: 'main', tabindex: -1 });
   root.replaceChildren(

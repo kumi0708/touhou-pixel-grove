@@ -8,7 +8,7 @@
 |---|---|
 | ソースコード（`src/`、`tools/`、`tests/`。`src/characters/` にある絵の定義を除く） | MIT（[LICENSE](../LICENSE)） |
 | 東方Projectの人物のドット絵（`src/characters/touhou/`、`docs/images/` 内の描画結果） | 東方Projectの二次創作。MITとCC0の対象外 |
-| 描き足した51件のドット絵（`src/characters/drawn/`、`docs/images/drawn.png`） | 東方Projectの二次創作。MITとCC0の対象外 |
+| 描き足した71件のドット絵（`src/characters/drawn/`、`docs/images/drawn.png`） | 東方Projectの二次創作。MITとCC0の対象外 |
 | 原画をもとにした117人のドット絵（`src/characters/gallery/`、`docs/images/gallery.png`） | プロジェクト所有者による東方Projectの二次創作。MITとCC0の対象外 |
 | 検証用オリジナル5体の絵と動き（`src/characters/` 直下の各キャラクター、`docs/images/` 内の描画結果） | CC0 1.0 |
 | 台帳などの事実データ（`CHARACTER_MASTER.json`、`data-sources/`、`src/data/`） | 編集物としての権利は主張しない（CC0 1.0） |
@@ -56,16 +56,25 @@
 
 <a id="drawn-dots"></a>
 
-## 描き足した51件
+## 描き足した71件
 
 - 素材IDは `fandot-<台帳のID>` です。所有者の原画がない人物を、同じ24×24ドット・3コマで描きました（Claude Code による生成）。
 - 形と色は [tools/drawn/](../tools/drawn/) に書いてあり、[tools/draw-dots.mjs](../tools/draw-dots.mjs) で `src/characters/drawn/` に書き出します。
-- 髪や服の色、持ち物などの特徴は、[Danbooru Wiki](https://danbooru.donmai.us/wiki_pages/fossilized_wonders) の人物説明の文章とタグで確かめました。画像は開かず、取り込みもなぞりもしていません。説明の文章も転載していません。
+- 髪や服の色、持ち物などの特徴は、[Danbooru Wiki](https://danbooru.donmai.us/wiki_pages/fossilized_wonders) の人物説明の文章とタグで確かめました。書籍の人物などは、[東方茨歌仙](https://ja.wikipedia.org/wiki/東方茨歌仙_〜_Wild_and_Horned_Hermit.)・東方鈴奈庵の日本語版Wikipediaと、ニコニコ大百科（[ホフゴブリン](https://dic.nicovideo.jp/a/ホフゴブリン)、朱鷺子）の文章も使いました。画像は開かず、取り込みもなぞりもしていません。説明の文章も転載していません。
 - 頭身と目の位置は、所有者の原画とそろえました。原画の画素は使っていません。
 - 小さなドット絵にするため、細かい模様や装飾は省いています。原作の姿を正確に再現した資料ではありません。
 - 表示と、PNG・GIFなどの書き出しを許可しています。単体で動くJSとHTMLの書き出しは止めてあります。
 - [公式の二次創作ガイドライン](https://touhou-project.news/guideline/)に従います。原作者や上海アリス幻樂団の監修・承認を受けたものではありません。
 - この節が、権利レコードの `permissionEvidence` が指す記録です。
+
+<a id="garden"></a>
+
+## 箱庭の景色とせりふ
+
+- 建物、木、水辺、小物の絵は、このリポジトリのためにコードで新しく描きました（Claude Code による生成）。画像は取り込んでいません。形は公式の設定画を写したものではなく、場所の名前から考えた簡略化です。
+- せりふと話しぶりは、すべてこのサイトのための創作です。原作のせりふは使っていません。
+- 東方Projectの二次創作として扱い、[公式の二次創作ガイドライン](https://touhou-project.news/guideline/)に従います。
+- 人物と場所の対応は [DATA_SOURCES.md](DATA_SOURCES.md#縁のある場所) にあります。
 
 <a id="original-demo-characters"></a>
 
@@ -86,7 +95,7 @@
 
 ## 絵のない人物
 
-台帳の214項目のうち、上の176件を除く38項目には絵がなく、`assetStatus` は `not_provided` です。画面には名前・作品・出典だけを出し、外見を推測した絵やシルエットは描きません。多くは、名前だけの登場、集団、公式の姿が確かめられないものです。
+台帳の214項目のうち、上の196件を除く18項目には絵がなく、`assetStatus` は `not_provided` です。画面には名前・作品・出典だけを出し、外見を推測した絵やシルエットは描きません。名前だけの登場、姿の説明が見つからないもの、公式の姿が確かめられないものです。
 
 ## 許可の種類
 

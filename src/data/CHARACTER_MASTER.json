@@ -2395,8 +2395,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-th123-02"
   },
   {
    "id": "th125-01",
@@ -4003,8 +4003,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-kourindou-02"
   },
   {
    "id": "sangetsusei-01",
@@ -4114,8 +4114,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-sangetsusei-04"
   },
   {
    "id": "bunkachou-book-01",
@@ -4281,8 +4281,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ibarakasen-02"
   },
   {
    "id": "ibarakasen-03",
@@ -4299,8 +4299,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ibarakasen-03"
   },
   {
    "id": "suzunaan-01",
@@ -4353,8 +4353,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-suzunaan-03"
   },
   {
    "id": "suzunaan-04",
@@ -4371,8 +4371,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-suzunaan-04"
   },
   {
    "id": "suzunaan-05",
@@ -4771,8 +4771,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-015"
   },
   {
    "id": "ext-016",
@@ -4807,8 +4807,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-017"
   },
   {
    "id": "ext-018",
@@ -4825,8 +4825,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-018"
   },
   {
    "id": "ext-019",
@@ -4843,8 +4843,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-019"
   },
   {
    "id": "ext-020",
@@ -4879,8 +4879,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-021"
   },
   {
    "id": "ext-022",
@@ -4915,8 +4915,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-023"
   },
   {
    "id": "ext-024",
@@ -4933,8 +4933,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-024"
   },
   {
    "id": "ext-025",
@@ -4951,8 +4951,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-025"
   },
   {
    "id": "ext-026",
@@ -4969,8 +4969,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-026"
   },
   {
    "id": "ext-027",
@@ -5059,8 +5059,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-031"
   },
   {
    "id": "ext-032",
@@ -5076,8 +5076,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-032"
   },
   {
    "id": "ext-033",
@@ -5112,8 +5112,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-034"
   },
   {
    "id": "ext-035",
@@ -5130,8 +5130,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "fandot-ext-035"
   }
  ]
 }
