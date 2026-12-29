@@ -1,0 +1,52 @@
+{
+  "$schema": "./schemas/asset-rights.schema.json",
+  "schemaVersion": 1,
+  "policy": "status が approved の素材だけを配信バンドルに含める。preview / export / sourceRedistribution は個別に判定する。",
+  "assets": [
+    {
+      "assetId": "original-tomori",
+      "provenance": "このリポジトリのために新規に設計したオリジナルキャラクター。既存作品の画像・素材は参照していない。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#original-demo-characters",
+      "license": "CC0-1.0",
+      "preview": true, "export": true, "sourceRedistribution": true,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "original-haruka",
+      "provenance": "このリポジトリのために新規に設計したオリジナルキャラクター。既存作品の画像・素材は参照していない。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#original-demo-characters",
+      "license": "CC0-1.0",
+      "preview": true, "export": true, "sourceRedistribution": true,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "original-kaname",
+      "provenance": "このリポジトリのために新規に設計したオリジナルキャラクター。既存作品の画像・素材は参照していない。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#original-demo-characters",
+      "license": "CC0-1.0",
+      "preview": true, "export": true, "sourceRedistribution": true,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "original-kokemaru",
+      "provenance": "このリポジトリのために新規に設計したオリジナルキャラクター。既存作品の画像・素材は参照していない。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#original-demo-characters",
+      "license": "CC0-1.0",
+      "preview": true, "export": true, "sourceRedistribution": true,
+      "reviewDate": "2026-12-29", "status": "approved"
+    },
+    {
+      "assetId": "original-watage",
+      "provenance": "このリポジトリのために新規に設計したオリジナルキャラクター。既存作品の画像・素材は参照していない。",
+      "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
+      "permissionEvidence": "docs/ASSET_LICENSES.md#original-demo-characters",
+      "license": "CC0-1.0",
+      "preview": true, "export": true, "sourceRedistribution": true,
+      "reviewDate": "2026-12-29", "status": "approved"
+    }
+  ]
+}

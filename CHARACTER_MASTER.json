@@ -1,0 +1,3686 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-29",
+  "status": "provisional_seed",
+  "scope": "原作・公式関連作品の人物を対象。名称・暫定作品関連情報のみ。初出および全登場作品は要照合。追加候補の出典・作品割当も要照合。",
+  "works": [
+    {
+      "id": "th01",
+      "titleJa": "東方靈異伝",
+      "media": "pc98"
+    },
+    {
+      "id": "th02",
+      "titleJa": "東方封魔録",
+      "media": "pc98"
+    },
+    {
+      "id": "th03",
+      "titleJa": "東方夢時空",
+      "media": "pc98"
+    },
+    {
+      "id": "th04",
+      "titleJa": "東方幻想郷",
+      "media": "pc98"
+    },
+    {
+      "id": "th05",
+      "titleJa": "東方怪綺談",
+      "media": "pc98"
+    },
+    {
+      "id": "th06",
+      "titleJa": "東方紅魔郷",
+      "media": "windows"
+    },
+    {
+      "id": "th07",
+      "titleJa": "東方妖々夢",
+      "media": "windows"
+    },
+    {
+      "id": "th08",
+      "titleJa": "東方永夜抄",
+      "media": "windows"
+    },
+    {
+      "id": "th075",
+      "titleJa": "東方萃夢想",
+      "media": "windows"
+    },
+    {
+      "id": "th09",
+      "titleJa": "東方花映塚",
+      "media": "windows"
+    },
+    {
+      "id": "th10",
+      "titleJa": "東方風神録",
+      "media": "windows"
+    },
+    {
+      "id": "th105",
+      "titleJa": "東方緋想天",
+      "media": "windows"
+    },
+    {
+      "id": "th11",
+      "titleJa": "東方地霊殿",
+      "media": "windows"
+    },
+    {
+      "id": "th12",
+      "titleJa": "東方星蓮船",
+      "media": "windows"
+    },
+    {
+      "id": "th123",
+      "titleJa": "東方非想天則",
+      "media": "windows"
+    },
+    {
+      "id": "th125",
+      "titleJa": "ダブルスポイラー",
+      "media": "windows"
+    },
+    {
+      "id": "th13",
+      "titleJa": "東方神霊廟",
+      "media": "windows"
+    },
+    {
+      "id": "th135",
+      "titleJa": "東方心綺楼",
+      "media": "windows"
+    },
+    {
+      "id": "th14",
+      "titleJa": "東方輝針城",
+      "media": "windows"
+    },
+    {
+      "id": "th145",
+      "titleJa": "東方深秘録",
+      "media": "windows"
+    },
+    {
+      "id": "th15",
+      "titleJa": "東方紺珠伝",
+      "media": "windows"
+    },
+    {
+      "id": "th16",
+      "titleJa": "東方天空璋",
+      "media": "windows"
+    },
+    {
+      "id": "th155",
+      "titleJa": "東方憑依華",
+      "media": "windows"
+    },
+    {
+      "id": "th17",
+      "titleJa": "東方鬼形獣",
+      "media": "windows"
+    },
+    {
+      "id": "th175",
+      "titleJa": "東方剛欲異聞",
+      "media": "windows"
+    },
+    {
+      "id": "th18",
+      "titleJa": "東方虹龍洞",
+      "media": "windows"
+    },
+    {
+      "id": "th19",
+      "titleJa": "東方獣王園",
+      "media": "windows"
+    },
+    {
+      "id": "th20",
+      "titleJa": "東方錦上京",
+      "media": "windows"
+    },
+    {
+      "id": "kourindou",
+      "titleJa": "東方香霖堂",
+      "media": "book"
+    },
+    {
+      "id": "sangetsusei",
+      "titleJa": "東方三月精",
+      "media": "book"
+    },
+    {
+      "id": "bunkachou-book",
+      "titleJa": "東方文花帖（書籍）",
+      "media": "book"
+    },
+    {
+      "id": "gumon",
+      "titleJa": "東方求聞史紀",
+      "media": "book"
+    },
+    {
+      "id": "bougetsushou",
+      "titleJa": "東方儚月抄",
+      "media": "book"
+    },
+    {
+      "id": "ibarakasen",
+      "titleJa": "東方茨歌仙",
+      "media": "book"
+    },
+    {
+      "id": "suzunaan",
+      "titleJa": "東方鈴奈庵",
+      "media": "book"
+    },
+    {
+      "id": "suichouka",
+      "titleJa": "東方酔蝶華",
+      "media": "book"
+    },
+    {
+      "id": "chireikiden",
+      "titleJa": "東方智霊奇伝",
+      "media": "book"
+    },
+    {
+      "id": "hifuu",
+      "titleJa": "秘封倶楽部（蓮台野夜行以降）",
+      "media": "cd"
+    },
+    {
+      "id": "th095",
+      "titleJa": "東方文花帖",
+      "media": "windows"
+    },
+    {
+      "id": "th128",
+      "titleJa": "妖精大戦争",
+      "media": "windows"
+    },
+    {
+      "id": "th143",
+      "titleJa": "弾幕アマノジャク",
+      "media": "windows"
+    },
+    {
+      "id": "th165",
+      "titleJa": "秘封ナイトメアダイアリー",
+      "media": "windows"
+    },
+    {
+      "id": "th185",
+      "titleJa": "バレットフィリア達の闇市場",
+      "media": "windows"
+    },
+    {
+      "id": "th06nc",
+      "titleJa": "東方紅魔郷：New Classic",
+      "media": "remake"
+    }
+  ],
+  "characters": [
+    {
+      "id": "th01-01",
+      "nameJa": "博麗霊夢",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [
+        "博麗靈夢"
+      ],
+      "additionalWorkIds": [
+        "th06"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-02",
+      "nameJa": "魅魔",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [
+        "Mima"
+      ],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-03",
+      "nameJa": "SinGyoku",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-04",
+      "nameJa": "YuugenMagan",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-05",
+      "nameJa": "Elis",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-06",
+      "nameJa": "Kikuri",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-07",
+      "nameJa": "Sariel",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th01-08",
+      "nameJa": "Konngara",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th02-01",
+      "nameJa": "玄爺",
+      "workId": "th02",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th02-02",
+      "nameJa": "里香",
+      "workId": "th02",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th02-03",
+      "nameJa": "明羅",
+      "workId": "th02",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th02-04",
+      "nameJa": "霧雨魔理沙",
+      "workId": "th02",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [
+        "th06"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-01",
+      "nameJa": "エレン",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-02",
+      "nameJa": "小兎姫",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-03",
+      "nameJa": "カナ・アナベラル",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-04",
+      "nameJa": "朝倉理香子",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-05",
+      "nameJa": "北白河ちゆり",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-06",
+      "nameJa": "岡崎夢美",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-07",
+      "nameJa": "る〜こと",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [
+        "る～こと"
+      ],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-08",
+      "nameJa": "ミミちゃん",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th03-09",
+      "nameJa": "ま○ち",
+      "workId": "th03",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th04-01",
+      "nameJa": "オレンジ",
+      "workId": "th04",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th04-02",
+      "nameJa": "くるみ",
+      "workId": "th04",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th04-03",
+      "nameJa": "エリー",
+      "workId": "th04",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th04-04",
+      "nameJa": "風見幽香",
+      "workId": "th04",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [
+        "幽香"
+      ],
+      "additionalWorkIds": [
+        "th09"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th04-05",
+      "nameJa": "夢月",
+      "workId": "th04",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th04-06",
+      "nameJa": "幻月",
+      "workId": "th04",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-01",
+      "nameJa": "サラ",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-02",
+      "nameJa": "ルイズ",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-03",
+      "nameJa": "アリス・マーガトロイド",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [
+        "アリス"
+      ],
+      "additionalWorkIds": [
+        "th07"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-04",
+      "nameJa": "ユキ",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-05",
+      "nameJa": "マイ",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-06",
+      "nameJa": "夢子",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th05-07",
+      "nameJa": "神綺",
+      "workId": "th05",
+      "media": "pc98",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-01",
+      "nameJa": "ルーミア",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-02",
+      "nameJa": "大妖精",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-03",
+      "nameJa": "チルノ",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-04",
+      "nameJa": "紅美鈴",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-05",
+      "nameJa": "小悪魔",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-06",
+      "nameJa": "パチュリー・ノーレッジ",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-07",
+      "nameJa": "十六夜咲夜",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-08",
+      "nameJa": "レミリア・スカーレット",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th06-09",
+      "nameJa": "フランドール・スカーレット",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-01",
+      "nameJa": "レティ・ホワイトロック",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-02",
+      "nameJa": "橙",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-03",
+      "nameJa": "リリーホワイト",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-04",
+      "nameJa": "ルナサ・プリズムリバー",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-05",
+      "nameJa": "メルラン・プリズムリバー",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-06",
+      "nameJa": "リリカ・プリズムリバー",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-07",
+      "nameJa": "魂魄妖夢",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-08",
+      "nameJa": "西行寺幽々子",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-09",
+      "nameJa": "八雲藍",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th07-10",
+      "nameJa": "八雲紫",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-01",
+      "nameJa": "リグル・ナイトバグ",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-02",
+      "nameJa": "ミスティア・ローレライ",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-03",
+      "nameJa": "上白沢慧音",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-04",
+      "nameJa": "因幡てゐ",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-05",
+      "nameJa": "鈴仙・優曇華院・イナバ",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-06",
+      "nameJa": "八意永琳",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-07",
+      "nameJa": "蓬莱山輝夜",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th08-08",
+      "nameJa": "藤原妹紅",
+      "workId": "th08",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th075-01",
+      "nameJa": "伊吹萃香",
+      "workId": "th075",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th09-01",
+      "nameJa": "メディスン・メランコリー",
+      "workId": "th09",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th09-02",
+      "nameJa": "小野塚小町",
+      "workId": "th09",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th09-03",
+      "nameJa": "四季映姫・ヤマザナドゥ",
+      "workId": "th09",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-01",
+      "nameJa": "秋静葉",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-02",
+      "nameJa": "秋穣子",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-03",
+      "nameJa": "鍵山雛",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-04",
+      "nameJa": "河城にとり",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-05",
+      "nameJa": "犬走椛",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-06",
+      "nameJa": "東風谷早苗",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-07",
+      "nameJa": "八坂神奈子",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th10-08",
+      "nameJa": "洩矢諏訪子",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th105-01",
+      "nameJa": "永江衣玖",
+      "workId": "th105",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th105-02",
+      "nameJa": "比那名居天子",
+      "workId": "th105",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-01",
+      "nameJa": "キスメ",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-02",
+      "nameJa": "黒谷ヤマメ",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-03",
+      "nameJa": "水橋パルスィ",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-04",
+      "nameJa": "星熊勇儀",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-05",
+      "nameJa": "古明地さとり",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-06",
+      "nameJa": "火焔猫燐",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-07",
+      "nameJa": "霊烏路空",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th11-08",
+      "nameJa": "古明地こいし",
+      "workId": "th11",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-01",
+      "nameJa": "ナズーリン",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-02",
+      "nameJa": "多々良小傘",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-03",
+      "nameJa": "雲居一輪",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-04",
+      "nameJa": "雲山",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-05",
+      "nameJa": "村紗水蜜",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-06",
+      "nameJa": "寅丸星",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-07",
+      "nameJa": "聖白蓮",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th12-08",
+      "nameJa": "封獣ぬえ",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th123-01",
+      "nameJa": "大ナマズ",
+      "workId": "th123",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th123-02",
+      "nameJa": "非想天則",
+      "workId": "th123",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th125-01",
+      "nameJa": "姫海棠はたて",
+      "workId": "th125",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-01",
+      "nameJa": "幽谷響子",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-02",
+      "nameJa": "宮古芳香",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-03",
+      "nameJa": "霍青娥",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-04",
+      "nameJa": "蘇我屠自古",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-05",
+      "nameJa": "物部布都",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-06",
+      "nameJa": "豊聡耳神子",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th13-07",
+      "nameJa": "二ッ岩マミゾウ",
+      "workId": "th13",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th135-01",
+      "nameJa": "秦こころ",
+      "workId": "th135",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-01",
+      "nameJa": "わかさぎ姫",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-02",
+      "nameJa": "赤蛮奇",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-03",
+      "nameJa": "今泉影狼",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-04",
+      "nameJa": "九十九弁々",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-05",
+      "nameJa": "九十九八橋",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-06",
+      "nameJa": "鬼人正邪",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-07",
+      "nameJa": "少名針妙丸",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th14-08",
+      "nameJa": "堀川雷鼓",
+      "workId": "th14",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th145-01",
+      "nameJa": "宇佐見菫子",
+      "workId": "th145",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-01",
+      "nameJa": "清蘭",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-02",
+      "nameJa": "鈴瑚",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-03",
+      "nameJa": "ドレミー・スイート",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-04",
+      "nameJa": "稀神サグメ",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-05",
+      "nameJa": "クラウンピース",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-06",
+      "nameJa": "純狐",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th15-07",
+      "nameJa": "ヘカーティア・ラピスラズリ",
+      "workId": "th15",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-01",
+      "nameJa": "エタニティラルバ",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-02",
+      "nameJa": "坂田ネムノ",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-03",
+      "nameJa": "高麗野あうん",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-04",
+      "nameJa": "矢田寺成美",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-05",
+      "nameJa": "丁礼田舞",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-06",
+      "nameJa": "爾子田里乃",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th16-07",
+      "nameJa": "摩多羅隠岐奈",
+      "workId": "th16",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th155-01",
+      "nameJa": "依神女苑",
+      "workId": "th155",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th155-02",
+      "nameJa": "依神紫苑",
+      "workId": "th155",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-01",
+      "nameJa": "戎瓔花",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-02",
+      "nameJa": "牛崎潤美",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-03",
+      "nameJa": "庭渡久侘歌",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-04",
+      "nameJa": "吉弔八千慧",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-05",
+      "nameJa": "杖刀偶磨弓",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-06",
+      "nameJa": "埴安神袿姫",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th17-07",
+      "nameJa": "驪駒早鬼",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th175-01",
+      "nameJa": "饕餮尤魔",
+      "workId": "th175",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-01",
+      "nameJa": "豪徳寺ミケ",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-02",
+      "nameJa": "山城たかね",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-03",
+      "nameJa": "駒草山如",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-04",
+      "nameJa": "玉造魅須丸",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-05",
+      "nameJa": "菅牧典",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-06",
+      "nameJa": "飯綱丸龍",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-07",
+      "nameJa": "天弓千亦",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th18-08",
+      "nameJa": "姫虫百々世",
+      "workId": "th18",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th19-01",
+      "nameJa": "孫美天",
+      "workId": "th19",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th19-02",
+      "nameJa": "三頭慧ノ子",
+      "workId": "th19",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th19-03",
+      "nameJa": "天火人ちやり",
+      "workId": "th19",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th19-04",
+      "nameJa": "豫母都日狭美",
+      "workId": "th19",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th19-05",
+      "nameJa": "日白残無",
+      "workId": "th19",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th20-01",
+      "nameJa": "塵塚ウバメ",
+      "workId": "th20",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th20-02",
+      "nameJa": "封獣チミ",
+      "workId": "th20",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th20-03",
+      "nameJa": "道神馴子",
+      "workId": "th20",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th20-04",
+      "nameJa": "ユイマン・浅間",
+      "workId": "th20",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th20-05",
+      "nameJa": "磐永阿梨夜",
+      "workId": "th20",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "th20-06",
+      "nameJa": "渡里ニナ",
+      "workId": "th20",
+      "media": "windows",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "kourindou-01",
+      "nameJa": "森近霖之助",
+      "workId": "kourindou",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "kourindou-02",
+      "nameJa": "名無しの本読み妖怪",
+      "workId": "kourindou",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [
+        "朱鷺子（ファン通称）"
+      ],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "sangetsusei-01",
+      "nameJa": "サニーミルク",
+      "workId": "sangetsusei",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [
+        "th128"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "sangetsusei-02",
+      "nameJa": "ルナチャイルド",
+      "workId": "sangetsusei",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [
+        "th128"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "sangetsusei-03",
+      "nameJa": "スターサファイア",
+      "workId": "sangetsusei",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [
+        "th128"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "sangetsusei-04",
+      "nameJa": "化け狸",
+      "workId": "sangetsusei",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "bunkachou-book-01",
+      "nameJa": "射命丸文",
+      "workId": "bunkachou-book",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [
+        "th09",
+        "th095"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "gumon-01",
+      "nameJa": "稗田阿求",
+      "workId": "gumon",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "bougetsushou-01",
+      "nameJa": "綿月豊姫",
+      "workId": "bougetsushou",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [
+        "th20"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "bougetsushou-02",
+      "nameJa": "綿月依姫",
+      "workId": "bougetsushou",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "bougetsushou-03",
+      "nameJa": "レイセン",
+      "workId": "bougetsushou",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ibarakasen-01",
+      "nameJa": "茨木華扇",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [
+        "茨華仙"
+      ],
+      "additionalWorkIds": [
+        "th145"
+      ],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ibarakasen-02",
+      "nameJa": "化け狐",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ibarakasen-03",
+      "nameJa": "マミゾウ配下の化け狸4人組",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suzunaan-01",
+      "nameJa": "本居小鈴",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suzunaan-02",
+      "nameJa": "易者",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suzunaan-03",
+      "nameJa": "子狐",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suzunaan-04",
+      "nameJa": "蟒蛇",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suzunaan-05",
+      "nameJa": "塩屋敷の旦那",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suzunaan-06",
+      "nameJa": "抗鬱薬おじさん",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suichouka-01",
+      "nameJa": "奥野田美宵",
+      "workId": "suichouka",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "suichouka-02",
+      "nameJa": "鯢呑亭店主",
+      "workId": "suichouka",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "chireikiden-01",
+      "nameJa": "宮出口瑞霊",
+      "workId": "chireikiden",
+      "media": "book",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "hifuu-01",
+      "nameJa": "宇佐見蓮子",
+      "workId": "hifuu",
+      "media": "cd",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "hifuu-02",
+      "nameJa": "マエリベリー・ハーン",
+      "workId": "hifuu",
+      "media": "cd",
+      "kind": "individual",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "secondary_source_seed",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-001",
+      "nameJa": "陰陽玉",
+      "workId": "th01",
+      "media": "pc98",
+      "kind": "object",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-002",
+      "nameJa": "イビルアイΣ",
+      "workId": "th02",
+      "media": "pc98",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami-pc98",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-003",
+      "nameJa": "レイラ・プリズムリバー",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-004",
+      "nameJa": "魂魄妖忌",
+      "workId": "th07",
+      "media": "windows",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-005",
+      "nameJa": "リリーブラック",
+      "workId": "th09",
+      "media": "windows",
+      "kind": "variant",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-006",
+      "nameJa": "天魔",
+      "workId": "th10",
+      "media": "windows",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-007",
+      "nameJa": "聖命蓮",
+      "workId": "th12",
+      "media": "windows",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-008",
+      "nameJa": "オオカミ霊",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-009",
+      "nameJa": "オオワシ霊",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-010",
+      "nameJa": "カワウソ霊",
+      "workId": "th17",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-011",
+      "nameJa": "夢の世界の宇佐見菫子",
+      "workId": "th165",
+      "media": "windows",
+      "kind": "variant",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-012",
+      "nameJa": "冴月麟",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "unused",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-013",
+      "nameJa": "嫦娥",
+      "workId": "bougetsushou",
+      "media": "book",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-014",
+      "nameJa": "水鬼鬼神長",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-015",
+      "nameJa": "茨木童子の腕",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "variant",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-016",
+      "nameJa": "運松翁",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-017",
+      "nameJa": "久米",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-018",
+      "nameJa": "竿打",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-019",
+      "nameJa": "沓頬",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-020",
+      "nameJa": "白仙",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-021",
+      "nameJa": "万歳楽",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-022",
+      "nameJa": "ライカ",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-023",
+      "nameJa": "人面犬",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-024",
+      "nameJa": "邪龍",
+      "workId": "ibarakasen",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-025",
+      "nameJa": "煙々羅",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-026",
+      "nameJa": "足売り婆",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-027",
+      "nameJa": "福の神",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-028",
+      "nameJa": "少女の怨霊",
+      "workId": "suzunaan",
+      "media": "book",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-029",
+      "nameJa": "霧雨の親父さん",
+      "workId": "kourindou",
+      "media": "book",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-030",
+      "nameJa": "先代の巫女",
+      "workId": "kourindou",
+      "media": "book",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-031",
+      "nameJa": "龍神",
+      "workId": "kourindou",
+      "media": "book",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html",
+        "https://hmts.jp/toho-project/character-hayami"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-032",
+      "nameJa": "Dr.レイテンシー",
+      "workId": "hifuu",
+      "media": "cd",
+      "kind": "mentioned",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-033",
+      "nameJa": "妖精メイド",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-034",
+      "nameJa": "ホフゴブリン",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    },
+    {
+      "id": "ext-035",
+      "nameJa": "チュパカブラ",
+      "workId": "th06",
+      "media": "windows",
+      "kind": "unnamed_or_group",
+      "aliases": [],
+      "additionalWorkIds": [],
+      "verification": "needs_review",
+      "sourceUrls": [
+        "https://hmts.jp/toho-project/character-hayami",
+        "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
+      ],
+      "assetStatus": "not_provided",
+      "assetId": null
+    }
+  ]
+}

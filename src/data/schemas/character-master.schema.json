@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "図鑑データ",
+  "type": "object",
+  "required": ["schemaVersion", "asOf", "sourceLedger", "characters"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 2 },
+    "asOf": { "type": "string", "format": "date" },
+    "sourceLedger": { "type": "object", "required": ["file", "sha256"], "properties": { "file": { "type": "string" }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } } },
+    "note": { "type": "string" },
+    "characters": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "nameJa", "workId", "media", "additionalWorkIds", "aliases", "kind", "verification", "nameCheck", "sourceUrls", "evidence", "assetStatus", "assetId"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(th[0-9]{2,3}|ext|[a-z]+(-book)?)-[0-9]{2,3}$" },
+          "nameJa": { "type": "string", "minLength": 1 },
+          "nameEn": { "type": "string" },
+          "readingJa": { "type": "string", "pattern": "^[ぁ-ゖー・\\s]+$" },
+          "workId": { "type": "string" },
+          "media": { "enum": ["pc98", "windows", "book", "cd", "remake"] },
+          "additionalWorkIds": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+          "aliases": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+          "kind": { "enum": ["individual", "unnamed_or_group", "variant", "mentioned", "unused", "object"] },
+          "parentId": { "type": "string" },
+          "relation": { "enum": ["alternate_form", "alternate_self", "body_part"] },
+          "verification": { "enum": ["secondary_source_seed", "needs_review", "verified"] },
+          "nameCheck": { "enum": ["none", "official_match", "official_other_spelling"] },
+          "sourceUrls": { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" } },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["url", "location", "checkedAt", "confirms"],
+              "properties": {
+                "url": { "type": "string", "format": "uri" },
+                "location": { "type": "string", "minLength": 1 },
+                "checkedAt": { "type": "string", "format": "date" },
+                "confirms": { "type": "array", "minItems": 1, "items": { "enum": ["name", "appearance", "debut"] } }
+              }
+            }
+          },
+          "auditNotes": { "type": "array", "items": { "type": "string" } },
+          "assetStatus": { "enum": ["not_provided", "review_pending", "approved", "implemented", "qa_pass"] },
+          "assetId": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

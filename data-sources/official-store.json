@@ -1,0 +1,79 @@
+{
+  "note": "開発元本人が販売するストアページで作品名を確認したもの。日付はストアでの発売日で、初頒布日ではない。",
+  "checkedAt": "2026-12-29",
+  "works": [
+    {
+      "workId": "th18",
+      "title": "東方虹龍洞 ～ Unconnected Marketeers.",
+      "developers": [
+        "上海アリス幻樂団"
+      ],
+      "storeReleaseDate": "2021年5月3日",
+      "url": "https://store.steampowered.com/app/1566410/"
+    },
+    {
+      "workId": "th19",
+      "title": "東方獣王園 〜 Unfinished Dream of All Living Ghost.",
+      "developers": [
+        "上海アリス幻樂団"
+      ],
+      "storeReleaseDate": "2023年8月13日",
+      "url": "https://store.steampowered.com/app/2400340/"
+    },
+    {
+      "workId": "th20",
+      "title": "東方錦上京 〜 Fossilized Wonders.",
+      "developers": [
+        "上海アリス幻樂団"
+      ],
+      "storeReleaseDate": "2025年8月16日",
+      "url": "https://store.steampowered.com/app/3671710/"
+    },
+    {
+      "workId": "th143",
+      "title": "弾幕アマノジャク 〜 Impossible Spell Card.",
+      "developers": [
+        "上海アリス幻樂団"
+      ],
+      "storeReleaseDate": "2019年4月1日",
+      "url": "https://store.steampowered.com/app/937570/"
+    },
+    {
+      "workId": "th165",
+      "title": "秘封ナイトメアダイアリー ～ Violet Detector.",
+      "developers": [
+        "上海アリス幻樂団"
+      ],
+      "storeReleaseDate": "2018年9月4日",
+      "url": "https://store.steampowered.com/app/924650/"
+    },
+    {
+      "workId": "th185",
+      "title": "バレットフィリア達の闇市場 〜 100th Black Market.",
+      "developers": [
+        "上海アリス幻樂団"
+      ],
+      "storeReleaseDate": "2022年8月14日",
+      "url": "https://store.steampowered.com/app/2097720/"
+    },
+    {
+      "workId": "th175",
+      "title": "東方剛欲異聞 ～ 水没した沈愁地獄",
+      "developers": [
+        "黄昏フロンティア"
+      ],
+      "storeReleaseDate": "2021年10月29日",
+      "url": "https://store.steampowered.com/app/1440500/"
+    },
+    {
+      "workId": "th06nc",
+      "title": "東方紅魔郷：New Classic ～ the Embodiment of Scarlet Devil.",
+      "developers": [
+        "上海アリス幻樂団",
+        "上海アリスReprise"
+      ],
+      "storeReleaseDate": "2026年9月9日",
+      "url": "https://store.steampowered.com/app/4659620/"
+    }
+  ]
+}

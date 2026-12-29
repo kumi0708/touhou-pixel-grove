@@ -1,0 +1,45 @@
+{
+  "name": "touhou-pixel-grove",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "2頭身・16-bit風キャラクターをコードで描くアニメーションエンジンと、東方Project非公式ファン図鑑",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "gen:data": "node tools/build-catalog.mjs",
+    "gen:registry": "node tools/build-registry.mjs",
+    "gen": "npm run gen:data && npm run gen:registry",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "validate:data": "node tools/validate-data.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build": "npm run gen:registry && vite build",
+    "preview": "vite preview",
+    "contact-sheets": "node tools/render-contact-sheets.mjs",
+    "qa:integrity": "node tools/build-integrity-report.mjs",
+    "qa:perf": "node tools/measure-performance.mjs",
+    "qa:report": "npm run contact-sheets && npm run build && npm run qa:integrity",
+    "capture-docs": "node tools/capture-docs.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.12",
+    "ajv": "^8.21.0",
+    "ajv-formats": "^3.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/dotgothic16": "^6.0.0"
+  }
+}

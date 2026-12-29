@@ -1,0 +1,980 @@
+{
+ "$schema": "./schemas/works.schema.json",
+ "schemaVersion": 1,
+ "note": "tools/build-catalog.mjs が生成。直接編集しない。",
+ "works": [
+  {
+   "id": "th01",
+   "titleJa": "東方靈異伝",
+   "media": "pc98",
+   "origin": "ledger",
+   "subtitle": "Highly Responsive to Prayers.",
+   "year": 1996,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 1996年「東方靈異伝 ～ Highly Responsive to Prayers.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th02",
+   "titleJa": "東方封魔録",
+   "media": "pc98",
+   "origin": "ledger",
+   "subtitle": "the Story of Eastern Wonderland.",
+   "year": 1997,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 1997年「東方封魔録 ～ the Story of Eastern Wonderland.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th03",
+   "titleJa": "東方夢時空",
+   "media": "pc98",
+   "origin": "ledger",
+   "subtitle": "Phantasmagoria of Dim.Dream.",
+   "year": 1997,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 1997年「東方夢時空 ～ Phantasmagoria of Dim.Dream.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th04",
+   "titleJa": "東方幻想郷",
+   "media": "pc98",
+   "origin": "ledger",
+   "subtitle": "Lotus Land Story.",
+   "year": 1998,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 1998年「東方幻想郷 ～ Lotus Land Story.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th05",
+   "titleJa": "東方怪綺談",
+   "media": "pc98",
+   "origin": "ledger",
+   "subtitle": "Mystic Square.",
+   "year": 1998,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 1998年「東方怪綺談 ～ Mystic Square.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th06",
+   "titleJa": "東方紅魔郷",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "the Embodiment of Scarlet Devil.",
+   "year": 2002,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2002年「東方紅魔郷 ～ the Embodiment of Scarlet Devil.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th07",
+   "titleJa": "東方妖々夢",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Perfect Cherry Blossom.",
+   "year": 2003,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2003年「東方妖々夢 ～ Perfect Cherry Blossom.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th08",
+   "titleJa": "東方永夜抄",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Imperishable Night.",
+   "year": 2004,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2004年「東方永夜抄 ～ Imperishable Night.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th075",
+   "titleJa": "東方萃夢想",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Immaterial and Missing Power.",
+   "year": 2004,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2004年「東方萃夢想 ～ Immaterial and Missing Power.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th09",
+   "titleJa": "東方花映塚",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Phantasmagoria of Flower View.",
+   "year": 2005,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2005年「東方花映塚 ～ Phantasmagoria of Flower View.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th10",
+   "titleJa": "東方風神録",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Mountain of Faith.",
+   "year": 2007,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2007年「東方風神録 ～ Mountain of Faith.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th105",
+   "titleJa": "東方緋想天",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Scarlet Weather Rhapsody.",
+   "year": 2008,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2008年「東方緋想天 ～ Scarlet Weather Rhapsody.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th11",
+   "titleJa": "東方地霊殿",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Subterranean Animism.",
+   "year": 2008,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2008年「東方地霊殿 ～ Subterranean Animism.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th12",
+   "titleJa": "東方星蓮船",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Undefined Fantastic Object.",
+   "year": 2009,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2009年「東方星蓮船 ～ Undefined Fantastic Object.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th123",
+   "titleJa": "東方非想天則",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "超弩級ギニョルの謎を追え",
+   "year": 2009,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2009年「東方非想天則 ～ 超弩級ギニョルの謎を追え」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th125",
+   "titleJa": "ダブルスポイラー",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "東方文花帖",
+   "year": 2010,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2010年「ダブルスポイラー ～ 東方文花帖」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th13",
+   "titleJa": "東方神霊廟",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Ten Desires.",
+   "year": 2011,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2011年「東方神霊廟 ～ Ten Desires.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th135",
+   "titleJa": "東方心綺楼",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Hopeless Masquerade.",
+   "year": 2013,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2013年「東方心綺楼 ～ Hopeless Masquerade.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th14",
+   "titleJa": "東方輝針城",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Double Dealing Character.",
+   "year": 2013,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2013年「東方輝針城 ～ Double Dealing Character.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th145",
+   "titleJa": "東方深秘録",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Urban Legend in Limbo.",
+   "year": 2015,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2015年「東方深秘録 ～ Urban Legend in Limbo.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th15",
+   "titleJa": "東方紺珠伝",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Legacy of Lunatic Kingdom.",
+   "year": 2015,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2015年「東方紺珠伝 ～ Legacy of Lunatic Kingdom.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th16",
+   "titleJa": "東方天空璋",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Hidden Star in Four Seasons.",
+   "year": 2017,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2017年「東方天空璋 ～ Hidden Star in Four Seasons.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th155",
+   "titleJa": "東方憑依華",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Antinomy of Common Flowers.",
+   "year": 2017,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2017年「東方憑依華 ～ Antinomy of Common Flowers.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th17",
+   "titleJa": "東方鬼形獣",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Wily Beast and Weakest Creature.",
+   "year": 2019,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2019年「東方鬼形獣 ～ Wily Beast and Weakest Creature.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th175",
+   "titleJa": "東方剛欲異聞",
+   "media": "windows",
+   "origin": "ledger",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/1440500/",
+     "location": "ストア掲載名「東方剛欲異聞 ～ 水没した沈愁地獄」（開発元: 黄昏フロンティア）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th18",
+   "titleJa": "東方虹龍洞",
+   "media": "windows",
+   "origin": "ledger",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/1566410/",
+     "location": "ストア掲載名「東方虹龍洞 ～ Unconnected Marketeers.」（開発元: 上海アリス幻樂団）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th19",
+   "titleJa": "東方獣王園",
+   "media": "windows",
+   "origin": "ledger",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/2400340/",
+     "location": "ストア掲載名「東方獣王園 〜 Unfinished Dream of All Living Ghost.」（開発元: 上海アリス幻樂団）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th20",
+   "titleJa": "東方錦上京",
+   "media": "windows",
+   "origin": "ledger",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/3671710/",
+     "location": "ストア掲載名「東方錦上京 〜 Fossilized Wonders.」（開発元: 上海アリス幻樂団）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "kourindou",
+   "titleJa": "東方香霖堂",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Curiosities of Lotus Asia.",
+   "year": 2004,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2004年「東方香霖堂 ～ Curiosities of Lotus Asia.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "sangetsusei",
+   "titleJa": "東方三月精",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Eastern and Little Nature Deity.",
+   "year": 2005,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2005年「東方三月精 ～ Eastern and Little Nature Deity.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「東方三月精 ～ Strange and Bright Nature Deity.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2009年「東方三月精 ～ Oriental Sacred Place.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2016年「東方三月精 ～ Visionary Fairies in Shrine.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "bunkachou-book",
+   "titleJa": "東方文花帖（書籍）",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Bohemian Archive in Japanese Red",
+   "year": 2005,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2005年「東方文花帖 ～ Bohemian Archive in Japanese Red」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "gumon",
+   "titleJa": "東方求聞史紀",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Perfect Memento in Strict Sense.",
+   "year": 2006,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「東方求聞史紀 ～ Perfect Memento in Strict Sense.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "bougetsushou",
+   "titleJa": "東方儚月抄",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Silent Sinner in Blue.",
+   "year": 2007,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2007年「東方儚月抄 ～ Silent Sinner in Blue.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2007年「東方儚月抄 ～ Cage in Lunatic Runagate.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2007年「東方儚月抄 ～ 月のイナバと地上の因幡」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ibarakasen",
+   "titleJa": "東方茨歌仙",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Wild and Horned Hermit.",
+   "year": 2010,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2010年「東方茨歌仙 ～ Wild and Horned Hermit.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "suzunaan",
+   "titleJa": "東方鈴奈庵",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "Forbidden Scrollery.",
+   "year": 2012,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2012年「東方鈴奈庵 ～ Forbidden Scrollery.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "suichouka",
+   "titleJa": "東方酔蝶華",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "ロータスイーター達の酔醒",
+   "year": 2019,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2019年「東方酔蝶華 ～ ロータスイーター達の酔醒」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "chireikiden",
+   "titleJa": "東方智霊奇伝",
+   "media": "book",
+   "origin": "ledger",
+   "subtitle": "反則探偵さとり",
+   "year": 2019,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2019年「東方智霊奇伝 ～ 反則探偵さとり」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "hifuu",
+   "titleJa": "秘封倶楽部（蓮台野夜行以降）",
+   "media": "cd",
+   "origin": "ledger",
+   "evidence": []
+  },
+  {
+   "id": "th095",
+   "titleJa": "東方文花帖",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Shoot the Bullet.",
+   "year": 2005,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2005年「東方文花帖 ～ Shoot the Bullet.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th128",
+   "titleJa": "妖精大戦争",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "東方三月精",
+   "year": 2010,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2010年「妖精大戦争 ～ 東方三月精」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th143",
+   "titleJa": "弾幕アマノジャク",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Impossible Spell Card.",
+   "year": 2014,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2014年「弾幕アマノジャク ～ Impossible Spell Card.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://store.steampowered.com/app/937570/",
+     "location": "ストア掲載名「弾幕アマノジャク 〜 Impossible Spell Card.」（開発元: 上海アリス幻樂団）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th165",
+   "titleJa": "秘封ナイトメアダイアリー",
+   "media": "windows",
+   "origin": "ledger",
+   "subtitle": "Violet Detector.",
+   "year": 2018,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2018年「秘封ナイトメアダイアリー ～ Violet Detector.」",
+     "checkedAt": "2026-12-29"
+    },
+    {
+     "url": "https://store.steampowered.com/app/924650/",
+     "location": "ストア掲載名「秘封ナイトメアダイアリー ～ Violet Detector.」（開発元: 上海アリス幻樂団）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th185",
+   "titleJa": "バレットフィリア達の闇市場",
+   "media": "windows",
+   "origin": "ledger",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/2097720/",
+     "location": "ストア掲載名「バレットフィリア達の闇市場 〜 100th Black Market.」（開発元: 上海アリス幻樂団）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "th06nc",
+   "titleJa": "東方紅魔郷：New Classic",
+   "media": "remake",
+   "origin": "ledger",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/4659620/",
+     "location": "ストア掲載名「東方紅魔郷：New Classic ～ the Embodiment of Scarlet Devil.」（開発元: 上海アリス幻樂団、上海アリスReprise）",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd01",
+   "titleJa": "蓬莱人形",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Dolls in Pseudo Paradise",
+   "year": 2002,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2002年「蓬莱人形 ～ Dolls in Pseudo Paradise」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd02",
+   "titleJa": "蓮台野夜行",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Ghostly Field Club",
+   "year": 2003,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2003年「蓮台野夜行 ～ Ghostly Field Club」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd03",
+   "titleJa": "夢違科学世紀",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Changeability of Strange Dream",
+   "year": 2004,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2004年「夢違科学世紀 ～ Changeability of Strange Dream」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd04",
+   "titleJa": "卯酉東海道",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Retrospective 53 minutes",
+   "year": 2006,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「卯酉東海道 ～ Retrospective 53 minutes」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd05",
+   "titleJa": "大空魔術",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Magical Astronomy",
+   "year": 2006,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「大空魔術 ～ Magical Astronomy」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "yougaku1",
+   "titleJa": "幺樂団の歴史1",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Akyu's Untouched Score vol.1",
+   "year": 2006,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「幺樂団の歴史1 ～ Akyu's Untouched Score vol.1」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "yougaku2",
+   "titleJa": "幺樂団の歴史2",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Akyu's Untouched Score vol.2",
+   "year": 2006,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「幺樂団の歴史2 ～ Akyu's Untouched Score vol.2」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "yougaku3",
+   "titleJa": "幺樂団の歴史3",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Akyu's Untouched Score vol.3",
+   "year": 2006,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2006年「幺樂団の歴史3 ～ Akyu's Untouched Score vol.3」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "yougaku4",
+   "titleJa": "幺樂団の歴史4",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Akyu's Untouched Score vol.4",
+   "year": 2007,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2007年「幺樂団の歴史4 ～ Akyu's Untouched Score vol.4」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "yougaku5",
+   "titleJa": "幺樂団の歴史5",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Akyu's Untouched Score vol.5",
+   "year": 2007,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2007年「幺樂団の歴史5 ～ Akyu's Untouched Score vol.5」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "grimoire-marisa",
+   "titleJa": "The Grimoire of Marisa",
+   "media": "book",
+   "origin": "official_history",
+   "year": 2009,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2009年「The Grimoire of Marisa」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd-michi",
+   "titleJa": "未知の花 魅知の旅",
+   "media": "cd",
+   "origin": "official_history",
+   "year": 2011,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2011年「未知の花 魅知の旅」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd06",
+   "titleJa": "鳥船遺跡",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Trojan Green Asteroid",
+   "year": 2012,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2012年「鳥船遺跡 ～ Trojan Green Asteroid」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd07",
+   "titleJa": "伊弉諾物質",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Neo-traditionalism of Japan.",
+   "year": 2012,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2012年「伊弉諾物質 ～ Neo-traditionalism of Japan.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "gumon-kuju",
+   "titleJa": "東方求聞口授",
+   "media": "book",
+   "origin": "official_history",
+   "subtitle": "Symposium of Post-mysticism.",
+   "year": 2012,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2012年「東方求聞口授 ～ Symposium of Post-mysticism.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "gairaiihen",
+   "titleJa": "東方外來韋編",
+   "media": "book",
+   "origin": "official_history",
+   "subtitle": "Strange Creators of Outer World.",
+   "year": 2015,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2015年「東方外來韋編 ～ Strange Creators of Outer World.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd08",
+   "titleJa": "燕石博物誌",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Dr.Latency's Freak Report",
+   "year": 2016,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2016年「燕石博物誌 ～ Dr.Latency's Freak Report」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cd09",
+   "titleJa": "旧約酒場",
+   "media": "cd",
+   "origin": "official_history",
+   "subtitle": "Dateless Bar “Old Adam”",
+   "year": 2016,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2016年「旧約酒場 ～ Dateless Bar “Old Adam”」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "bunkashinpou",
+   "titleJa": "東方文果真報",
+   "media": "book",
+   "origin": "official_history",
+   "subtitle": "Alternative Facts in Eastern Utopia.",
+   "year": 2017,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2017年「東方文果真報 ～ Alternative Facts in Eastern Utopia.」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "grimoire-usami",
+   "titleJa": "The Grimoire of Usami",
+   "media": "book",
+   "origin": "official_history",
+   "subtitle": "秘封倶楽部異界撮影記録",
+   "year": 2019,
+   "evidence": [
+    {
+     "url": "https://touhou-x.jp/history/",
+     "location": "年表 2019年「The Grimoire of Usami ～ 秘封倶楽部異界撮影記録」",
+     "checkedAt": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}

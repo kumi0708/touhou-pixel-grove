@@ -1,0 +1,552 @@
+{
+  "note": "公式記念サイトに作品別で掲載されている人物名（事実データ）。画像・紹介文は取得も収録もしていない。このページは初出を明記していないため、確認できるのは『名前』と『作品への登場』まで。",
+  "source": "https://touhou-x.jp/character/",
+  "publisher": "東方Project 25年記念サイト（©上海アリス幻樂団 ©アンノウンX）",
+  "checkedAt": "2026-12-29",
+  "sections": [
+    {
+      "titleJa": "東方紅魔郷",
+      "workId": "th06",
+      "entries": [
+        {
+          "name": "博麗霊夢",
+          "characterId": "th01-01"
+        },
+        {
+          "name": "霧雨魔理沙",
+          "characterId": "th02-04"
+        },
+        {
+          "name": "ルーミア",
+          "characterId": "th06-01"
+        },
+        {
+          "name": "チルノ",
+          "characterId": "th06-03"
+        },
+        {
+          "name": "紅美鈴",
+          "characterId": "th06-04"
+        },
+        {
+          "name": "パチュリー・ノーレッジ",
+          "characterId": "th06-06"
+        },
+        {
+          "name": "十六夜咲夜",
+          "characterId": "th06-07"
+        },
+        {
+          "name": "レミリア・スカーレット",
+          "characterId": "th06-08"
+        },
+        {
+          "name": "フラン・スカーレット",
+          "characterId": "th06-09",
+          "spelling": "differs"
+        },
+        {
+          "name": "小悪魔",
+          "characterId": "th06-05"
+        },
+        {
+          "name": "大妖精",
+          "characterId": "th06-02"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方妖々夢",
+      "workId": "th07",
+      "entries": [
+        {
+          "name": "レティ・ホワイトロック",
+          "characterId": "th07-01"
+        },
+        {
+          "name": "橙",
+          "characterId": "th07-02"
+        },
+        {
+          "name": "アリス・マーガトロイド",
+          "characterId": "th05-03"
+        },
+        {
+          "name": "ルナサ・プリズムリバー",
+          "characterId": "th07-04"
+        },
+        {
+          "name": "メルラン・プリズムリバー",
+          "characterId": "th07-05"
+        },
+        {
+          "name": "リリカ・プリズムリバー",
+          "characterId": "th07-06"
+        },
+        {
+          "name": "魂魄妖夢",
+          "characterId": "th07-07"
+        },
+        {
+          "name": "西行寺幽々子",
+          "characterId": "th07-08"
+        },
+        {
+          "name": "八雲藍",
+          "characterId": "th07-09"
+        },
+        {
+          "name": "八雲紫",
+          "characterId": "th07-10"
+        },
+        {
+          "name": "リリーホワイト",
+          "characterId": "th07-03"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方永夜抄",
+      "workId": "th08",
+      "entries": [
+        {
+          "name": "リグル・ナイトバグ",
+          "characterId": "th08-01"
+        },
+        {
+          "name": "ミスティア・ローレライ",
+          "characterId": "th08-02"
+        },
+        {
+          "name": "上白沢慧音",
+          "characterId": "th08-03"
+        },
+        {
+          "name": "因幡てゐ",
+          "characterId": "th08-04"
+        },
+        {
+          "name": "鈴仙・優曇華院・イナバ",
+          "characterId": "th08-05"
+        },
+        {
+          "name": "八意永琳",
+          "characterId": "th08-06"
+        },
+        {
+          "name": "蓬莱山輝夜",
+          "characterId": "th08-07"
+        },
+        {
+          "name": "藤原妹紅",
+          "characterId": "th08-08"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方萃夢想",
+      "workId": "th075",
+      "entries": [
+        {
+          "name": "伊吹萃香",
+          "characterId": "th075-01"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方花映塚",
+      "workId": "th09",
+      "entries": [
+        {
+          "name": "射命丸文",
+          "characterId": "bunkachou-book-01"
+        },
+        {
+          "name": "メディスン・メランコリー",
+          "characterId": "th09-01"
+        },
+        {
+          "name": "風見幽香",
+          "characterId": "th04-04"
+        },
+        {
+          "name": "小野塚小町",
+          "characterId": "th09-02"
+        },
+        {
+          "name": "四季映姫・ヤマザナドゥ",
+          "characterId": "th09-03"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方風神録",
+      "workId": "th10",
+      "entries": [
+        {
+          "name": "秋静葉",
+          "characterId": "th10-01"
+        },
+        {
+          "name": "秋穣子",
+          "characterId": "th10-02"
+        },
+        {
+          "name": "鍵山雛",
+          "characterId": "th10-03"
+        },
+        {
+          "name": "河城にとり",
+          "characterId": "th10-04"
+        },
+        {
+          "name": "東風谷早苗",
+          "characterId": "th10-06"
+        },
+        {
+          "name": "八坂神奈子",
+          "characterId": "th10-07"
+        },
+        {
+          "name": "洩矢諏訪子",
+          "characterId": "th10-08"
+        },
+        {
+          "name": "犬走椛",
+          "characterId": "th10-05"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方緋想天",
+      "workId": "th105",
+      "entries": [
+        {
+          "name": "永江衣玖",
+          "characterId": "th105-01"
+        },
+        {
+          "name": "比那名居天子",
+          "characterId": "th105-02"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方地霊殿",
+      "workId": "th11",
+      "entries": [
+        {
+          "name": "キスメ",
+          "characterId": "th11-01"
+        },
+        {
+          "name": "黒谷ヤマメ",
+          "characterId": "th11-02"
+        },
+        {
+          "name": "水橋パルスィ",
+          "characterId": "th11-03"
+        },
+        {
+          "name": "星熊勇儀",
+          "characterId": "th11-04"
+        },
+        {
+          "name": "古明地さとり",
+          "characterId": "th11-05"
+        },
+        {
+          "name": "火焔猫燐",
+          "characterId": "th11-06"
+        },
+        {
+          "name": "霊烏路空",
+          "characterId": "th11-07"
+        },
+        {
+          "name": "古明地こいし",
+          "characterId": "th11-08"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方星蓮船",
+      "workId": "th12",
+      "entries": [
+        {
+          "name": "ナズーリン",
+          "characterId": "th12-01"
+        },
+        {
+          "name": "多々良小傘",
+          "characterId": "th12-02"
+        },
+        {
+          "name": "雲居一輪",
+          "characterId": "th12-03"
+        },
+        {
+          "name": "雲山",
+          "characterId": "th12-04"
+        },
+        {
+          "name": "村紗水蜜",
+          "characterId": "th12-05"
+        },
+        {
+          "name": "寅丸星",
+          "characterId": "th12-06"
+        },
+        {
+          "name": "聖白蓮",
+          "characterId": "th12-07"
+        },
+        {
+          "name": "封獣ぬえ",
+          "characterId": "th12-08"
+        }
+      ]
+    },
+    {
+      "titleJa": "ダブルスポイラー",
+      "workId": "th125",
+      "entries": [
+        {
+          "name": "姫海棠はたて",
+          "characterId": "th125-01"
+        }
+      ]
+    },
+    {
+      "titleJa": "妖精大戦争",
+      "workId": "th128",
+      "entries": [
+        {
+          "name": "サニーミルク",
+          "characterId": "sangetsusei-01"
+        },
+        {
+          "name": "ルナチャイルド",
+          "characterId": "sangetsusei-02"
+        },
+        {
+          "name": "スターサファイア",
+          "characterId": "sangetsusei-03"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方神霊廟",
+      "workId": "th13",
+      "entries": [
+        {
+          "name": "幽谷響子",
+          "characterId": "th13-01"
+        },
+        {
+          "name": "宮古芳香",
+          "characterId": "th13-02"
+        },
+        {
+          "name": "霍青娥(青娥娘々)",
+          "characterId": "th13-03",
+          "spelling": "differs"
+        },
+        {
+          "name": "蘇我屠自古",
+          "characterId": "th13-04"
+        },
+        {
+          "name": "物部布都",
+          "characterId": "th13-05"
+        },
+        {
+          "name": "豊聡耳神子",
+          "characterId": "th13-06"
+        },
+        {
+          "name": "二ッ岩マミゾウ",
+          "characterId": "th13-07"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方心綺楼",
+      "workId": "th135",
+      "entries": [
+        {
+          "name": "秦こころ",
+          "characterId": "th135-01"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方輝針城",
+      "workId": "th14",
+      "entries": [
+        {
+          "name": "わかさぎ姫",
+          "characterId": "th14-01"
+        },
+        {
+          "name": "赤蛮奇",
+          "characterId": "th14-02"
+        },
+        {
+          "name": "今泉影狼",
+          "characterId": "th14-03"
+        },
+        {
+          "name": "九十九弁々",
+          "characterId": "th14-04"
+        },
+        {
+          "name": "九十九八橋",
+          "characterId": "th14-05"
+        },
+        {
+          "name": "鬼人正邪",
+          "characterId": "th14-06"
+        },
+        {
+          "name": "少名針妙丸",
+          "characterId": "th14-07"
+        },
+        {
+          "name": "堀川雷鼓",
+          "characterId": "th14-08"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方深秘録",
+      "workId": "th145",
+      "entries": [
+        {
+          "name": "宇佐見菫子",
+          "characterId": "th145-01"
+        },
+        {
+          "name": "茨木華扇",
+          "characterId": "ibarakasen-01"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方紺珠伝",
+      "workId": "th15",
+      "entries": [
+        {
+          "name": "清蘭",
+          "characterId": "th15-01"
+        },
+        {
+          "name": "鈴瑚",
+          "characterId": "th15-02"
+        },
+        {
+          "name": "ドレミー・スイート",
+          "characterId": "th15-03"
+        },
+        {
+          "name": "稀神サグメ",
+          "characterId": "th15-04"
+        },
+        {
+          "name": "クラウンピース",
+          "characterId": "th15-05"
+        },
+        {
+          "name": "純狐",
+          "characterId": "th15-06"
+        },
+        {
+          "name": "ヘカーティア・ラピスラズリ",
+          "characterId": "th15-07"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方天空璋",
+      "workId": "th16",
+      "entries": [
+        {
+          "name": "エタニティラルバ",
+          "characterId": "th16-01"
+        },
+        {
+          "name": "坂田ネムノ",
+          "characterId": "th16-02"
+        },
+        {
+          "name": "高麗野あうん",
+          "characterId": "th16-03"
+        },
+        {
+          "name": "矢田寺成美",
+          "characterId": "th16-04"
+        },
+        {
+          "name": "爾子田里乃",
+          "characterId": "th16-06"
+        },
+        {
+          "name": "丁礼田舞",
+          "characterId": "th16-05"
+        },
+        {
+          "name": "摩多羅隠岐奈",
+          "characterId": "th16-07"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方憑依華",
+      "workId": "th155",
+      "entries": [
+        {
+          "name": "依神女苑",
+          "characterId": "th155-01"
+        },
+        {
+          "name": "依神紫苑",
+          "characterId": "th155-02"
+        }
+      ]
+    },
+    {
+      "titleJa": "東方鬼形獣",
+      "workId": "th17",
+      "entries": [
+        {
+          "name": "戎瓔花",
+          "characterId": "th17-01"
+        },
+        {
+          "name": "牛崎潤美",
+          "characterId": "th17-02"
+        },
+        {
+          "name": "庭渡久侘歌",
+          "characterId": "th17-03"
+        },
+        {
+          "name": "吉弔八千慧",
+          "characterId": "th17-04"
+        },
+        {
+          "name": "杖刀偶磨弓",
+          "characterId": "th17-05"
+        },
+        {
+          "name": "埴安神袿姫",
+          "characterId": "th17-06"
+        },
+        {
+          "name": "驪駒早鬼",
+          "characterId": "th17-07"
+        }
+      ]
+    }
+  ]
+}

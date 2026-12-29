@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "作品データ",
+  "type": "object",
+  "required": ["schemaVersion", "works"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "note": { "type": "string" },
+    "works": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "titleJa", "media", "origin", "evidence"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "titleJa": { "type": "string", "minLength": 1 },
+          "subtitle": { "type": "string" },
+          "year": { "type": "integer", "minimum": 1996, "maximum": 2100 },
+          "media": { "enum": ["pc98", "windows", "book", "cd", "remake"] },
+          "origin": { "enum": ["ledger", "official_history"] },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["url", "location", "checkedAt"],
+              "properties": { "url": { "type": "string", "format": "uri" }, "location": { "type": "string" }, "checkedAt": { "type": "string", "format": "date" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

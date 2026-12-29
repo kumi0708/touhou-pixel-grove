@@ -1,0 +1,7 @@
+{
+  "original-tomori": { "file": "tomori.ts", "export": "tomori" },
+  "original-haruka": { "file": "haruka.ts", "export": "haruka" },
+  "original-kaname": { "file": "kaname.ts", "export": "kaname" },
+  "original-kokemaru": { "file": "kokemaru.ts", "export": "kokemaru" },
+  "original-watage": { "file": "watage.ts", "export": "watage" }
+}

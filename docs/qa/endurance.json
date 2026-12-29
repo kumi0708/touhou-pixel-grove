@@ -1,0 +1,294 @@
+{
+  "environment": {
+    "measuredAt": "2026-12-29T00:44:49.789Z",
+    "cpu": "Apple M2",
+    "cores": 8,
+    "memoryGiB": 16,
+    "os": "darwin 27.0.0",
+    "browser": "Chromium 159.0.8154.6（ヘッドレス、Playwright）"
+  },
+  "minutes": 30,
+  "visible": 60,
+  "averageSpriteFps": 11.995,
+  "samples": [
+    {
+      "minute": 0,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 2236
+    },
+    {
+      "minute": 1,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 45436
+    },
+    {
+      "minute": 2,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60.1,
+      "spriteFps": 12.1,
+      "drawCount": 88636
+    },
+    {
+      "minute": 3,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 59.9,
+      "spriteFps": 12,
+      "drawCount": 131836
+    },
+    {
+      "minute": 4,
+      "heapMiB": 1.74,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 59.9,
+      "spriteFps": 12.3,
+      "drawCount": 175036
+    },
+    {
+      "minute": 5,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 218236
+    },
+    {
+      "minute": 6,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 261436
+    },
+    {
+      "minute": 7,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 304636
+    },
+    {
+      "minute": 8,
+      "heapMiB": 1.74,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12.1,
+      "drawCount": 347864
+    },
+    {
+      "minute": 9.02,
+      "heapMiB": 1.75,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 34.9,
+      "spriteFps": 7.7,
+      "drawCount": 391229
+    },
+    {
+      "minute": 10,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 433718
+    },
+    {
+      "minute": 11,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 476924
+    },
+    {
+      "minute": 12,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 520124
+    },
+    {
+      "minute": 13,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60.1,
+      "spriteFps": 11.8,
+      "drawCount": 563324
+    },
+    {
+      "minute": 14,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 606524
+    },
+    {
+      "minute": 15,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 649724
+    },
+    {
+      "minute": 16,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 59.5,
+      "spriteFps": 12,
+      "drawCount": 692924
+    },
+    {
+      "minute": 17,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 59.9,
+      "spriteFps": 12.1,
+      "drawCount": 736118
+    },
+    {
+      "minute": 18,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 779318
+    },
+    {
+      "minute": 19,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12.1,
+      "drawCount": 822518
+    },
+    {
+      "minute": 20,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 865718
+    },
+    {
+      "minute": 21,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12.1,
+      "drawCount": 908909
+    },
+    {
+      "minute": 22,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 952118
+    },
+    {
+      "minute": 23,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12.1,
+      "drawCount": 995318
+    },
+    {
+      "minute": 24,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60.1,
+      "spriteFps": 12,
+      "drawCount": 1038518
+    },
+    {
+      "minute": 25,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 1081718
+    },
+    {
+      "minute": 26,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 1124918
+    },
+    {
+      "minute": 27,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 59.9,
+      "spriteFps": 12,
+      "drawCount": 1168109
+    },
+    {
+      "minute": 28,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 1211318
+    },
+    {
+      "minute": 29,
+      "heapMiB": 1.72,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60,
+      "spriteFps": 12,
+      "drawCount": 1254509
+    },
+    {
+      "minute": 30,
+      "heapMiB": 1.73,
+      "domNodes": 228,
+      "cacheMiB": 2.81,
+      "renderFps": 60.1,
+      "spriteFps": 12,
+      "drawCount": 1297718
+    }
+  ]
+}

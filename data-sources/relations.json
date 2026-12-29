@@ -1,0 +1,20 @@
+{
+  "note": "別形態・分身などの暫定的な親子関係。台帳上の名称から付けたもので、公式資料での確認は済んでいない。",
+  "relations": [
+    {
+      "id": "ext-005",
+      "parentId": "th07-03",
+      "relation": "alternate_form"
+    },
+    {
+      "id": "ext-011",
+      "parentId": "th145-01",
+      "relation": "alternate_self"
+    },
+    {
+      "id": "ext-015",
+      "parentId": "ibarakasen-01",
+      "relation": "body_part"
+    }
+  ]
+}

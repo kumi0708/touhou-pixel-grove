@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-29T01:16:27.857Z",
+  "base": "/touhou-pixel-grove/",
+  "checks": {
+    "参照先のファイルがすべてある": "pass",
+    "外部から読み込む資源がない": "pass",
+    "承認済み素材だけを含む": "pass",
+    "未承認素材の記録も含まない": "pass",
+    "承認済み素材をすべて含む": "pass",
+    "画像・音声の混入がない": "pass",
+    "メールアドレスや手元のパスを含まない": "pass",
+    "必要な固定ファイルがある": "pass",
+    "非公式の表示を含む": "pass"
+  },
+  "packs": [
+    "original-haruka",
+    "original-kaname",
+    "original-kokemaru",
+    "original-tomori",
+    "original-watage"
+  ],
+  "size": {
+    "files": 130,
+    "totalBytes": 1044596,
+    "jsBytes": 245841,
+    "jsGzipBytes": 59198,
+    "fontBytes": 707196
+  },
+  "errors": []
+}

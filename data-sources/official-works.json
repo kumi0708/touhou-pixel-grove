@@ -1,0 +1,400 @@
+{
+  "note": "公式記念サイトの年表に掲載された原作の作品名と年（2020年まで）。ledger にない作品も『新規人物0件の作品』として図鑑に含める。",
+  "source": "https://touhou-x.jp/history/",
+  "publisher": "東方Project 25年記念サイト（©上海アリス幻樂団 ©アンノウンX）",
+  "checkedAt": "2026-12-29",
+  "works": [
+    {
+      "year": 1996,
+      "titleJa": "東方靈異伝",
+      "subtitle": "Highly Responsive to Prayers.",
+      "workId": "th01"
+    },
+    {
+      "year": 1997,
+      "titleJa": "東方封魔録",
+      "subtitle": "the Story of Eastern Wonderland.",
+      "workId": "th02"
+    },
+    {
+      "year": 1997,
+      "titleJa": "東方夢時空",
+      "subtitle": "Phantasmagoria of Dim.Dream.",
+      "workId": "th03"
+    },
+    {
+      "year": 1998,
+      "titleJa": "東方幻想郷",
+      "subtitle": "Lotus Land Story.",
+      "workId": "th04"
+    },
+    {
+      "year": 1998,
+      "titleJa": "東方怪綺談",
+      "subtitle": "Mystic Square.",
+      "workId": "th05"
+    },
+    {
+      "year": 2002,
+      "titleJa": "東方紅魔郷",
+      "subtitle": "the Embodiment of Scarlet Devil.",
+      "workId": "th06"
+    },
+    {
+      "year": 2002,
+      "titleJa": "蓬莱人形",
+      "subtitle": "Dolls in Pseudo Paradise",
+      "workId": "cd01",
+      "media": "cd"
+    },
+    {
+      "year": 2003,
+      "titleJa": "東方妖々夢",
+      "subtitle": "Perfect Cherry Blossom.",
+      "workId": "th07"
+    },
+    {
+      "year": 2003,
+      "titleJa": "蓮台野夜行",
+      "subtitle": "Ghostly Field Club",
+      "workId": "cd02",
+      "media": "cd"
+    },
+    {
+      "year": 2004,
+      "titleJa": "東方永夜抄",
+      "subtitle": "Imperishable Night.",
+      "workId": "th08"
+    },
+    {
+      "year": 2004,
+      "titleJa": "東方萃夢想",
+      "subtitle": "Immaterial and Missing Power.",
+      "workId": "th075"
+    },
+    {
+      "year": 2004,
+      "titleJa": "東方香霖堂",
+      "subtitle": "Curiosities of Lotus Asia.",
+      "workId": "kourindou"
+    },
+    {
+      "year": 2004,
+      "titleJa": "夢違科学世紀",
+      "subtitle": "Changeability of Strange Dream",
+      "workId": "cd03",
+      "media": "cd"
+    },
+    {
+      "year": 2005,
+      "titleJa": "東方花映塚",
+      "subtitle": "Phantasmagoria of Flower View.",
+      "workId": "th09"
+    },
+    {
+      "year": 2005,
+      "titleJa": "東方文花帖",
+      "subtitle": "Shoot the Bullet.",
+      "workId": "th095"
+    },
+    {
+      "year": 2005,
+      "titleJa": "東方三月精",
+      "subtitle": "Eastern and Little Nature Deity.",
+      "workId": "sangetsusei"
+    },
+    {
+      "year": 2005,
+      "titleJa": "東方文花帖",
+      "subtitle": "Bohemian Archive in Japanese Red",
+      "workId": "bunkachou-book"
+    },
+    {
+      "year": 2006,
+      "titleJa": "卯酉東海道",
+      "subtitle": "Retrospective 53 minutes",
+      "workId": "cd04",
+      "media": "cd"
+    },
+    {
+      "year": 2006,
+      "titleJa": "大空魔術",
+      "subtitle": "Magical Astronomy",
+      "workId": "cd05",
+      "media": "cd"
+    },
+    {
+      "year": 2006,
+      "titleJa": "幺樂団の歴史1",
+      "subtitle": "Akyu's Untouched Score vol.1",
+      "workId": "yougaku1",
+      "media": "cd"
+    },
+    {
+      "year": 2006,
+      "titleJa": "幺樂団の歴史2",
+      "subtitle": "Akyu's Untouched Score vol.2",
+      "workId": "yougaku2",
+      "media": "cd"
+    },
+    {
+      "year": 2006,
+      "titleJa": "幺樂団の歴史3",
+      "subtitle": "Akyu's Untouched Score vol.3",
+      "workId": "yougaku3",
+      "media": "cd"
+    },
+    {
+      "year": 2006,
+      "titleJa": "東方三月精",
+      "subtitle": "Strange and Bright Nature Deity.",
+      "workId": "sangetsusei"
+    },
+    {
+      "year": 2006,
+      "titleJa": "東方求聞史紀",
+      "subtitle": "Perfect Memento in Strict Sense.",
+      "workId": "gumon"
+    },
+    {
+      "year": 2007,
+      "titleJa": "東方風神録",
+      "subtitle": "Mountain of Faith.",
+      "workId": "th10"
+    },
+    {
+      "year": 2007,
+      "titleJa": "幺樂団の歴史4",
+      "subtitle": "Akyu's Untouched Score vol.4",
+      "workId": "yougaku4",
+      "media": "cd"
+    },
+    {
+      "year": 2007,
+      "titleJa": "幺樂団の歴史5",
+      "subtitle": "Akyu's Untouched Score vol.5",
+      "workId": "yougaku5",
+      "media": "cd"
+    },
+    {
+      "year": 2007,
+      "titleJa": "東方儚月抄",
+      "subtitle": "Silent Sinner in Blue.",
+      "workId": "bougetsushou"
+    },
+    {
+      "year": 2007,
+      "titleJa": "東方儚月抄",
+      "subtitle": "Cage in Lunatic Runagate.",
+      "workId": "bougetsushou"
+    },
+    {
+      "year": 2007,
+      "titleJa": "東方儚月抄",
+      "subtitle": "月のイナバと地上の因幡",
+      "workId": "bougetsushou"
+    },
+    {
+      "year": 2008,
+      "titleJa": "東方緋想天",
+      "subtitle": "Scarlet Weather Rhapsody.",
+      "workId": "th105"
+    },
+    {
+      "year": 2008,
+      "titleJa": "東方地霊殿",
+      "subtitle": "Subterranean Animism.",
+      "workId": "th11"
+    },
+    {
+      "year": 2009,
+      "titleJa": "東方星蓮船",
+      "subtitle": "Undefined Fantastic Object.",
+      "workId": "th12"
+    },
+    {
+      "year": 2009,
+      "titleJa": "東方非想天則",
+      "subtitle": "超弩級ギニョルの謎を追え",
+      "workId": "th123"
+    },
+    {
+      "year": 2009,
+      "titleJa": "東方三月精",
+      "subtitle": "Oriental Sacred Place.",
+      "workId": "sangetsusei"
+    },
+    {
+      "year": 2009,
+      "titleJa": "The Grimoire of Marisa",
+      "subtitle": null,
+      "workId": "grimoire-marisa",
+      "media": "book"
+    },
+    {
+      "year": 2010,
+      "titleJa": "ダブルスポイラー",
+      "subtitle": "東方文花帖",
+      "workId": "th125"
+    },
+    {
+      "year": 2010,
+      "titleJa": "妖精大戦争",
+      "subtitle": "東方三月精",
+      "workId": "th128"
+    },
+    {
+      "year": 2010,
+      "titleJa": "東方茨歌仙",
+      "subtitle": "Wild and Horned Hermit.",
+      "workId": "ibarakasen"
+    },
+    {
+      "year": 2011,
+      "titleJa": "東方神霊廟",
+      "subtitle": "Ten Desires.",
+      "workId": "th13"
+    },
+    {
+      "year": 2011,
+      "titleJa": "未知の花 魅知の旅",
+      "subtitle": null,
+      "workId": "cd-michi",
+      "media": "cd"
+    },
+    {
+      "year": 2012,
+      "titleJa": "鳥船遺跡",
+      "subtitle": "Trojan Green Asteroid",
+      "workId": "cd06",
+      "media": "cd"
+    },
+    {
+      "year": 2012,
+      "titleJa": "伊弉諾物質",
+      "subtitle": "Neo-traditionalism of Japan.",
+      "workId": "cd07",
+      "media": "cd"
+    },
+    {
+      "year": 2012,
+      "titleJa": "東方求聞口授",
+      "subtitle": "Symposium of Post-mysticism.",
+      "workId": "gumon-kuju",
+      "media": "book"
+    },
+    {
+      "year": 2012,
+      "titleJa": "東方鈴奈庵",
+      "subtitle": "Forbidden Scrollery.",
+      "workId": "suzunaan"
+    },
+    {
+      "year": 2013,
+      "titleJa": "東方心綺楼",
+      "subtitle": "Hopeless Masquerade.",
+      "workId": "th135"
+    },
+    {
+      "year": 2013,
+      "titleJa": "東方輝針城",
+      "subtitle": "Double Dealing Character.",
+      "workId": "th14"
+    },
+    {
+      "year": 2014,
+      "titleJa": "弾幕アマノジャク",
+      "subtitle": "Impossible Spell Card.",
+      "workId": "th143"
+    },
+    {
+      "year": 2015,
+      "titleJa": "東方深秘録",
+      "subtitle": "Urban Legend in Limbo.",
+      "workId": "th145"
+    },
+    {
+      "year": 2015,
+      "titleJa": "東方紺珠伝",
+      "subtitle": "Legacy of Lunatic Kingdom.",
+      "workId": "th15"
+    },
+    {
+      "year": 2015,
+      "titleJa": "東方外來韋編",
+      "subtitle": "Strange Creators of Outer World.",
+      "workId": "gairaiihen",
+      "media": "book"
+    },
+    {
+      "year": 2016,
+      "titleJa": "燕石博物誌",
+      "subtitle": "Dr.Latency's Freak Report",
+      "workId": "cd08",
+      "media": "cd"
+    },
+    {
+      "year": 2016,
+      "titleJa": "旧約酒場",
+      "subtitle": "Dateless Bar “Old Adam”",
+      "workId": "cd09",
+      "media": "cd"
+    },
+    {
+      "year": 2016,
+      "titleJa": "東方三月精",
+      "subtitle": "Visionary Fairies in Shrine.",
+      "workId": "sangetsusei"
+    },
+    {
+      "year": 2017,
+      "titleJa": "東方憑依華",
+      "subtitle": "Antinomy of Common Flowers.",
+      "workId": "th155"
+    },
+    {
+      "year": 2017,
+      "titleJa": "東方天空璋",
+      "subtitle": "Hidden Star in Four Seasons.",
+      "workId": "th16"
+    },
+    {
+      "year": 2017,
+      "titleJa": "東方文果真報",
+      "subtitle": "Alternative Facts in Eastern Utopia.",
+      "workId": "bunkashinpou",
+      "media": "book"
+    },
+    {
+      "year": 2018,
+      "titleJa": "秘封ナイトメアダイアリー",
+      "subtitle": "Violet Detector.",
+      "workId": "th165"
+    },
+    {
+      "year": 2019,
+      "titleJa": "東方鬼形獣",
+      "subtitle": "Wily Beast and Weakest Creature.",
+      "workId": "th17"
+    },
+    {
+      "year": 2019,
+      "titleJa": "The Grimoire of Usami",
+      "subtitle": "秘封倶楽部異界撮影記録",
+      "workId": "grimoire-usami",
+      "media": "book"
+    },
+    {
+      "year": 2019,
+      "titleJa": "東方智霊奇伝",
+      "subtitle": "反則探偵さとり",
+      "workId": "chireikiden"
+    },
+    {
+      "year": 2019,
+      "titleJa": "東方酔蝶華",
+      "subtitle": "ロータスイーター達の酔醒",
+      "workId": "suichouka"
+    }
+  ]
+}
