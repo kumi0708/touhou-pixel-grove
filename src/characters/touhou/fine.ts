@@ -67,7 +67,7 @@ export function fineHead(k: Body, rows: readonly string[], legend: Legend): Laye
   if (rows.length !== HEAD_ROWS) throw new Error(`頭は${HEAD_ROWS}行です`);
   const shown = k.turn ? rows.map((r, i) => (i >= HAIR_ROWS ? turned(r) : r)) : rows;
   return [
-    layer('neck', Z.torso - 1, (p) => fine(p, ['ssss', 'ssss'], legend, (k.hx + k.c.x) / 2, (topOf(k) + HEAD_ROWS * G + k.c.y) / 2 - G)),
+    layer('neck', Z.torso - 1, (p) => fine(p, ['sss', 'sss'], legend, (k.hx + k.c.x) / 2, (topOf(k) + HEAD_ROWS * G + k.c.y) / 2 - G)),
     layer('head', Z.head, (p) => fine(p, shown, legend, k.hx, topOf(k))),
     layer('face', Z.face, (p) => fineFace(p, k)),
   ];
@@ -98,7 +98,7 @@ function fineFace(p: LayerPainter, k: Body): void {
       stamp(face === 'focus' ? EYE.slice(1) : EYE, x, face === 'focus' ? y + 1 : y, p.mirrored);
       if (face === 'focus') stamp(MARKS.brow!, x - 1, y - 1, side > 0);
     }
-    for (let v = 0; v < 2; v++) for (let u = 0; u < 4; u++) p.px(cx + side * 15 - 2 + u, y + 9 + v, 'blush');
+    for (let v = 0; v < 2; v++) for (let u = 0; u < 4; u++) p.px(cx + side * 13 - 2 + u, y + 9 + v, 'blush');
   }
   const mouth = (rows: number, w: number, top = 9) => { for (let v = 0; v < rows; v++) for (let u = 0; u < w; u++) p.px(cx - w / 2 + u, y + top + v, 'mouth'); };
   if (face === 'happy') { mouth(1, 6); mouth(2, 4, 10); }
