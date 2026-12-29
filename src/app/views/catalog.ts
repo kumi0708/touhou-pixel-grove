@@ -34,9 +34,9 @@ export function catalogView(route: Route): View {
     sort: p.get('sort') === 'reading' ? 'reading' : 'ledger',
   };
 
-  const cast = engine.assetIds.filter((id) => characterOfAsset(id));
+  const cast = engine.assetIds.filter((id) => characterOfAsset(id) && motionsComplete(id));
   const originals = engine.assetIds.filter((id) => !characterOfAsset(id));
-  // 上段: 台帳の人物のうち、ドット絵がある全員。右半分は内側を向く。名前は幅が狭いので呼び名だけにする
+  // 上段: 台帳の人物のうち、共通動作がそろった全員。右半分は内側を向く。名前は幅が狭いので呼び名だけにする
   const shown = cast.length > 0 ? cast : originals;
   const stage = h('div', { class: 'stage' }, h('div', { class: 'stage-row' }, shown.map((id, i) => {
     const pack = engine.pack(id);

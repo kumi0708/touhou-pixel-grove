@@ -32,7 +32,8 @@ check('外部から読み込む資源がない', external);
 const { assets } = JSON.parse(readFileSync(`${root}src/data/asset-rights.json`, 'utf8'));
 const allowed = new Set(assets.filter((a) => a.status === 'approved' && a.preview).map((a) => a.assetId));
 const js = files.filter((f) => f.endsWith('.js')).map(read).join('\n');
-const packs = [...js.matchAll(/assetId:\s*[`"']([a-z0-9-]+)[`"']\s*,\s*version:/g)].map((m) => m[1]);
+// コードで描いた素材は version、原画のデータは name が続く。権利レコードと台帳はどちらでもない
+const packs = [...js.matchAll(/assetId:\s*[`"']([a-z0-9-]+)[`"']\s*,\s*(?:version|name):/g)].map((m) => m[1]);
 check('承認済み素材だけを含む', packs.filter((id) => !allowed.has(id)).map((id) => `未承認: ${id}`));
 check('未承認素材の記録も含まない', assets.filter((a) => !allowed.has(a.assetId) && js.includes(a.assetId)).map((a) => a.assetId));
 check('承認済み素材をすべて含む', [...allowed].filter((id) => !packs.includes(id)).map((id) => `不足: ${id}`));

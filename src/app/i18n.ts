@@ -7,7 +7,7 @@ const dict = {
   unofficial: ['東方Projectの二次創作による非公式ファン図鑑です。上海アリス幻樂団とは関係ありません。', 'An unofficial fan-made index derived from the Touhou Project. Not affiliated with Team Shanghai Alice.'],
   navCatalog: ['図鑑', 'Index'], navCompare: ['見くらべ', 'Compare'], navLab: ['モーション検証', 'Motion Lab'], navWorks: ['作品', 'Works'], navAbout: ['権利と出典', 'Rights'],
   debug: ['計測', 'Stats'], skip: ['本文へ移動', 'Skip to content'],
-  heroLead: ['コードだけで動く2頭身ドット絵の標本と、214項目の人物台帳。', 'Two-heads-tall pixel art drawn entirely in code, beside a 214-entry character ledger.'],
+  heroLead: ['2頭身の立体ドット絵125人と、214項目の人物台帳。', 'Cube-built pixel art of 125 characters, beside a 214-entry character ledger.'],
   heroNote: ['動いている{n}人は、二次創作として新しく描いたドット絵です。原作の画像は使っていません。', 'The {n} shown here are fan art drawn from scratch for this site. No original images are used.'],
   statEntries: ['台帳の項目', 'Ledger entries'], statNames: ['公式名称を照合', 'Names checked'], statDebut: ['初出まで検証', 'Debut verified'], statAssets: ['素材登録', 'With artwork'], statMotions: ['全モーション完成', 'Motion-complete'],
   statIndividuals: ['うち人物', 'individuals'],

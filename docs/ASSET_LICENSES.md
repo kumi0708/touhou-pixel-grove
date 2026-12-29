@@ -8,6 +8,7 @@
 |---|---|
 | ソースコード（`src/`、`tools/`、`tests/`。`src/characters/` にある絵の定義を除く） | MIT（[LICENSE](../LICENSE)） |
 | 東方Projectの人物のドット絵（`src/characters/touhou/`、`docs/images/` 内の描画結果） | 東方Projectの二次創作。MITとCC0の対象外 |
+| 原画をもとにした117人のドット絵（`src/characters/gallery/`、`docs/images/gallery.png`） | プロジェクト所有者による東方Projectの二次創作。MITとCC0の対象外 |
 | 検証用オリジナル5体の絵と動き（`src/characters/` 直下の各キャラクター、`docs/images/` 内の描画結果） | CC0 1.0 |
 | 台帳などの事実データ（`CHARACTER_MASTER.json`、`data-sources/`、`src/data/`） | 編集物としての権利は主張しない（CC0 1.0） |
 | 人物名・作品名 | それぞれの権利者に帰属。上のライセンスの対象外 |
@@ -38,6 +39,20 @@
 - 単体で動くJSとHTMLの書き出しは止めてあります（`sourceRedistribution: false`）。
 - この節が、権利レコードの `permissionEvidence` が指す記録です。
 
+<a id="owner-art"></a>
+
+## 原画をもとにした117人
+
+- 素材IDは `owner-<台帳のID>` です。対応表は [data-sources/gallery.json](../data-sources/gallery.json) にあります。
+- 原画は、プロジェクト所有者が自分で描いた24×24ドットの東方Projectの二次創作です。所有者の申告を根拠に登録しています。
+- 加工は [tools/import-dots.mjs](../tools/import-dots.mjs) で行います。外側の黒い縁取りを外し、1ドットを3px角の立方体にします。ドットの並びとポーズは変えません。
+- コードで描いた8人にも原画がありますが、10動作がそろっている今の絵を残しました。
+- 赤蛮奇の別の姿は、原画が2コマです。抜けている1コマは立ちのコマで補いました。
+- 表示だけを許可しています。書き出しと再配布は止めてあります（`export: false`、`sourceRedistribution: false`）。
+- 加工前の原画は、このリポジトリに入れていません。
+- [公式の二次創作ガイドライン](https://touhou-project.news/guideline/)に従います。原作者や上海アリス幻樂団の監修・承認を受けたものではありません。
+- この節が、権利レコードの `permissionEvidence` が指す記録です。
+
 <a id="original-demo-characters"></a>
 
 ## 検証用オリジナル5体
@@ -57,7 +72,7 @@
 
 ## 絵のない人物
 
-台帳の214項目のうち、上の8人を除く206項目には絵がなく、`assetStatus` は `not_provided` です。画面には名前・作品・出典だけを出し、外見を推測した絵やシルエットは描きません。
+台帳の214項目のうち、上の125人を除く89項目には絵がなく、`assetStatus` は `not_provided` です。画面には名前・作品・出典だけを出し、外見を推測した絵やシルエットは描きません。
 
 ## 許可の種類
 

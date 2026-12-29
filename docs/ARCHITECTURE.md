@@ -99,6 +99,6 @@ walk: {
 
 ## キャラクターを追加する
 
-`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、骨格と動作の土台を [kit.ts](../src/characters/touhou/kit.ts)、立方体を積む部品を [fine.ts](../src/characters/touhou/fine.ts) にまとめています。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
+`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、骨格と動作の土台を [kit.ts](../src/characters/touhou/kit.ts)、立方体を積む部品を [fine.ts](../src/characters/touhou/fine.ts) にまとめています。作者の原画から作った素材は `src/characters/gallery/` のデータで、[dots.ts](../src/characters/dots.ts) が1ドットずつ立方体として描きます。陰影は描くときに付けるので、左を向いても光は左上から当たります。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
 
 絵を変えたら `version` を上げます。コンタクトシートを目で確認してから、`UPDATE_VISUAL=1 npm test` で視覚テストの基準を更新します。

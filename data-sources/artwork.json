@@ -32,6 +32,474 @@
     {
       "characterId": "th07-07",
       "assetId": "fanart-youmu"
+    },
+    {
+      "characterId": "th04-04",
+      "assetId": "owner-th04-04"
+    },
+    {
+      "characterId": "th05-03",
+      "assetId": "owner-th05-03"
+    },
+    {
+      "characterId": "th06-02",
+      "assetId": "owner-th06-02"
+    },
+    {
+      "characterId": "th06-04",
+      "assetId": "owner-th06-04"
+    },
+    {
+      "characterId": "th06-05",
+      "assetId": "owner-th06-05"
+    },
+    {
+      "characterId": "th06-06",
+      "assetId": "owner-th06-06"
+    },
+    {
+      "characterId": "th07-01",
+      "assetId": "owner-th07-01"
+    },
+    {
+      "characterId": "th07-02",
+      "assetId": "owner-th07-02"
+    },
+    {
+      "characterId": "th07-03",
+      "assetId": "owner-th07-03"
+    },
+    {
+      "characterId": "th07-04",
+      "assetId": "owner-th07-04"
+    },
+    {
+      "characterId": "th07-05",
+      "assetId": "owner-th07-05"
+    },
+    {
+      "characterId": "th07-06",
+      "assetId": "owner-th07-06"
+    },
+    {
+      "characterId": "th07-08",
+      "assetId": "owner-th07-08"
+    },
+    {
+      "characterId": "th07-09",
+      "assetId": "owner-th07-09"
+    },
+    {
+      "characterId": "th07-10",
+      "assetId": "owner-th07-10"
+    },
+    {
+      "characterId": "th08-01",
+      "assetId": "owner-th08-01"
+    },
+    {
+      "characterId": "th08-02",
+      "assetId": "owner-th08-02"
+    },
+    {
+      "characterId": "th08-03",
+      "assetId": "owner-th08-03"
+    },
+    {
+      "characterId": "th08-04",
+      "assetId": "owner-th08-04"
+    },
+    {
+      "characterId": "th08-05",
+      "assetId": "owner-th08-05"
+    },
+    {
+      "characterId": "th08-06",
+      "assetId": "owner-th08-06"
+    },
+    {
+      "characterId": "th08-07",
+      "assetId": "owner-th08-07"
+    },
+    {
+      "characterId": "th08-08",
+      "assetId": "owner-th08-08"
+    },
+    {
+      "characterId": "th075-01",
+      "assetId": "owner-th075-01"
+    },
+    {
+      "characterId": "th09-01",
+      "assetId": "owner-th09-01"
+    },
+    {
+      "characterId": "th09-02",
+      "assetId": "owner-th09-02"
+    },
+    {
+      "characterId": "th09-03",
+      "assetId": "owner-th09-03"
+    },
+    {
+      "characterId": "th10-01",
+      "assetId": "owner-th10-01"
+    },
+    {
+      "characterId": "th10-02",
+      "assetId": "owner-th10-02"
+    },
+    {
+      "characterId": "th10-03",
+      "assetId": "owner-th10-03"
+    },
+    {
+      "characterId": "th10-04",
+      "assetId": "owner-th10-04"
+    },
+    {
+      "characterId": "th10-05",
+      "assetId": "owner-th10-05"
+    },
+    {
+      "characterId": "th10-06",
+      "assetId": "owner-th10-06"
+    },
+    {
+      "characterId": "th10-07",
+      "assetId": "owner-th10-07"
+    },
+    {
+      "characterId": "th10-08",
+      "assetId": "owner-th10-08"
+    },
+    {
+      "characterId": "th105-01",
+      "assetId": "owner-th105-01"
+    },
+    {
+      "characterId": "th105-02",
+      "assetId": "owner-th105-02"
+    },
+    {
+      "characterId": "th11-01",
+      "assetId": "owner-th11-01"
+    },
+    {
+      "characterId": "th11-02",
+      "assetId": "owner-th11-02"
+    },
+    {
+      "characterId": "th11-03",
+      "assetId": "owner-th11-03"
+    },
+    {
+      "characterId": "th11-04",
+      "assetId": "owner-th11-04"
+    },
+    {
+      "characterId": "th11-05",
+      "assetId": "owner-th11-05"
+    },
+    {
+      "characterId": "th11-06",
+      "assetId": "owner-th11-06"
+    },
+    {
+      "characterId": "th11-07",
+      "assetId": "owner-th11-07"
+    },
+    {
+      "characterId": "th11-08",
+      "assetId": "owner-th11-08"
+    },
+    {
+      "characterId": "th12-01",
+      "assetId": "owner-th12-01"
+    },
+    {
+      "characterId": "th12-02",
+      "assetId": "owner-th12-02"
+    },
+    {
+      "characterId": "th12-03",
+      "assetId": "owner-th12-03"
+    },
+    {
+      "characterId": "th12-05",
+      "assetId": "owner-th12-05"
+    },
+    {
+      "characterId": "th12-06",
+      "assetId": "owner-th12-06"
+    },
+    {
+      "characterId": "th12-07",
+      "assetId": "owner-th12-07"
+    },
+    {
+      "characterId": "th12-08",
+      "assetId": "owner-th12-08"
+    },
+    {
+      "characterId": "th125-01",
+      "assetId": "owner-th125-01"
+    },
+    {
+      "characterId": "th13-01",
+      "assetId": "owner-th13-01"
+    },
+    {
+      "characterId": "th13-02",
+      "assetId": "owner-th13-02"
+    },
+    {
+      "characterId": "th13-03",
+      "assetId": "owner-th13-03"
+    },
+    {
+      "characterId": "th13-04",
+      "assetId": "owner-th13-04"
+    },
+    {
+      "characterId": "th13-05",
+      "assetId": "owner-th13-05"
+    },
+    {
+      "characterId": "th13-06",
+      "assetId": "owner-th13-06"
+    },
+    {
+      "characterId": "th13-07",
+      "assetId": "owner-th13-07"
+    },
+    {
+      "characterId": "th135-01",
+      "assetId": "owner-th135-01"
+    },
+    {
+      "characterId": "th14-01",
+      "assetId": "owner-th14-01"
+    },
+    {
+      "characterId": "th14-02",
+      "assetId": "owner-th14-02"
+    },
+    {
+      "characterId": "th14-03",
+      "assetId": "owner-th14-03"
+    },
+    {
+      "characterId": "th14-04",
+      "assetId": "owner-th14-04"
+    },
+    {
+      "characterId": "th14-05",
+      "assetId": "owner-th14-05"
+    },
+    {
+      "characterId": "th14-06",
+      "assetId": "owner-th14-06"
+    },
+    {
+      "characterId": "th14-07",
+      "assetId": "owner-th14-07"
+    },
+    {
+      "characterId": "th14-08",
+      "assetId": "owner-th14-08"
+    },
+    {
+      "characterId": "th145-01",
+      "assetId": "owner-th145-01"
+    },
+    {
+      "characterId": "th15-01",
+      "assetId": "owner-th15-01"
+    },
+    {
+      "characterId": "th15-02",
+      "assetId": "owner-th15-02"
+    },
+    {
+      "characterId": "th15-03",
+      "assetId": "owner-th15-03"
+    },
+    {
+      "characterId": "th15-04",
+      "assetId": "owner-th15-04"
+    },
+    {
+      "characterId": "th15-05",
+      "assetId": "owner-th15-05"
+    },
+    {
+      "characterId": "th15-06",
+      "assetId": "owner-th15-06"
+    },
+    {
+      "characterId": "th15-07",
+      "assetId": "owner-th15-07"
+    },
+    {
+      "characterId": "th16-01",
+      "assetId": "owner-th16-01"
+    },
+    {
+      "characterId": "th16-02",
+      "assetId": "owner-th16-02"
+    },
+    {
+      "characterId": "th16-03",
+      "assetId": "owner-th16-03"
+    },
+    {
+      "characterId": "th16-04",
+      "assetId": "owner-th16-04"
+    },
+    {
+      "characterId": "th16-05",
+      "assetId": "owner-th16-05"
+    },
+    {
+      "characterId": "th16-06",
+      "assetId": "owner-th16-06"
+    },
+    {
+      "characterId": "th16-07",
+      "assetId": "owner-th16-07"
+    },
+    {
+      "characterId": "th155-01",
+      "assetId": "owner-th155-01"
+    },
+    {
+      "characterId": "th155-02",
+      "assetId": "owner-th155-02"
+    },
+    {
+      "characterId": "th17-01",
+      "assetId": "owner-th17-01"
+    },
+    {
+      "characterId": "th17-02",
+      "assetId": "owner-th17-02"
+    },
+    {
+      "characterId": "th17-03",
+      "assetId": "owner-th17-03"
+    },
+    {
+      "characterId": "th17-04",
+      "assetId": "owner-th17-04"
+    },
+    {
+      "characterId": "th17-05",
+      "assetId": "owner-th17-05"
+    },
+    {
+      "characterId": "th17-06",
+      "assetId": "owner-th17-06"
+    },
+    {
+      "characterId": "th17-07",
+      "assetId": "owner-th17-07"
+    },
+    {
+      "characterId": "th175-01",
+      "assetId": "owner-th175-01"
+    },
+    {
+      "characterId": "th18-01",
+      "assetId": "owner-th18-01"
+    },
+    {
+      "characterId": "th18-02",
+      "assetId": "owner-th18-02"
+    },
+    {
+      "characterId": "th18-03",
+      "assetId": "owner-th18-03"
+    },
+    {
+      "characterId": "th18-04",
+      "assetId": "owner-th18-04"
+    },
+    {
+      "characterId": "th18-05",
+      "assetId": "owner-th18-05"
+    },
+    {
+      "characterId": "th18-06",
+      "assetId": "owner-th18-06"
+    },
+    {
+      "characterId": "th18-07",
+      "assetId": "owner-th18-07"
+    },
+    {
+      "characterId": "th18-08",
+      "assetId": "owner-th18-08"
+    },
+    {
+      "characterId": "kourindou-01",
+      "assetId": "owner-kourindou-01"
+    },
+    {
+      "characterId": "sangetsusei-01",
+      "assetId": "owner-sangetsusei-01"
+    },
+    {
+      "characterId": "sangetsusei-02",
+      "assetId": "owner-sangetsusei-02"
+    },
+    {
+      "characterId": "sangetsusei-03",
+      "assetId": "owner-sangetsusei-03"
+    },
+    {
+      "characterId": "bunkachou-book-01",
+      "assetId": "owner-bunkachou-book-01"
+    },
+    {
+      "characterId": "gumon-01",
+      "assetId": "owner-gumon-01"
+    },
+    {
+      "characterId": "bougetsushou-01",
+      "assetId": "owner-bougetsushou-01"
+    },
+    {
+      "characterId": "bougetsushou-02",
+      "assetId": "owner-bougetsushou-02"
+    },
+    {
+      "characterId": "bougetsushou-03",
+      "assetId": "owner-bougetsushou-03"
+    },
+    {
+      "characterId": "ibarakasen-01",
+      "assetId": "owner-ibarakasen-01"
+    },
+    {
+      "characterId": "suzunaan-01",
+      "assetId": "owner-suzunaan-01"
+    },
+    {
+      "characterId": "suichouka-01",
+      "assetId": "owner-suichouka-01"
+    },
+    {
+      "characterId": "hifuu-01",
+      "assetId": "owner-hifuu-01"
+    },
+    {
+      "characterId": "hifuu-02",
+      "assetId": "owner-hifuu-02"
+    },
+    {
+      "characterId": "ext-005",
+      "assetId": "owner-ext-005"
     }
   ]
 }

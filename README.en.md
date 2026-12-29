@@ -2,7 +2,7 @@
 
 [日本語](README.md) | English
 
-A web index of Touhou Project characters, animated as two-heads-tall, 16-bit-style pixel art drawn entirely in code with no image files, together with the engine that draws them.
+A web index of Touhou Project characters, animated as two-heads-tall, 16-bit-style cube pixel art, together with the engine that draws them.
 
 Live site: https://kumi0708.github.io/touhou-pixel-grove/
 
@@ -10,11 +10,18 @@ Live site: https://kumi0708.github.io/touhou-pixel-grove/
 
 ![Reimu, Marisa, Rumia, Cirno, Sakuya, Remilia, Flandre, and Youmu, idling and walking](docs/images/lineup.gif)
 
-Eight characters have artwork so far: Reimu Hakurei, Marisa Kirisame, Rumia, Cirno, Sakuya Izayoi, Remilia Scarlet, Flandre Scarlet, and Youmu Konpaku. They are fan art built from scratch as little figures stacked from 3-pixel cubes. The chunky cube construction takes its cue from the [Pixtone](https://www.goodsmile.info/ja/product/3110/Pixtone%E6%9D%B1%E6%96%B9project+%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA1.html) pixel figures; their cube layouts and sculpts were not copied, and no original game images were copied or traced.
+Of the 214 ledger entries, 125 have artwork.
+
+**Eight are drawn in code:** Reimu Hakurei, Marisa Kirisame, Rumia, Cirno, Sakuya Izayoi, Remilia Scarlet, Flandre Scarlet, and Youmu Konpaku. They are fan art built from scratch as little figures stacked from 3-pixel cubes. The chunky cube construction takes its cue from the [Pixtone](https://www.goodsmile.info/ja/product/3110/Pixtone%E6%9D%B1%E6%96%B9project+%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA1.html) pixel figures; their cube layouts and sculpts were not copied, and no original game images were copied or traced.
+
+**The other 117 come from the project owner's own 24×24 pixel originals.** Each pixel becomes a 3-pixel cube; shapes and poses are unchanged.
+
+![The 117 characters based on the owner's originals](docs/images/gallery.png)
 
 ## What it does
 
-- Each of the eight has ten shared motions and one signature motion.
+- The eight characters drawn in code have ten shared motions and one signature motion each.
+- The 117 based on originals have a three-frame idle and a wave, plus alternate looks where available.
 - You can search a 214-entry character ledger by name, reading, or work.
 - You can play, pause, step, and change speed, facing, background, and zoom.
 - Motion Lab shows ground contacts, draw order, events, and neighbouring frames.
@@ -33,8 +40,9 @@ Every frame is laid out in [docs/images/contact-sheets](docs/images/contact-shee
 
 ## What is not done
 
-- **Only 8 of the 214 ledger entries have artwork.** The other 206 show only names, works, and sources.
+- **89 ledger entries have no artwork.** They show only names, works, and sources.
 - No entry has its debut confirmed from official material. 107 names were matched against an official site.
+- The 117 based on originals have no shared motions such as walking or running, and cannot be exported.
 - There are no front or back views.
 - 71 entries have no reading.
 - The interface is bilingual, but character names, work titles, and audit notes are in Japanese, as are the documents under `docs/`.
@@ -88,8 +96,8 @@ Measured on 29 December 2026 on an Apple M2 Mac, in headless Chromium.
 
 | Item | Result |
 |---|---|
-| Unit and visual tests | All 1,030 passed |
-| Browser tests | All 80 passed (20 tests in 4 environments) |
+| Unit and visual tests | All 2,142 passed |
+| Browser tests | All 84 passed (21 tests in 4 environments) |
 | 60 characters at once | Screen at 60fps, sprites at 12fps |
 | 30 minutes of playback (60 characters, before the Touhou characters were added) | 11.995fps on average, with no growth in memory or DOM nodes |
 

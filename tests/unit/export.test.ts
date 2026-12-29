@@ -38,7 +38,7 @@ describe('PNG', () => {
 });
 
 describe('GIF', () => {
-  it.each(CASES)('%s / %s は順序・時間・透明が元のフレームと一致する', (id, motion) => {
+  it.each(CASES.filter(([id]) => !id.startsWith('owner-')))('%s / %s は順序・時間・透明が元のフレームと一致する', (id, motion) => {
     const gif = decodeGif(exporter.gif(id, motion));
     const { frames } = engine.clip(id, motion);
     expect([gif.width, gif.height, gif.frames.length, gif.loop]).toEqual([CELL, CELL, frames, true]);
@@ -46,6 +46,11 @@ describe('GIF', () => {
     expect(gif.frames.every((f) => f.disposal === 2)).toBe(true);
     expect(gif.frames.reduce((n, f) => n + f.delay, 0)).toBe(Math.round((frames * 100) / 12));
     expect(gif.comment).toContain(records.find((r) => r.assetId === id)!.license);
+  });
+
+  it('書き出しを許可していない作者の原画は、どの形式でも拒否する', () => {
+    expect(() => exporter.gif('owner-th06-04', 'idle')).toThrow('export_denied');
+    expect(() => exporter.sheet('owner-th06-04')).toThrow('export_denied');
   });
 
   it('遅延は8か9の組み合わせで12fpsに揃い、1回再生も選べる', () => {

@@ -1,0 +1,1072 @@
+{
+  "note": "作者の原画（作品番号_人物番号）と台帳の人物との対応。looks は使う姿の番号。",
+  "entries": [
+    {
+      "characterId": "th04-04",
+      "assetId": "owner-th04-04",
+      "name": "風見幽香",
+      "file": "A05_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th05-03",
+      "assetId": "owner-th05-03",
+      "name": "アリス・マーガトロイド",
+      "file": "A02_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th06-02",
+      "assetId": "owner-th06-02",
+      "name": "大妖精",
+      "file": "A01_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th06-04",
+      "assetId": "owner-th06-04",
+      "name": "紅美鈴",
+      "file": "A01_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th06-05",
+      "assetId": "owner-th06-05",
+      "name": "小悪魔",
+      "file": "A01_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th06-06",
+      "assetId": "owner-th06-06",
+      "name": "パチュリー・ノーレッジ",
+      "file": "A01_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-01",
+      "assetId": "owner-th07-01",
+      "name": "レティ・ホワイトロック",
+      "file": "A02_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-02",
+      "assetId": "owner-th07-02",
+      "name": "橙",
+      "file": "A02_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-03",
+      "assetId": "owner-th07-03",
+      "name": "リリーホワイト",
+      "file": "A02_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-04",
+      "assetId": "owner-th07-04",
+      "name": "ルナサ・プリズムリバー",
+      "file": "A02_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-05",
+      "assetId": "owner-th07-05",
+      "name": "メルラン・プリズムリバー",
+      "file": "A02_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-06",
+      "assetId": "owner-th07-06",
+      "name": "リリカ・プリズムリバー",
+      "file": "A02_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-08",
+      "assetId": "owner-th07-08",
+      "name": "西行寺幽々子",
+      "file": "A02_09",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-09",
+      "assetId": "owner-th07-09",
+      "name": "八雲藍",
+      "file": "A02_10",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th07-10",
+      "assetId": "owner-th07-10",
+      "name": "八雲紫",
+      "file": "A02_11",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th08-01",
+      "assetId": "owner-th08-01",
+      "name": "リグル・ナイトバグ",
+      "file": "A04_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th08-02",
+      "assetId": "owner-th08-02",
+      "name": "ミスティア・ローレライ",
+      "file": "A04_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th08-03",
+      "assetId": "owner-th08-03",
+      "name": "上白沢慧音",
+      "file": "A04_03",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th08-04",
+      "assetId": "owner-th08-04",
+      "name": "因幡てゐ",
+      "file": "A04_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th08-05",
+      "assetId": "owner-th08-05",
+      "name": "鈴仙・優曇華院・イナバ",
+      "file": "A04_05",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th08-06",
+      "assetId": "owner-th08-06",
+      "name": "八意永琳",
+      "file": "A04_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th08-07",
+      "assetId": "owner-th08-07",
+      "name": "蓬莱山輝夜",
+      "file": "A04_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th08-08",
+      "assetId": "owner-th08-08",
+      "name": "藤原妹紅",
+      "file": "A04_08",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th075-01",
+      "assetId": "owner-th075-01",
+      "name": "伊吹萃香",
+      "file": "A03_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th09-01",
+      "assetId": "owner-th09-01",
+      "name": "メディスン・メランコリー",
+      "file": "A05_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th09-02",
+      "assetId": "owner-th09-02",
+      "name": "小野塚小町",
+      "file": "A05_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th09-03",
+      "assetId": "owner-th09-03",
+      "name": "四季映姫・ヤマザナドゥ",
+      "file": "A05_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-01",
+      "assetId": "owner-th10-01",
+      "name": "秋静葉",
+      "file": "A07_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-02",
+      "assetId": "owner-th10-02",
+      "name": "秋穣子",
+      "file": "A07_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-03",
+      "assetId": "owner-th10-03",
+      "name": "鍵山雛",
+      "file": "A07_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-04",
+      "assetId": "owner-th10-04",
+      "name": "河城にとり",
+      "file": "A07_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-05",
+      "assetId": "owner-th10-05",
+      "name": "犬走椛",
+      "file": "A07_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-06",
+      "assetId": "owner-th10-06",
+      "name": "東風谷早苗",
+      "file": "A07_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-07",
+      "assetId": "owner-th10-07",
+      "name": "八坂神奈子",
+      "file": "A07_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th10-08",
+      "assetId": "owner-th10-08",
+      "name": "洩矢諏訪子",
+      "file": "A07_08",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th105-01",
+      "assetId": "owner-th105-01",
+      "name": "永江衣玖",
+      "file": "A08_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th105-02",
+      "assetId": "owner-th105-02",
+      "name": "比那名居天子",
+      "file": "A08_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-01",
+      "assetId": "owner-th11-01",
+      "name": "キスメ",
+      "file": "A09_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-02",
+      "assetId": "owner-th11-02",
+      "name": "黒谷ヤマメ",
+      "file": "A09_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-03",
+      "assetId": "owner-th11-03",
+      "name": "水橋パルスィ",
+      "file": "A09_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-04",
+      "assetId": "owner-th11-04",
+      "name": "星熊勇儀",
+      "file": "A09_04",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th11-05",
+      "assetId": "owner-th11-05",
+      "name": "古明地さとり",
+      "file": "A09_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-06",
+      "assetId": "owner-th11-06",
+      "name": "火焔猫燐",
+      "file": "A09_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-07",
+      "assetId": "owner-th11-07",
+      "name": "霊烏路空",
+      "file": "A09_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th11-08",
+      "assetId": "owner-th11-08",
+      "name": "古明地こいし",
+      "file": "A09_08",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th12-01",
+      "assetId": "owner-th12-01",
+      "name": "ナズーリン",
+      "file": "A10_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th12-02",
+      "assetId": "owner-th12-02",
+      "name": "多々良小傘",
+      "file": "A10_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th12-03",
+      "assetId": "owner-th12-03",
+      "name": "雲居一輪",
+      "file": "A10_03",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th12-05",
+      "assetId": "owner-th12-05",
+      "name": "村紗水蜜",
+      "file": "A10_05",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th12-06",
+      "assetId": "owner-th12-06",
+      "name": "寅丸星",
+      "file": "A10_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th12-07",
+      "assetId": "owner-th12-07",
+      "name": "聖白蓮",
+      "file": "A10_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th12-08",
+      "assetId": "owner-th12-08",
+      "name": "封獣ぬえ",
+      "file": "A10_08",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th125-01",
+      "assetId": "owner-th125-01",
+      "name": "姫海棠はたて",
+      "file": "A12_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th13-01",
+      "assetId": "owner-th13-01",
+      "name": "幽谷響子",
+      "file": "A13_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th13-02",
+      "assetId": "owner-th13-02",
+      "name": "宮古芳香",
+      "file": "A13_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th13-03",
+      "assetId": "owner-th13-03",
+      "name": "霍青娥",
+      "file": "A13_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th13-04",
+      "assetId": "owner-th13-04",
+      "name": "蘇我屠自古",
+      "file": "A13_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th13-05",
+      "assetId": "owner-th13-05",
+      "name": "物部布都",
+      "file": "A13_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th13-06",
+      "assetId": "owner-th13-06",
+      "name": "豊聡耳神子",
+      "file": "A13_06",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th13-07",
+      "assetId": "owner-th13-07",
+      "name": "二ッ岩マミゾウ",
+      "file": "A13_07",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th135-01",
+      "assetId": "owner-th135-01",
+      "name": "秦こころ",
+      "file": "A14_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-01",
+      "assetId": "owner-th14-01",
+      "name": "わかさぎ姫",
+      "file": "A15_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-02",
+      "assetId": "owner-th14-02",
+      "name": "赤蛮奇",
+      "file": "A15_02",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th14-03",
+      "assetId": "owner-th14-03",
+      "name": "今泉影狼",
+      "file": "A15_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-04",
+      "assetId": "owner-th14-04",
+      "name": "九十九弁々",
+      "file": "A15_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-05",
+      "assetId": "owner-th14-05",
+      "name": "九十九八橋",
+      "file": "A15_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-06",
+      "assetId": "owner-th14-06",
+      "name": "鬼人正邪",
+      "file": "A15_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-07",
+      "assetId": "owner-th14-07",
+      "name": "少名針妙丸",
+      "file": "A15_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th14-08",
+      "assetId": "owner-th14-08",
+      "name": "堀川雷鼓",
+      "file": "A15_08",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th145-01",
+      "assetId": "owner-th145-01",
+      "name": "宇佐見菫子",
+      "file": "A16_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-01",
+      "assetId": "owner-th15-01",
+      "name": "清蘭",
+      "file": "A17_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-02",
+      "assetId": "owner-th15-02",
+      "name": "鈴瑚",
+      "file": "A17_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-03",
+      "assetId": "owner-th15-03",
+      "name": "ドレミー・スイート",
+      "file": "A17_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-04",
+      "assetId": "owner-th15-04",
+      "name": "稀神サグメ",
+      "file": "A17_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-05",
+      "assetId": "owner-th15-05",
+      "name": "クラウンピース",
+      "file": "A17_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-06",
+      "assetId": "owner-th15-06",
+      "name": "純狐",
+      "file": "A17_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th15-07",
+      "assetId": "owner-th15-07",
+      "name": "ヘカーティア・ラピスラズリ",
+      "file": "A17_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-01",
+      "assetId": "owner-th16-01",
+      "name": "エタニティラルバ",
+      "file": "A19_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-02",
+      "assetId": "owner-th16-02",
+      "name": "坂田ネムノ",
+      "file": "A19_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-03",
+      "assetId": "owner-th16-03",
+      "name": "高麗野あうん",
+      "file": "A19_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-04",
+      "assetId": "owner-th16-04",
+      "name": "矢田寺成美",
+      "file": "A19_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-05",
+      "assetId": "owner-th16-05",
+      "name": "丁礼田舞",
+      "file": "A19_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-06",
+      "assetId": "owner-th16-06",
+      "name": "爾子田里乃",
+      "file": "A19_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th16-07",
+      "assetId": "owner-th16-07",
+      "name": "摩多羅隠岐奈",
+      "file": "A19_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th155-01",
+      "assetId": "owner-th155-01",
+      "name": "依神女苑",
+      "file": "A18_01",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th155-02",
+      "assetId": "owner-th155-02",
+      "name": "依神紫苑",
+      "file": "A18_02",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "th17-01",
+      "assetId": "owner-th17-01",
+      "name": "戎瓔花",
+      "file": "A20_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th17-02",
+      "assetId": "owner-th17-02",
+      "name": "牛崎潤美",
+      "file": "A20_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th17-03",
+      "assetId": "owner-th17-03",
+      "name": "庭渡久侘歌",
+      "file": "A20_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th17-04",
+      "assetId": "owner-th17-04",
+      "name": "吉弔八千慧",
+      "file": "A20_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th17-05",
+      "assetId": "owner-th17-05",
+      "name": "杖刀偶磨弓",
+      "file": "A20_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th17-06",
+      "assetId": "owner-th17-06",
+      "name": "埴安神袿姫",
+      "file": "A20_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th17-07",
+      "assetId": "owner-th17-07",
+      "name": "驪駒早鬼",
+      "file": "A20_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th175-01",
+      "assetId": "owner-th175-01",
+      "name": "饕餮尤魔",
+      "file": "A21_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-01",
+      "assetId": "owner-th18-01",
+      "name": "豪徳寺ミケ",
+      "file": "A22_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-02",
+      "assetId": "owner-th18-02",
+      "name": "山城たかね",
+      "file": "A22_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-03",
+      "assetId": "owner-th18-03",
+      "name": "駒草山如",
+      "file": "A22_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-04",
+      "assetId": "owner-th18-04",
+      "name": "玉造魅須丸",
+      "file": "A22_04",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-05",
+      "assetId": "owner-th18-05",
+      "name": "菅牧典",
+      "file": "A22_05",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-06",
+      "assetId": "owner-th18-06",
+      "name": "飯綱丸龍",
+      "file": "A22_06",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-07",
+      "assetId": "owner-th18-07",
+      "name": "天弓千亦",
+      "file": "A22_07",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "th18-08",
+      "assetId": "owner-th18-08",
+      "name": "姫虫百々世",
+      "file": "A22_08",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "kourindou-01",
+      "assetId": "owner-kourindou-01",
+      "name": "森近霖之助",
+      "file": "B01_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "sangetsusei-01",
+      "assetId": "owner-sangetsusei-01",
+      "name": "サニーミルク",
+      "file": "B02_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "sangetsusei-02",
+      "assetId": "owner-sangetsusei-02",
+      "name": "ルナチャイルド",
+      "file": "B02_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "sangetsusei-03",
+      "assetId": "owner-sangetsusei-03",
+      "name": "スターサファイア",
+      "file": "B02_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "bunkachou-book-01",
+      "assetId": "owner-bunkachou-book-01",
+      "name": "射命丸文",
+      "file": "A06_01",
+      "looks": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "characterId": "gumon-01",
+      "assetId": "owner-gumon-01",
+      "name": "稗田阿求",
+      "file": "B03_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "bougetsushou-01",
+      "assetId": "owner-bougetsushou-01",
+      "name": "綿月豊姫",
+      "file": "B04_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "bougetsushou-02",
+      "assetId": "owner-bougetsushou-02",
+      "name": "綿月依姫",
+      "file": "B04_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "bougetsushou-03",
+      "assetId": "owner-bougetsushou-03",
+      "name": "レイセン",
+      "file": "B04_03",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "ibarakasen-01",
+      "assetId": "owner-ibarakasen-01",
+      "name": "茨木華扇",
+      "file": "B05_01",
+      "looks": [
+        "01",
+        "02",
+        "03"
+      ]
+    },
+    {
+      "characterId": "suzunaan-01",
+      "assetId": "owner-suzunaan-01",
+      "name": "本居小鈴",
+      "file": "B06_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "suichouka-01",
+      "assetId": "owner-suichouka-01",
+      "name": "奥野田美宵",
+      "file": "B08_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "hifuu-01",
+      "assetId": "owner-hifuu-01",
+      "name": "宇佐見蓮子",
+      "file": "C01_01",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "hifuu-02",
+      "assetId": "owner-hifuu-02",
+      "name": "マエリベリー・ハーン",
+      "file": "C01_02",
+      "looks": [
+        "01"
+      ]
+    },
+    {
+      "characterId": "ext-005",
+      "assetId": "owner-ext-005",
+      "name": "リリーブラック",
+      "file": "A02_04",
+      "looks": [
+        "02"
+      ]
+    }
+  ]
+}

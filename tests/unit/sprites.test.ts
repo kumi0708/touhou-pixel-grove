@@ -4,12 +4,15 @@ import { plantedSlip } from '../../src/engine/analysis.ts';
 import { cycleDistance, evaluate, rootDistance } from '../../src/engine/motion.ts';
 import { PixelBuffer } from '../../src/engine/pixel-buffer.ts';
 import { CELL, MOTION_IDS, PIVOT_Y } from '../../src/engine/types.ts';
-import { CASES, PACKS, createEngine, difference, input, islands, shapeKey } from '../helpers/fixtures.ts';
+import { CASES, PACKS, createEngine, createGate, difference, input, islands, shapeKey } from '../helpers/fixtures.ts';
 
 const engine = createEngine();
 const FRAMES = { idle: 24, walk: 8, run: 8, jump: 12, fly: 12, attack: 12, cast: 18, hurt: 6, victory: 18, emote: 16 } as const;
 /** 綿毛の先は、もともと1画素ずつ離して描いている */
 const LOOSE: Record<string, number> = { 'original-watage': 8 };
+/** 作者の原画3コマの素材。共通10動作はなく、形は原画のまま */
+const isDots = (id: string) => id.startsWith('owner-');
+const DRAWN = PACKS.filter((p) => !isDots(p.assetId)), DOTS = PACKS.filter((p) => isDots(p.assetId));
 const LOOPS = ['idle', 'walk', 'run', 'fly'];
 const all = (assetId: string, motion: string, extra = {}): PixelBuffer[] =>
   Array.from({ length: engine.clip(assetId, motion).frames }, (_, f) => engine.compose(input(assetId, motion, f, extra)));
@@ -28,7 +31,18 @@ describe('構成', () => {
     expect(PACKS.filter((p) => p.assetId.startsWith('original-')).some((p) => characterOfAsset(p.assetId))).toBe(false);
   });
 
-  it.each(PACKS.map((p) => [p.assetId, p] as const))('%s は共通10モーションの規格と固有クリップを満たす', (_, pack) => {
+  it('作者の原画の117件は、台帳の人物と名前が一致し、書き出しは止めてある', () => {
+    expect(DOTS).toHaveLength(117);
+    const gate = createGate();
+    for (const p of DOTS) {
+      expect(characterOfAsset(p.assetId)?.nameJa).toBe(p.name.ja);
+      expect(Object.keys(p.clips).slice(0, 2)).toEqual(['idle', 'custom:wave']);
+      for (const m of Object.keys(p.clips)) if (m !== 'idle') expect(p.customNames[m]).toBeTruthy();
+      expect([gate.allows(p.assetId, 'preview'), gate.allows(p.assetId, 'export')]).toEqual([true, false]);
+    }
+  });
+
+  it.each(DRAWN.map((p) => [p.assetId, p] as const))('%s は共通10モーションの規格と固有クリップを満たす', (_, pack) => {
     for (const m of MOTION_IDS) {
       expect(pack.clips[m]!.frames, m).toBe(FRAMES[m]);
       expect(pack.clips[m]!.loop, m).toBe(LOOPS.includes(m));
@@ -38,7 +52,7 @@ describe('構成', () => {
     for (const m of custom) expect(pack.customNames[m]).toBeTruthy();
   });
 
-  it.each(PACKS.map((p) => [p.assetId] as const))('%s の色数は目安の範囲に収まる', (id) => {
+  it.each(DRAWN.map((p) => [p.assetId] as const))('%s の色数は目安の範囲に収まる', (id) => {
     const used = new Set<number>();
     for (const m of Object.keys(engine.pack(id).clips)) for (const b of all(id, m, { showFx: false })) for (const v of b.data) if (v) used.add(v);
     expect(used.size).toBeGreaterThanOrEqual(16);
@@ -72,10 +86,10 @@ describe.each(CASES)('%s / %s', (id, motion) => {
 
   it('位置をそろえても形が変わる（平行移動だけではない）', () => {
     const shapes = new Set(east.map(shapeKey));
-    expect(shapes.size).toBeGreaterThanOrEqual(Math.ceil(clip.frames / 2));
+    expect(shapes.size).toBeGreaterThanOrEqual(isDots(id) ? 2 : Math.ceil(clip.frames / 2));
   });
 
-  it('付属物が本体から離れない', () => {
+  it.skipIf(isDots(id))('付属物が本体から離れない', () => {
     for (const [f, b] of east.entries()) {
       const [, ...loose] = islands(b);
       expect(Math.max(0, ...loose), `frame ${f}: ${loose}`).toBeLessThanOrEqual(1);
@@ -126,7 +140,7 @@ describe('決定性', () => {
 });
 
 describe('接地と前進', () => {
-  it.each(PACKS.flatMap((p) => ['walk', 'run'].filter((m) => p.clips[m]!.rootMotion && p.contacts).map((m) => [p.assetId, m, p] as const)))(
+  it.each(PACKS.flatMap((p) => ['walk', 'run'].filter((m) => p.clips[m]?.rootMotion && p.contacts).map((m) => [p.assetId, m, p] as const)))(
     '%s の %s で、接地中の足がワールド座標で滑らない', (_, motion, pack) => {
       expect(plantedSlip(pack, motion)).toBe(0);
       const clip = pack.clips[motion]!;

@@ -58,7 +58,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (toText(fresh.master) !== toText(data.master) || toText(fresh.works) !== toText(data.works)) errors.push('生成データが古い: npm run gen:data を実行');
   if (buildRegistry() !== readFileSync(`${root}src/characters/registry.ts`, 'utf8')) errors.push('registry.ts が古い: npm run gen:registry を実行');
   const listed = new Set(Object.values(data.sources).map((s) => s.file));
-  const packs = readdirSync(`${root}src/characters`).filter((f) => f.endsWith('.ts') && !['registry.ts', 'shared-face.ts'].includes(f));
+  const packs = readdirSync(`${root}src/characters`).filter((f) => f.endsWith('.ts') && !['registry.ts', 'shared-face.ts', 'dots.ts'].includes(f));
   for (const f of packs) if (!listed.has(f)) errors.push(`${f}: sources.json に未登録の描画ソース`);
 
   const by = (key) => Object.entries(Object.groupBy(data.master.characters, (c) => c[key])).map(([k, v]) => `${k}=${v.length}`).join(' ');

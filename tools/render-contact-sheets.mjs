@@ -23,7 +23,8 @@ const BG = [[58, 62, 82], [66, 70, 92]];
 const GROUND = [120, 126, 156];
 
 for (const pack of PACKS) {
-  if (only && !pack.assetId.includes(only)) continue;
+  // 原画3コマの素材は、capture-docs.mjs が1枚の一覧にまとめる
+  if (only ? !pack.assetId.includes(only) : pack.assetId.startsWith('owner-')) continue;
   const rgb = engine.palette(pack.assetId).rgb;
   const motions = Object.keys(pack.clips).filter((m) => !onlyMotions || onlyMotions.includes(m));
   const cols = Math.max(...motions.map((m) => pack.clips[m].frames));

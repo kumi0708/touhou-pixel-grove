@@ -515,8 +515,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th04-04"
   },
   {
    "id": "th04-05",
@@ -627,8 +627,8 @@
    "auditNotes": [
     "旧作とWindows作品で同名の人物を1項目にまとめた台帳の扱いを維持。同一人物かどうかは未確認。"
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th05-03"
   },
   {
    "id": "th05-04",
@@ -761,8 +761,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th06-02"
   },
   {
    "id": "th06-03",
@@ -819,8 +819,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th06-04"
   },
   {
    "id": "th06-05",
@@ -848,8 +848,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th06-05"
   },
   {
    "id": "th06-06",
@@ -877,8 +877,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th06-06"
   },
   {
    "id": "th06-07",
@@ -998,8 +998,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-01"
   },
   {
    "id": "th07-02",
@@ -1027,8 +1027,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-02"
   },
   {
    "id": "th07-03",
@@ -1056,8 +1056,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-03"
   },
   {
    "id": "th07-04",
@@ -1085,8 +1085,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-04"
   },
   {
    "id": "th07-05",
@@ -1114,8 +1114,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-05"
   },
   {
    "id": "th07-06",
@@ -1143,8 +1143,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-06"
   },
   {
    "id": "th07-07",
@@ -1201,8 +1201,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-08"
   },
   {
    "id": "th07-09",
@@ -1230,8 +1230,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-09"
   },
   {
    "id": "th07-10",
@@ -1259,8 +1259,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th07-10"
   },
   {
    "id": "th08-01",
@@ -1288,8 +1288,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-01"
   },
   {
    "id": "th08-02",
@@ -1317,8 +1317,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-02"
   },
   {
    "id": "th08-03",
@@ -1346,8 +1346,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-03"
   },
   {
    "id": "th08-04",
@@ -1375,8 +1375,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-04"
   },
   {
    "id": "th08-05",
@@ -1404,8 +1404,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-05"
   },
   {
    "id": "th08-06",
@@ -1433,8 +1433,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-06"
   },
   {
    "id": "th08-07",
@@ -1462,8 +1462,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-07"
   },
   {
    "id": "th08-08",
@@ -1491,8 +1491,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th08-08"
   },
   {
    "id": "th075-01",
@@ -1520,8 +1520,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th075-01"
   },
   {
    "id": "th09-01",
@@ -1548,8 +1548,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th09-01"
   },
   {
    "id": "th09-02",
@@ -1577,8 +1577,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th09-02"
   },
   {
    "id": "th09-03",
@@ -1605,8 +1605,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th09-03"
   },
   {
    "id": "th10-01",
@@ -1634,8 +1634,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-01"
   },
   {
    "id": "th10-02",
@@ -1663,8 +1663,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-02"
   },
   {
    "id": "th10-03",
@@ -1692,8 +1692,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-03"
   },
   {
    "id": "th10-04",
@@ -1721,8 +1721,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-04"
   },
   {
    "id": "th10-05",
@@ -1750,8 +1750,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-05"
   },
   {
    "id": "th10-06",
@@ -1779,8 +1779,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-06"
   },
   {
    "id": "th10-07",
@@ -1808,8 +1808,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-07"
   },
   {
    "id": "th10-08",
@@ -1837,8 +1837,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th10-08"
   },
   {
    "id": "th105-01",
@@ -1866,8 +1866,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th105-01"
   },
   {
    "id": "th105-02",
@@ -1895,8 +1895,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th105-02"
   },
   {
    "id": "th11-01",
@@ -1924,8 +1924,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-01"
   },
   {
    "id": "th11-02",
@@ -1953,8 +1953,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-02"
   },
   {
    "id": "th11-03",
@@ -1981,8 +1981,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-03"
   },
   {
    "id": "th11-04",
@@ -2010,8 +2010,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-04"
   },
   {
    "id": "th11-05",
@@ -2039,8 +2039,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-05"
   },
   {
    "id": "th11-06",
@@ -2068,8 +2068,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-06"
   },
   {
    "id": "th11-07",
@@ -2097,8 +2097,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-07"
   },
   {
    "id": "th11-08",
@@ -2126,8 +2126,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th11-08"
   },
   {
    "id": "th12-01",
@@ -2155,8 +2155,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-01"
   },
   {
    "id": "th12-02",
@@ -2184,8 +2184,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-02"
   },
   {
    "id": "th12-03",
@@ -2213,8 +2213,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-03"
   },
   {
    "id": "th12-04",
@@ -2271,8 +2271,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-05"
   },
   {
    "id": "th12-06",
@@ -2300,8 +2300,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-06"
   },
   {
    "id": "th12-07",
@@ -2329,8 +2329,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-07"
   },
   {
    "id": "th12-08",
@@ -2358,8 +2358,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th12-08"
   },
   {
    "id": "th123-01",
@@ -2424,8 +2424,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th125-01"
   },
   {
    "id": "th13-01",
@@ -2453,8 +2453,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-01"
   },
   {
    "id": "th13-02",
@@ -2482,8 +2482,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-02"
   },
   {
    "id": "th13-03",
@@ -2516,8 +2516,8 @@
    "auditNotes": [
     "公式記念サイトの表記は「霍青娥(青娥娘々)」。別名を併記した表記として記録。"
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-03"
   },
   {
    "id": "th13-04",
@@ -2545,8 +2545,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-04"
   },
   {
    "id": "th13-05",
@@ -2574,8 +2574,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-05"
   },
   {
    "id": "th13-06",
@@ -2603,8 +2603,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-06"
   },
   {
    "id": "th13-07",
@@ -2632,8 +2632,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th13-07"
   },
   {
    "id": "th135-01",
@@ -2661,8 +2661,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th135-01"
   },
   {
    "id": "th14-01",
@@ -2690,8 +2690,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-01"
   },
   {
    "id": "th14-02",
@@ -2719,8 +2719,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-02"
   },
   {
    "id": "th14-03",
@@ -2748,8 +2748,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-03"
   },
   {
    "id": "th14-04",
@@ -2777,8 +2777,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-04"
   },
   {
    "id": "th14-05",
@@ -2806,8 +2806,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-05"
   },
   {
    "id": "th14-06",
@@ -2835,8 +2835,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-06"
   },
   {
    "id": "th14-07",
@@ -2864,8 +2864,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-07"
   },
   {
    "id": "th14-08",
@@ -2893,8 +2893,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th14-08"
   },
   {
    "id": "th145-01",
@@ -2922,8 +2922,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th145-01"
   },
   {
    "id": "th15-01",
@@ -2951,8 +2951,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-01"
   },
   {
    "id": "th15-02",
@@ -2980,8 +2980,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-02"
   },
   {
    "id": "th15-03",
@@ -3009,8 +3009,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-03"
   },
   {
    "id": "th15-04",
@@ -3037,8 +3037,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-04"
   },
   {
    "id": "th15-05",
@@ -3066,8 +3066,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-05"
   },
   {
    "id": "th15-06",
@@ -3095,8 +3095,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-06"
   },
   {
    "id": "th15-07",
@@ -3124,8 +3124,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th15-07"
   },
   {
    "id": "th16-01",
@@ -3153,8 +3153,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-01"
   },
   {
    "id": "th16-02",
@@ -3182,8 +3182,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-02"
   },
   {
    "id": "th16-03",
@@ -3211,8 +3211,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-03"
   },
   {
    "id": "th16-04",
@@ -3240,8 +3240,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-04"
   },
   {
    "id": "th16-05",
@@ -3269,8 +3269,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-05"
   },
   {
    "id": "th16-06",
@@ -3298,8 +3298,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-06"
   },
   {
    "id": "th16-07",
@@ -3327,8 +3327,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th16-07"
   },
   {
    "id": "th155-01",
@@ -3356,8 +3356,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th155-01"
   },
   {
    "id": "th155-02",
@@ -3385,8 +3385,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th155-02"
   },
   {
    "id": "th17-01",
@@ -3414,8 +3414,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-01"
   },
   {
    "id": "th17-02",
@@ -3443,8 +3443,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-02"
   },
   {
    "id": "th17-03",
@@ -3472,8 +3472,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-03"
   },
   {
    "id": "th17-04",
@@ -3501,8 +3501,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-04"
   },
   {
    "id": "th17-05",
@@ -3530,8 +3530,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-05"
   },
   {
    "id": "th17-06",
@@ -3559,8 +3559,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-06"
   },
   {
    "id": "th17-07",
@@ -3588,8 +3588,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th17-07"
   },
   {
    "id": "th175-01",
@@ -3607,8 +3607,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th175-01"
   },
   {
    "id": "th18-01",
@@ -3626,8 +3626,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-01"
   },
   {
    "id": "th18-02",
@@ -3645,8 +3645,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-02"
   },
   {
    "id": "th18-03",
@@ -3664,8 +3664,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-03"
   },
   {
    "id": "th18-04",
@@ -3683,8 +3683,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-04"
   },
   {
    "id": "th18-05",
@@ -3702,8 +3702,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-05"
   },
   {
    "id": "th18-06",
@@ -3721,8 +3721,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-06"
   },
   {
    "id": "th18-07",
@@ -3740,8 +3740,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-07"
   },
   {
    "id": "th18-08",
@@ -3759,8 +3759,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-th18-08"
   },
   {
    "id": "th19-01",
@@ -3983,8 +3983,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-kourindou-01"
   },
   {
    "id": "kourindou-02",
@@ -4034,8 +4034,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-sangetsusei-01"
   },
   {
    "id": "sangetsusei-02",
@@ -4065,8 +4065,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-sangetsusei-02"
   },
   {
    "id": "sangetsusei-03",
@@ -4096,8 +4096,8 @@
      ]
     }
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-sangetsusei-03"
   },
   {
    "id": "sangetsusei-04",
@@ -4149,8 +4149,8 @@
    "auditNotes": [
     "公式記念サイトは「東方花映塚」に掲載。台帳は「東方文花帖（書籍）」。いずれも2005年で、前後関係は未確認。"
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-bunkachou-book-01"
   },
   {
    "id": "gumon-01",
@@ -4170,8 +4170,8 @@
    "auditNotes": [
     "二次資料では初登場が「幺樂団の歴史1」（CD、2006年）。台帳は「東方求聞史紀」。どちらを初出とするかは未確認。"
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-gumon-01"
   },
   {
    "id": "bougetsushou-01",
@@ -4191,8 +4191,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-bougetsushou-01"
   },
   {
    "id": "bougetsushou-02",
@@ -4209,8 +4209,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-bougetsushou-02"
   },
   {
    "id": "bougetsushou-03",
@@ -4227,8 +4227,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-bougetsushou-03"
   },
   {
    "id": "ibarakasen-01",
@@ -4263,8 +4263,8 @@
    "auditNotes": [
     "公式記念サイトは「東方深秘録」に掲載（ゲーム初登場）。台帳の「東方茨歌仙」は2010年開始で矛盾しない。"
    ],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-ibarakasen-01"
   },
   {
    "id": "ibarakasen-02",
@@ -4317,8 +4317,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-suzunaan-01"
   },
   {
    "id": "suzunaan-02",
@@ -4425,8 +4425,8 @@
     "https://hmts.jp/toho-project/character-hayami"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-suichouka-01"
   },
   {
    "id": "suichouka-02",
@@ -4478,8 +4478,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-hifuu-01"
   },
   {
    "id": "hifuu-02",
@@ -4495,8 +4495,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-hifuu-02"
   },
   {
    "id": "ext-001",
@@ -4587,8 +4587,8 @@
     "https://w.atwiki.jp/aniwotawiki/pages/3087.html"
    ],
    "evidence": [],
-   "assetStatus": "not_provided",
-   "assetId": null
+   "assetStatus": "implemented",
+   "assetId": "owner-ext-005"
   },
   {
    "id": "ext-006",

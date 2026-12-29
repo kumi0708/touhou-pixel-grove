@@ -152,7 +152,7 @@ function machine(assetId: string) {
 export function labView(route: Route): View {
   const assetId = engine.has(route.id) ? route.id : engine.assetIds[0]!;
   const pack = engine.pack(assetId);
-  const first = pack.clips[route.params.get('m') ?? ''] ? route.params.get('m')! : 'walk';
+  const first = pack.clips[route.params.get('m') ?? ''] ? route.params.get('m')! : pack.clips.walk ? 'walk' : 'idle';
   const player = new Player(assetId, first, Number(route.params.get('f') ?? 0), readDirection(assetId, route.params.get('d')));
   const bar = transport(player);
   const view = inspector(player);

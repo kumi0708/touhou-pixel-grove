@@ -1,13 +1,14 @@
 import { hashString } from '../../engine/prng.ts';
 import { MOTION_IDS } from '../../engine/types.ts';
-import { engine } from '../context.ts';
+import { engine, motionsComplete } from '../context.ts';
 import { field, h, segmented, type View } from '../dom.ts';
 import { pick, t, type Key } from '../i18n.ts';
 import { href, replaceParams, type Route } from '../router.ts';
 import { spriteView } from '../sprite-view.ts';
 
-/** 最初の表示は、全素材を1体ずつ */
-const ALL = engine.assetIds.length;
+/** 共通動作がそろった素材だけを並べる。最初の表示は1体ずつ */
+const CAST = engine.assetIds.filter(motionsComplete);
+const ALL = CAST.length;
 const COUNTS = [ALL, 20, 60, 120];
 
 export function compareView(route: Route): View {
@@ -22,7 +23,7 @@ export function compareView(route: Route): View {
     views = [];
     grid.classList.toggle('dense', count > ALL);
     grid.replaceChildren(...Array.from({ length: count }, (_, i) => {
-      const id = engine.assetIds[i % engine.assetIds.length]!;
+      const id = CAST[i % CAST.length]!;
       const pack = engine.pack(id);
       const seed = `${id}/${i}`;
       const west = count > ALL && hashString(seed) % 2 === 1 && engine.supports(id, 'west');

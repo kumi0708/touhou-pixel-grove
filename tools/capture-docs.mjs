@@ -7,6 +7,7 @@ import { PixelBuffer } from '../src/engine/pixel-buffer.ts';
 import { SpriteEngine } from '../src/engine/renderer.ts';
 import { CELL, MOTION_IDS } from '../src/engine/types.ts';
 import { encodeGif } from '../src/export/gif.ts';
+import { encodePng } from './lib/png.mjs';
 
 const out = fileURLToPath(new URL('../docs/images/', import.meta.url));
 mkdirSync(out, { recursive: true });
@@ -45,6 +46,18 @@ function strip(name, frames, cols, cells) {
 const CAST = PACKS.filter((p) => p.assetId.startsWith('fanart-'));
 const loop = (id) => (f) => ({ id, frame: f });
 strip('lineup.gif', 48, 4, CAST.map((p) => ({ assetId: p.assetId, motion: (f) => (f < 24 ? { id: 'idle', frame: f } : { id: 'walk', frame: f - 24 }) })));
+// 作者の原画をもとにした117件は、立ちのコマを1枚の一覧にまとめる
+{
+  const dots = PACKS.filter((p) => p.assetId.startsWith('owner-')), cols = 13, rows = Math.ceil(dots.length / cols), side = 96, w = cols * side, img = new Uint8ClampedArray(w * rows * side * 4);
+  dots.forEach((p, i) => {
+    const b = engine.compose({ assetId: p.assetId, motion: 'idle', frame: 0, direction: 'east', seed: 1, showFx: false }), { rgb } = engine.palette(p.assetId);
+    for (let y = 0; y < side; y++) for (let x = 0; x < side; x++) {
+      const v = b.get(x, y);
+      img.set(v ? [rgb[v * 3], rgb[v * 3 + 1], rgb[v * 3 + 2], 255] : [58, 62, 82, 255], ((Math.floor(i / cols) * side + y) * w + (i % cols) * side + x) * 4);
+    }
+  });
+  writeFileSync(`${out}gallery.png`, encodePng(img, w, rows * side));
+}
 strip('motions.gif', 24, 5, MOTION_IDS.map((m) => ({ assetId: 'fanart-reimu', motion: loop(m) })));
 strip('signature.gif', 40, 4, CAST.map((p) => {
   const id = Object.keys(p.clips).find((m) => m.startsWith('custom:'));
@@ -67,7 +80,7 @@ if (urlAt > 0) {
   const desktop = await browser.newPage({ viewport: { width: 1280, height: 800 }, locale: 'ja-JP' });
   await shoot(desktop, 'screen-catalog.png', '#/');
   await shoot(desktop, 'screen-entry.png', '#/entry/th06-08?m=custom:parasol&f=13');
-  await shoot(desktop, 'screen-ledger.png', '#/entry/th06-02');
+  await shoot(desktop, 'screen-ledger.png', '#/entry/th01-02');
   await shoot(desktop, 'screen-lab.png', '#/lab/fanart-marisa?m=run');
   const phone = await browser.newPage({ ...devices['iPhone 14'], defaultBrowserType: undefined, deviceScaleFactor: 2 });
   await shoot(phone, 'screen-mobile.png', '#/');
