@@ -200,4 +200,18 @@ describe('立方体の粒', () => {
       expect(rows, String(mirror)).toEqual([[h, l, l, m], [l, m, m, d], [l, m, m, d], [m, d, d, d]]);
     }
   });
+
+  it('奥行きは上面が明るく、側面は光の当たる向きで明るさが変わる', () => {
+    const palette = new Palette({ materials: { cube: ['#000000', '#222222', '#666666', '#aaaaaa', '#ffffff'] }, colors: {} });
+    const { d, l, h } = palette.material('cube');
+    for (const mirror of [false, true]) {
+      const painter = new LayerPainter();
+      painter.begin(palette, mirror);
+      painter.solid(2, () => painter.block(10, 20, 4, 'cube'));
+      const at = (x: number, y: number) => painter.buffer.get(mirror ? 95 - x : x, y);
+      expect(at(12, 19)).toBe(h);
+      expect(at(14, 20)).toBe(mirror ? l : d);
+      expect(at(9, 20)).toBe(0);
+    }
+  });
 });

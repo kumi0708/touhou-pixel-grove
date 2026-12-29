@@ -111,6 +111,11 @@ export function body(ctx: BuildContext, hold = false): Body {
 
 export const layer = (name: string, z: number, draw: (p: LayerPainter) => void): Layer => ({ name, z, kind: 'body', outline: false, draw });
 
+/** レイヤーの粒に奥行きを付ける。after は、できた形に影を落とす処理。 */
+export const deep = (base: Layer, depth: number, after?: (p: LayerPainter) => void): Layer => ({
+  ...base, draw: (p) => { p.solid(depth, () => base.draw(p)); after?.(p); },
+});
+
 export type Legend = Readonly<Record<string, string>>;
 
 /** 粒を1つ、中心の座標で置く。 */
@@ -148,13 +153,16 @@ export function strand(p: LayerPainter, at: Point, mats: readonly string[], offs
 /** 横顔へ向くとき、顔の窓を1粒ぶん前へずらす。 */
 const turned = (row: string): string => row[0]! + row[1]! + row.slice(1, -2) + row.at(-1)!;
 
+/** 進行方向へ向くときの、頭の粒の並び。 */
+export const facing = (k: Body, rows: readonly string[]): readonly string[] => (k.turn ? rows.map((r, i) => (i >= 3 ? turned(r) : r)) : rows);
+
 /** 頭。rows は縦8粒で、4行目から下が顔。 */
 export function head(k: Body, rows: readonly string[], legend: Legend, z: number = Z.head): Layer[] {
-  const { hx, hy, turn } = k;
+  const { hx, hy } = k;
   return [
     // 頭と胴がどう動いても、あいだに隙間を作らない首
     layer('neck', Z.torso - 1, (p) => { for (const x of [-4, 0, 4]) for (const y of [hy + HEAD_HALF - 1, k.c.y + 1]) cube(p, { x: (hx + k.c.x) / 2 + x, y }, 'skin', true); }),
-    layer('head', z, (p) => grid(p, turn ? rows.map((r, i) => (i >= 3 ? turned(r) : r)) : rows, legend, hx, hy - HEAD_HALF)),
+    layer('head', z, (p) => grid(p, facing(k, rows), legend, hx, hy - HEAD_HALF)),
     layer('face', Z.face, (p) => drawFace(p, k)),
   ];
 }
