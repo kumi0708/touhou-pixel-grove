@@ -34,7 +34,7 @@ export function aboutView(route: Route): View {
     el: h('div', { class: 'page prose' },
       h('header', { class: 'entry-head' }, h('h1', { tabindex: -1 }, t('navAbout')), h('p', {}, t('unofficial'))),
       h('section', {}, h('h2', {}, l('この図鑑について', 'About this index')),
-        h('p', {}, l('原作は上海アリス幻樂団（ZUN）の「東方Project」です。人物名と作品名は、作品を参照するための事実として載せています。人物のドット絵は、原作の画像を取り込んだりなぞったりせず、新しく描いた二次創作です。原作の画像・音楽・ゲームデータ・公式ロゴは使っていません。', 'The original work is the Touhou Project by Team Shanghai Alice (ZUN). Character and work names appear as factual references. The pixel art of those characters is fan art drawn from scratch, not copied or traced. No original images, music, game data, or official logos are used.')),
+        h('p', {}, l('原作は上海アリス幻樂団（ZUN）の「東方Project」です。人物名と作品名は、作品を参照するための事実として載せています。人物のドット絵は、原作の画像を取り込んだりなぞったりせず、新しく描いた二次創作です。立体ドットの作りはドットフィギュア「Pixtone」を参考にしていますが、粒の並びや造形は写していません。商品やメーカーとは関係ありません。原作の画像・音楽・ゲームデータ・公式ロゴは使っていません。', 'The original work is the Touhou Project by Team Shanghai Alice (ZUN). Character and work names appear as factual references. The pixel art of those characters is fan art drawn from scratch, not copied or traced. Its cube construction is inspired by the Pixtone pixel figures, but their cube layouts and sculpts were not copied, and there is no affiliation with the product or its maker. No original images, music, game data, or official logos are used.')),
         h('p', {}, l('無料で閲覧できます。広告や課金はありません。', 'It is free to view, with no ads or payments.')),
         CONTACT && h('p', {}, l('連絡先: ', 'Contact: '), externalLink(CONTACT)),
         h('p', {}, `${t('updated')}: ${DATA_AS_OF}`)),

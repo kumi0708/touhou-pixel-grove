@@ -35,7 +35,7 @@ export const PACKS: readonly CharacterPack[] = [
 export const RIGHTS: readonly AssetRights[] = [
   {
     "assetId": "fanart-reimu",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -47,7 +47,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-marisa",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -59,7 +59,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-rumia",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -71,7 +71,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-cirno",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -83,7 +83,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-sakuya",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -95,7 +95,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-remilia",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -107,7 +107,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-flandre",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",
@@ -119,7 +119,7 @@ export const RIGHTS: readonly AssetRights[] = [
   },
   {
     "assetId": "fanart-youmu",
-    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。",
+    "provenance": "東方Projectの二次創作。原作や他者の画像を取り込まず、なぞらず、このリポジトリのために新しくデザインしてコードで描いた。立体ドットの作りはドットフィギュア「Pixtone」を参考にし、粒の並びや造形は写していない。",
     "creator": "touhou-pixel-grove project (code-generated with Claude Code)",
     "permissionEvidence": "docs/ASSET_LICENSES.md#touhou-fan-art",
     "license": "東方Project二次創作（CC0対象外）",

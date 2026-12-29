@@ -2,29 +2,37 @@ import { BIPED_CLIPS } from '../../engine/clips/biped.ts';
 import { derive } from '../../engine/clips/derive.ts';
 import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { bipedContacts } from '../../engine/rig/biped.ts';
-import { arm, bodice, body, bow, FLY_FEET, head, layer, legs, skirt } from './kit.ts';
+import { arms, body, contacts, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, layer, legs, lowered, PROPORTIONS, SKIN, small, strand, tones } from './kit.ts';
 
-/** ルーミア（二次創作）: 金の短髪と赤いリボン。両腕を広げる癖を動きの軸にする。 */
+/** ルーミア（二次創作）: 短い髪の赤いリボン、白い袖、黒い服。 */
+
+const L = { H: 'hair', S: 'skin', K: 'black', W: 'cloth', R: 'red' };
+const HEAD = [
+  '..HHHHHHH..',
+  '.HHHHHHHHH.',
+  'HHHHHHHHHHH',
+  'HHHHSHHHSHH',
+  'HHSSSHSSSHH',
+  'HHSSSSSSSHH',
+  'HHSSSSSSSHH',
+  'HHHSSSSSHHH',
+];
+const DRESS = ['WWRWW', 'KKRKK', 'KKRKK', 'KKKKKKK', 'KKKKKKKKK', 'KWKWKWKWK'];
 
 export const rumia: CharacterPack = {
-  assetId: 'fanart-rumia', version: '1.0.0',
+  assetId: 'fanart-rumia', version: '2.0.0',
   name: { ja: 'ルーミア', en: 'Rumia' },
   concept: { ja: '宵闇の妖怪', en: 'The youkai of dusk' },
   structure: { ja: '人型・短い髪・広げた両腕', en: 'Biped, short hair, outstretched arms' },
   palette: {
     materials: {
-      skin: ['#5a2b2e', '#d98a70', '#f6c09c', '#ffe0c2'],
-      hair: ['#5c3418', '#c08a34', '#f2c558', '#ffe690', '#fff6c4'],
-      black: ['#100d18', '#24202f', '#393448', '#5c556e'],
-      cloth: ['#4b4460', '#a9a9c6', '#dcdfee', '#ffffff'],
-      red: ['#48101f', '#a01f36', '#d8343f', '#f2685a'],
+      skin: SKIN, hair: tones('#f8cf52'), black: tones('#454056', 0.18), cloth: tones('#ecebf2'), red: tones('#dc2f38'), eye: small('#b8242c'),
       fx: ['#24202f', '#4a3a66', '#7a5ca0', '#c8a8e8'],
     },
-    colors: { line: '#2b1a1c', white: '#ffffff', 'iris.m': '#a01f36', 'iris.l': '#f2685a', mouth: '#8c2434', mouthL: '#f08a74', blush: '#f2977e', fxA: '#e8d4ff', fxB: '#a87ed0', fxC: '#5a4080' },
+    colors: { line: '#3a2226', white: '#ffffff', mouth: '#b02c38', blush: '#f6b49c', fxA: '#e8d4ff', fxB: '#a87ed0', fxC: '#5a4080' },
   },
-  directions: { east: 'native', west: 'mirror', front: 'unsupported', back: 'unsupported' },
-  clips: {
+  directions: DIRECTIONS,
+  clips: lowered({
     ...BIPED_CLIPS,
     walk: derive(BIPED_CLIPS.walk, { tracks: { aN: [0, -66, 4, -54], bN: [0, -6], aF: [0, 74, 4, 64], bF: [0, 4] } }),
     fly: derive(BIPED_CLIPS.fly, { tracks: { aN: [0, -86, 6, -94], bN: [0, -4], aF: [0, 88, 6, 96], bF: [0, 2], lean: [0, 2], ...FLY_FEET }, note: { ja: '両腕を横に広げて漂う', en: 'Drifts with both arms held out' } }),
@@ -42,24 +50,21 @@ export const rumia: CharacterPack = {
       events: { 22: ['land'] },
       fx: [{ kind: 'dust', start: 22, life: 3, x: 48, y: 79, size: 13, back: true }],
     },
-  },
+  }),
   customNames: { 'custom:balance': { ja: '両手を広げてふらふら', en: 'Wobbly balance' } },
-  proportions: { headTop: 24, neck: 52, ground: 80 },
-  contacts: bipedContacts,
+  proportions: PROPORTIONS,
+  contacts,
   build(ctx) {
-    const k = body(ctx), { hx, hy, c, b, j } = k, d = k.hair[1]!;
+    const k = body(ctx), { hx, hy } = k, lag = k.hair[0]!;
     return [
-      layer('back-hair', Z.headBack, (p) => {
-        p.ellipse(hx - 6 + d.x * 0.3, hy + 6, 9.5, 8, 'hair', { bias: -0.2 });
-        for (const [x, y] of [[-14, 11], [-9, 14], [-4, 14]] as const) p.capsule({ x: hx + x + 2, y: hy + 6 }, { x: hx + x + d.x * 0.6, y: hy + y }, 3.2, 1.2, 'hair', { bias: -0.15 });
+      layer('back-hair', Z.headBack + 1, (p) => {
+        for (const x of [-14, -10, 10, 14]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair'], k.hair);
       }),
-      ...legs(k, 'cloth', 'red', 'skin'),
-      arm(j.armF, { kind: 'long', mat: 'cloth' }, true),
-      layer('dress', Z.torso, (p) => { skirt(p, k, { mat: 'black', trim: 'cloth', length: 7, width: 10 }); bodice(p, k, 'black', 'cloth'); p.markLine(c.x, c.y, b.x, b.y - 4, 'black.o'); }),
-      layer('collar', Z.torso + 3, (p) => { p.capsule({ x: c.x - 4, y: c.y + 0.5 }, { x: c.x + 5, y: c.y + 0.5 }, 1.8, 1.8, 'cloth'); p.poly([{ x: c.x + 2, y: c.y + 1 }, { x: c.x + 5, y: c.y + 1 }, { x: c.x + 5, y: c.y + 7 }, { x: c.x + 3, y: c.y + 8 }], 'red'); }),
-      ...head(k, { hair: 'hair', side: 11, volume: 0.4, fringe: [[-5, 2], [-2, 1], [0, -1], [3, 2], [5, -1], [8, 1.5], [10, -1], [12.5, 1]] }),
-      layer('ribbon', Z.face + 2, (p) => bow(p, hx - 7, hy - 7, 6.5, 5, 'red', undefined)),
-      arm(j.armN, { kind: 'long', mat: 'cloth' }, false),
+      ...legs(k, 'red', 'cloth'),
+      dress(k, DRESS, L),
+      ...head(k, HEAD, L),
+      layer('ribbon', Z.head + 3, (p) => grid(p, ['RR.RR', 'RRRRR', 'RR.RR'], L, hx - 14 + lag.x * 0.8, headTop(k) - 2 + lag.y * 0.8)),
+      ...arms(k, ['cloth', 'cloth', 'skin']),
     ];
   },
 };

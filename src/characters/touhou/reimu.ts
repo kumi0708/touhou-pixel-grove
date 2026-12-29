@@ -1,44 +1,46 @@
 import { derive } from '../../engine/clips/derive.ts';
-import { HELD_CLIPS } from '../../engine/clips/held.ts';
-import { Z, type PixelPart } from '../../engine/layer.ts';
+import { Z } from '../../engine/layer.ts';
 import type { CharacterPack } from '../../engine/pack.ts';
-import { bipedContacts } from '../../engine/rig/biped.ts';
-import { arm, axis, bodice, body, bow, FLY_FEET, head, layer, legs, lock, skirt } from './kit.ts';
+import { arms, B, body, contacts, cube, DIRECTIONS, dress, FLY_FEET, grid, head, headTop, HOLDING, layer, legs, lowered, PROPORTIONS, shaft, SKIN, small, strand, tones } from './kit.ts';
 
 /** 博麗霊夢（二次創作）: 大きなリボン、離れた袖、お祓い棒。 */
 
-const PAPER: PixelPart = {
-  anchor: { x: 1, y: 0 },
-  legend: { k: 'cloth.o', w: 'cloth.l', d: 'cloth.d' },
-  rows: ['kkkkk...', 'kwwwk...', 'kwwdk...', 'kkwwkk..', '.kwwwk..', '.kwwdkk.', '.kkwwwk.', '..kwwdkk', '..kkwwwk', '...kwwwk', '...kkkkk'],
-};
-const CUP: PixelPart = {
-  anchor: { x: 2, y: 3 },
-  legend: { k: 'wood.o', g: 'tea', w: 'cloth.l', d: 'cloth.d' },
-  rows: ['kkkkkk', 'kggggk', 'kwwwdk', 'kwwwdk', '.kwdk.', '.kkkk.'],
-};
+const L = { H: 'hair', S: 'skin', R: 'red', W: 'cloth', Y: 'gold', T: 'tea', K: 'knot' };
+const HEAD = [
+  '..HHHHHHH..',
+  '.HHHHHHHHH.',
+  'HHHHHHHHHHH',
+  'HHSHHHSHHHH',
+  'HHSSHSSSSHH',
+  'HHSSSSSSSHH',
+  'HHSSSSSSSHH',
+  '.HHSSSSSHH.',
+];
+const RIBBON = [
+  'WRRR.......RRRW',
+  'WRRRRRKKKRRRRRW',
+  'WRRRRRRRRRRRRRW',
+  'WRR.........RRW',
+];
+const DRESS = ['WWYWW', 'RRYRR', 'RRYRR', 'RRRRRRR', 'RRRRRRRRR', 'WWWWWWWWW'];
 
 export const reimu: CharacterPack = {
-  assetId: 'fanart-reimu', version: '1.0.0',
+  assetId: 'fanart-reimu', version: '2.0.0',
   name: { ja: '博麗霊夢', en: 'Reimu Hakurei' },
   concept: { ja: '神社の巫女', en: 'The shrine maiden' },
   structure: { ja: '人型・大きなリボン・離れた袖・お祓い棒', en: 'Biped, large ribbon, detached sleeves, ritual wand' },
   palette: {
     materials: {
-      skin: ['#5a2b2e', '#d98a70', '#f6c09c', '#ffe0c2'],
-      hair: ['#1a1422', '#30243a', '#4b3950', '#71586f'],
-      red: ['#48101f', '#a01f36', '#d8343f', '#f2685a', '#ff9f86'],
-      cloth: ['#4b4460', '#a9a9c6', '#dcdfee', '#ffffff'],
-      gold: ['#5c3a1e', '#b57a27', '#e8b13c', '#ffe07a'],
-      wood: ['#3a2226', '#7a4a34', '#a8704a', '#d6a26c'],
+      skin: SKIN, hair: tones('#54393c', 0.16), red: tones('#dc2f38'), knot: small('#b8242f'), cloth: tones('#eceaf0'), gold: small('#f4c02c'),
+      wood: small('#a8704a'), shoe: small('#5c3a34'), tea: small('#9cc25c'), eye: small('#8c3a30'),
       fx: ['#a01f36', '#d8343f', '#f2685a', '#ffffff'],
     },
-    colors: { line: '#1a1422', white: '#ffffff', 'iris.m': '#6e2f2a', 'iris.l': '#c9694a', mouth: '#a8333a', mouthL: '#f08a74', blush: '#f2977e', tea: '#8fb85a', fxA: '#ffffff', fxB: '#ffd0c0', fxC: '#f2685a' },
+    colors: { line: '#3a2226', white: '#ffffff', mouth: '#c2403c', blush: '#f6b49c', fxA: '#ffffff', fxB: '#ffd0c0', fxC: '#f2685a' },
   },
-  directions: { east: 'native', west: 'mirror', front: 'unsupported', back: 'unsupported' },
-  clips: {
-    ...HELD_CLIPS,
-    fly: derive(HELD_CLIPS.fly, { tracks: FLY_FEET }),
+  directions: DIRECTIONS,
+  clips: lowered({
+    ...HOLDING,
+    fly: derive(HOLDING.fly, { tracks: FLY_FEET }),
     'custom:tea': {
       id: 'custom:tea', frames: 26, loop: false,
       tracks: {
@@ -52,50 +54,37 @@ export const reimu: CharacterPack = {
       face: [[0, 'neutral'], [8, 'blink'], [15, 'happy'], [22, 'neutral']],
       fx: [{ kind: 'note', start: 15, life: 8, x: 74, y: 44, size: 12 }],
     },
-  },
+  }),
   customNames: { 'custom:tea': { ja: 'お茶でひと息', en: 'Tea break' } },
-  proportions: { headTop: 24, neck: 52, ground: 80 },
-  contacts: bipedContacts,
+  proportions: PROPORTIONS,
+  contacts,
   build(ctx) {
-    const k = body(ctx), { hx, hy, c, j, pose } = k;
-    const tea = pose.extra < -0.5;
-    const wand = axis(j.armF.end, pose.prop), reach = 19 - Math.max(0, pose.extra) * 0.7, tip = wand.at(reach - 1);
-    const bx = hx - 5, by = hy - 13;
+    const { pose } = ctx, tea = pose.extra < -0.5;
+    const k = body(ctx, !tea), { hx, hy } = k, lag = k.hair[1]!;
+    const wand = shaft(k.handF, Math.max(pose.prop, pose.prop * 0.6 + 4)), reach = pose.prop > 18 ? 2 : 4, tip = wand(reach);
     return [
-      layer('back-hair', Z.headBack, (p) => {
-        p.ribbon(lock(k, hx - 8, hy + 5, -0.9, 4.2), 6.5, 2.2, 'hair', { bias: -0.15 });
-        p.ribbon(lock(k, hx - 3, hy + 6, -0.6, 4), 5.5, 2.2, 'hair', { bias: -0.25 });
+      layer('ribbon', Z.headBack, (p) => grid(p, RIBBON, L, hx + lag.x * 0.4, headTop(k) - 2 * B + lag.y * 0.4)),
+      layer('back-hair', Z.headBack + 1, (p) => {
+        for (const x of [-10, -6, 6, 10]) strand(p, { x: hx + x, y: hy + 14 }, ['hair', 'hair', 'hair'], k.hair);
       }),
-      ...legs(k, 'cloth', 'wood', 'skin'),
-      ...(tea ? [] : [
-        layer('wand', Z.limbFar + 4, (p) => p.capsule(wand.at(-6), wand.at(reach), 1.1, 1.1, 'wood', { bias: 0.15 })),
-        layer('paper', Z.limbFar + 5, (p) => { p.part(PAPER, tip.x + 1, tip.y - 1, true); p.part(PAPER, tip.x + 1, tip.y - 2); }, false),
-      ]),
-      arm(j.armF, { kind: 'detached', mat: 'cloth', cuff: 'red' }, true),
-      layer('dress', Z.torso, (p) => {
-        skirt(p, k, { mat: 'red', trim: 'cloth', zigzag: 'cloth.l' });
-        bodice(p, k, 'red');
-      }),
-      layer('collar', Z.torso + 3, (p) => {
-        p.poly([{ x: c.x - 5, y: c.y - 1 }, { x: c.x + 6, y: c.y - 1 }, { x: c.x + 7, y: c.y + 3 }, { x: c.x + 3, y: c.y + 2 }, { x: c.x - 6, y: c.y + 3 }], 'cloth');
-        p.poly([{ x: c.x + 2, y: c.y + 1 }, { x: c.x + 5, y: c.y + 1 }, { x: c.x + 6, y: c.y + 7 }, { x: c.x + 3.5, y: c.y + 9 }, { x: c.x + 1, y: c.y + 7 }], 'gold');
-      }),
-      ...head(k, { hair: 'hair', side: 8, fringe: [[-5, 1], [-2, 1], [1, -2], [4, 1.5], [7, -2], [10, 1], [12, -1]] }),
+      ...legs(k, 'shoe', 'cloth'),
+      dress(k, DRESS, L),
+      ...head(k, HEAD, L),
       layer('hair-tubes', Z.face + 1, (p) => {
-        const s = k.hair[0]!, w = Math.max(0, pose.wind) * 0.3;
-        p.capsule({ x: hx - 8, y: hy + 5 }, { x: hx - 8.5 + s.x - w, y: hy + 15 }, 2.4, 1.6, 'hair');
-        p.capsule({ x: hx - 8.2, y: hy + 8 }, { x: hx - 8.5 + s.x * 0.6 - w * 0.6, y: hy + 11.5 }, 2.8, 2.8, 'red');
-        p.markLine(hx - 11, hy + 7, hx - 5, hy + 7, 'cloth.l');
-        p.markLine(hx - 12, hy + 13, hx - 5, hy + 13, 'cloth.l');
+        for (const x of [-20, 20]) strand(p, { x: hx + x, y: hy + 10 }, ['cloth', 'red', 'red', 'cloth', 'hair'], k.hair);
       }),
-      layer('ribbon', Z.head + 6, (p) => {
-        const d = k.hair[1]!;
-        p.poly([{ x: bx - 2, y: by }, { x: bx - 12 + d.x, y: by + 11 + d.y }, { x: bx - 15 + d.x, y: by + 7 + d.y }, { x: bx - 5, y: by - 2 }], 'red', { bias: -0.15 });
-        bow(p, bx, by, 13, 7.5, 'red', 'cloth.l');
+      ...(tea ? [] : [layer('wand', Z.limbNear - 3, (p) => {
+        for (let n = -1; n <= reach; n++) cube(p, wand(n), 'wood');
+        // 紙垂は棒の先から、左右へ互い違いに垂れる
+        for (const s of [-1, 1]) for (let i = 0; i < 3; i++) cube(p, { x: tip.x + s * (4 + (i % 2) * 2), y: tip.y + i * B }, 'cloth', i === 2);
+      })]),
+      ...arms(k, ['skin', 'cloth', 'cloth']),
+      layer('cuffs', Z.limbNear + 1, (p) => {
+        for (const [h, s] of [[k.handN, -1], [k.handF, 1]] as const) {
+          cube(p, { x: h.x + s * B, y: h.y }, 'cloth'); cube(p, { x: h.x, y: h.y + B }, 'red', true); cube(p, { x: h.x + s * B, y: h.y + B }, 'red', true);
+        }
       }),
-      arm(j.armN, { kind: 'detached', mat: 'cloth', cuff: 'red' }, false),
-      ...(tea ? [layer('cup', Z.limbNear + 2, (p) => p.part(CUP, j.armN.end.x + 2, j.armN.end.y - 1), false)] : []),
+      ...(tea ? [layer('cup', Z.limbNear + 2, (p) => grid(p, ['TTT', 'WWW'], L, k.c.x, k.handN.y - 6))] : []),
     ];
   },
 };
-

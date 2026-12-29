@@ -1,7 +1,9 @@
 import { describe, expect, it, vi } from 'vitest';
 import { Animator, stateOf } from '../../src/engine/animator.ts';
 import { FrameCache } from '../../src/engine/cache.ts';
+import { LayerPainter } from '../../src/engine/layer.ts';
 import { limitChain } from '../../src/engine/motion.ts';
+import { Palette } from '../../src/engine/palette.ts';
 import { PixelBuffer } from '../../src/engine/pixel-buffer.ts';
 import { SpriteEngine } from '../../src/engine/renderer.ts';
 import { Scheduler } from '../../src/engine/scheduler.ts';
@@ -183,5 +185,19 @@ describe('小さな部品', () => {
     expect(() => engine.compose(input('nobody', 'idle', 0))).toThrow('未登録');
     expect(() => engine.compose(input('original-tomori', 'dance', 0))).toThrow('未登録');
     expect(() => engine.register(PACKS[0]!)).toThrow('重複');
+  });
+});
+
+describe('立方体の粒', () => {
+  it('左右を反転しても、左上が明るく右下が暗い', () => {
+    const palette = new Palette({ materials: { cube: ['#000000', '#222222', '#666666', '#aaaaaa', '#ffffff'] }, colors: {} });
+    const { d, m, l, h } = palette.material('cube');
+    for (const mirror of [false, true]) {
+      const painter = new LayerPainter();
+      painter.begin(palette, mirror);
+      painter.block(10, 20, 4, 'cube');
+      const x = mirror ? 95 - 13 : 10, rows = [0, 1, 2, 3].map((v) => [0, 1, 2, 3].map((u) => painter.buffer.get(x + u, 20 + v)));
+      expect(rows, String(mirror)).toEqual([[h, l, l, m], [l, m, m, d], [l, m, m, d], [m, d, d, d]]);
+    }
   });
 });

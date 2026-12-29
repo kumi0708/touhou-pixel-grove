@@ -59,6 +59,8 @@ walk: {
 
 `LayerPainter` は、楕円・カプセル・多角形に、面の向きと左上の光から求めた5段階の色を置きます。レイヤーごとに輪郭を付けてから重ねるので、腕が胴の前に来たときも境界が残ります。顔や灯籠のような細部は、文字の並びで描きます。
 
+東方の8人は別の作りです。`LayerPainter.block()` で、上と左の辺が明るく、下と右の辺が暗い4px角の立方体を置き、文字の並びで頭・服・帽子を積みます。輪郭線は付けません。頭、服、腕、髪の房は別々の部品で、1px単位で動きます。腕や持ち物は、隣り合う立方体が離れない間隔で並べます。
+
 ## 状態の切り替え
 
 `Animator` は、待機を中心に移動・空中・動作・反応を行き来します。
@@ -97,6 +99,6 @@ walk: {
 
 ## キャラクターを追加する
 
-`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、服や髪の共通部品を [kit.ts](../src/characters/touhou/kit.ts) にまとめています。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
+`CharacterPack` に、パレット、動作、`build()` を書きます。`build()` はポーズを受け取り、描く部品の一覧を返します。人型なら `solveBiped()` が関節の位置を求めます。人型の例は [kaname.ts](../src/characters/kaname.ts)、人型でない例は [watage.ts](../src/characters/watage.ts) です。東方の人物は `src/characters/touhou/` にあり、立方体を積む共通部品を [kit.ts](../src/characters/touhou/kit.ts) にまとめています。登録と権利の手順は [ASSET_LICENSES.md](ASSET_LICENSES.md) にあります。
 
 絵を変えたら `version` を上げます。コンタクトシートを目で確認してから、`UPDATE_VISUAL=1 npm test` で視覚テストの基準を更新します。

@@ -98,6 +98,24 @@ export class LayerPainter {
     }
   }
 
+  /**
+   * 角を落とした立方体を1つ置く。(x, y) は左上の画素。
+   * 上と左の辺を明るく、下と右の辺を暗くして、反転しても光源を左上に保つ。
+   * shade を立てると、回り込んだ面として明るい辺を付けない。
+   */
+  block(x: number, y: number, size: number, material: string, shade = false): void {
+    this.shapeCount++;
+    const mat = this.palette.material(material), x0 = Math.round(x), y0 = Math.round(y), end = size - 1;
+    const lit = shade ? mat.m : mat.l, face = mat.m, dark = mat.d;
+    for (let v = 0; v < size; v++) {
+      for (let i = 0; i < size; i++) {
+        const u = this.mirror ? end - i : i;
+        const tone = u === 0 && v === 0 ? mat.h : u === end || v === end ? (u === 0 || v === 0 ? face : dark) : u === 0 || v === 0 ? lit : face;
+        this.plot(x0 + i, y0 + v, shade && tone === mat.h ? lit : tone);
+      }
+    }
+  }
+
   /** 多角形。横断面を円柱とみなして陰影を付ける（布・髪向き）。 */
   poly(points: readonly Point[], material: string, options: ShapeOptions = {}): void {
     this.shapeCount++;
