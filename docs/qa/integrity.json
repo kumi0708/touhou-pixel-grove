@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:16:27.857Z",
+  "generatedAt": "2026-12-29T01:56:16.551Z",
   "base": "/touhou-pixel-grove/",
   "checks": {
     "参照先のファイルがすべてある": "pass",
@@ -21,9 +21,9 @@
   ],
   "size": {
     "files": 130,
-    "totalBytes": 1044596,
-    "jsBytes": 245841,
-    "jsGzipBytes": 59198,
+    "totalBytes": 1044600,
+    "jsBytes": 245845,
+    "jsGzipBytes": 59203,
     "fontBytes": 707196
   },
   "errors": []

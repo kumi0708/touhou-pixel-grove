@@ -25,7 +25,8 @@ const pixels = (page: Page, selector = '.viewer .sprite') =>
   });
 const card = (page: Page, id: string) => page.locator(`.card[data-id="${id}"]`);
 const noSideScroll = async (page: Page) =>
-  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+  // 幅を変えた直後の1フレームは、一覧を並べ直す前の幅が残る。落ち着いた後の状態を判定する
+  expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
 
 test.describe('図鑑', () => {
   test('オリジナル5体が動き、集計と非公式の表示がある', async ({ page }) => {
